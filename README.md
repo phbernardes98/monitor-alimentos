@@ -10,11 +10,10 @@ Feito para qualquer pessoa usar, inclusive quem tem pouca leitura: frases curtas
 
 ## O que dá para fazer
 - Ver quais alimentos subiram ou baixaram de preço em relação ao mês anterior
-- Montar uma lista de compras, ver o total e mandar pelo WhatsApp
+- Montar uma lista de compras com os preços e mandar pelo WhatsApp
 - Ver o preço de um alimento mês a mês
 
-São 56 alimentos. Nem todos têm preço em todos os estados.
-
+São 95 alimentos: 69 com preço de mercado e os demais com preço da Ceasa.
 ## Como funciona
 ```
 Conab (varejo) ──┐

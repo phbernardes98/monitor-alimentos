@@ -201,60 +201,56 @@ if opcao == PRECOS:
 
 elif opcao == LISTA:
     lista = st.session_state.setdefault("lista", {})  # começa vazia: {alimento: quantidade}
-    itens = resumo.set_index("alimento")
+    # Todos os alimentos do painel, mesmo os que não têm preço neste estado
+    catalogo = dados.drop_duplicates("alimento").set_index("alimento")["icone"].to_dict()
+    precos = resumo.set_index("alimento")
+
+    def mostrar_nome(nome):
+        return f"{catalogo.get(nome, '🛒')} {nome}"
 
     def adicionar():
-        escolhido = st.session_state["novo_alimento"]
+        escolhido = (st.session_state["novo_item"] or "").strip()
         if escolhido:
-            lista[escolhido] = lista.get(escolhido, 0) + 1
-        st.session_state["novo_alimento"] = None
+            lista.setdefault(escolhido, 1)
+        st.session_state["novo_item"] = None
 
     def mudar(nome, quanto):
-        lista[nome] = max(1, lista[nome] + quanto)
+        lista[nome] = min(99, max(1, lista[nome] + quanto))
 
-    st.subheader("O que você vai comprar?")
-    st.selectbox("**Escolha um alimento para colocar na lista**", [n for n in nomes if n not in lista],
-                 index=None, format_func=com_icone, placeholder="Toque aqui para escolher",
-                 key="novo_alimento", on_change=adicionar)
+    st.subheader("Monte a sua lista de compras")
+    st.selectbox("**Escolha um produto ou escreva o nome dele**", [n for n in sorted(catalogo) if n not in lista],
+                 index=None, format_func=mostrar_nome, placeholder="Toque aqui para escolher",
+                 key="novo_item", on_change=adicionar, accept_new_options=True)
 
     if not lista:
-        st.info("Sua lista está vazia. Escolha o primeiro alimento.")
+        st.info("Sua lista está vazia. Escolha o primeiro produto.")
     else:
-        st.subheader("Sua lista")
-        total, texto = 0.0, []
+        texto = []
         for nome, quantidade in lista.items():
+            if nome in precos.index:
+                item = precos.loc[nome]
+                unidade, preco, tag = item["unidade"], reais(item["preco"]), etiqueta(item)
+                onde = " na Ceasa" if item["origem"] == "ceasa" else ""
+                texto.append(f"☐ {quantidade} x {nome} ({unidade}): {preco} cada{onde}")
+            else:
+                unidade, preco, tag = "sem preço no painel", "", ""
+                texto.append(f"☐ {quantidade} x {nome}")
             with st.container(border=True):
-                if nome not in itens.index:
-                    st.markdown(f"**{nome}**  \nSem preço neste estado. Não entra na conta.")
-                    texto.append(f"{quantidade} x {nome}")
-                elif itens.loc[nome, "origem"] == "ceasa":
-                    item = itens.loc[nome]
-                    st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
-                                     f"Só temos o preço da Ceasa: {reais(item['preco'])}. "
-                                     "No mercado é mais caro, por isso **não entra na conta**."))
-                    texto.append(f"{quantidade} x {nome} ({item['unidade']}): ver o preço no mercado")
-                else:
-                    item = itens.loc[nome]
-                    valor = quantidade * item["preco"]
-                    total += valor
-                    texto.append(f"{quantidade} x {nome} ({item['unidade']}): {reais(valor)}")
-                    st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
-                                     f"{quantidade} x {reais(item['preco'])} = **{reais(valor)}**"))
-                if nome in itens.index:
-                    st.html(ESTILO_LINHAS + etiqueta(itens.loc[nome]))
+                st.html(f'{ESTILO_LINHAS}<div class="linha" style="border:0;padding:0">'
+                        f'<div class="icone">{catalogo.get(nome, "🛒")}</div>'
+                        f'<div class="nome"><b>{escape(nome)}</b><br><small>{escape(unidade)}</small></div>'
+                        f'<div class="preco"><b>{preco}</b><br>{tag}</div></div>')
                 with st.container(horizontal=True, vertical_alignment="center"):
                     st.button("➖", key=f"menos_{nome}", on_click=mudar, args=(nome, -1), disabled=quantidade == 1)
-                    st.markdown(f"**{quantidade}**", width="content")
-                    st.button("➕", key=f"mais_{nome}", on_click=mudar, args=(nome, 1), disabled=quantidade >= 99)
+                    st.text(str(quantidade), width="content")
+                    st.button("➕", key=f"mais_{nome}", on_click=mudar, args=(nome, 1), disabled=quantidade == 99)
                     st.button("🗑️ Tirar", key=f"tirar_{nome}", on_click=lista.pop, args=(nome, None))
+        if any(precos.loc[n, "origem"] == "ceasa" for n in lista if n in precos.index):
+            st.caption("🚚 Preço com a etiqueta **Ceasa** é o que as feiras e os mercados pagam. No mercado, é mais caro.")
 
-        with st.container(border=True):
-            st.markdown("**Sua compra vai dar mais ou menos:**")
-            st.markdown(tela(f"# {reais(total)}"))
-        ouvir(f"Sua compra vai dar mais ou menos {reais(total)}.")
-        if texto:
-            mensagem = "🛒 Minha lista\n" + "\n".join(texto) + f"\n\nTotal, mais ou menos: {reais(total)}"
-            st.link_button("💬 Mandar a lista no WhatsApp", f"https://wa.me/?text={quote(mensagem)}", width="stretch")
+        ouvir("Sua lista. " + ". ".join(f"{quantidade} {nome}" for nome, quantidade in lista.items()) + ".")
+        mensagem = "🛒 Minha lista de compras\n" + "\n".join(texto)
+        st.link_button("💬 Mandar a lista no WhatsApp", f"https://wa.me/?text={quote(mensagem)}", width="stretch")
         st.button("🗑️ Limpar a lista toda", on_click=lista.clear, width="stretch")
 
 else:
