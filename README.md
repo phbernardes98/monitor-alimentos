@@ -1,45 +1,62 @@
-# Monitor de Preços de Alimentos
+# Preço dos Alimentos
 
-**Quando o preço sobe na Ceasa, em quanto tempo o consumidor sente?**
+**Painel simples que mostra o que está caro e o que está barato em cada estado do Brasil.**
 
-Pipeline em Python e SQL que compara os preços no atacado (Conab/Prohort) com a inflação ao consumidor (IPCA/IBGE) para 7 alimentos.
+Feito para qualquer pessoa usar, inclusive quem tem pouca leitura: frases curtas, letras grandes, preços em reais e um botão que lê as informações em voz alta.
 
 ![Painel](painel/painel.png)
 
-## Principais achados
-- **A variação aparece já no mesmo mês.** Entre janeiro de 2024 e outubro de 2026, a correlação entre Ceasa e IPCA foi de 0,71 (batata-doce) a 0,97 (cenoura), e caiu no mês seguinte em todos os produtos.
-- **O tomate subiu 161% em 12 meses**, e a cebola, 139% (até novembro de 2026).
-- **A alta do tomate foi nacional:** em novembro, de 27% em Curitiba a 61% em Aracaju.
+## O que dá para fazer
+- Ver quais alimentos subiram ou baixaram de preço em relação ao mês anterior
+- Montar uma lista de compras, ver o total e mandar pelo WhatsApp
+- Ver o preço de um alimento mês a mês
+
+São 35 alimentos. Nem todos têm preço em todos os estados.
 
 ## Como funciona
 ```
-API do IBGE ───┐
-               ├─> dados brutos ─> DuckDB (limpeza e SQL) ─> CSV ─> Streamlit
-Arquivo Conab ─┘
+Conab (varejo) ──┐
+Conab (Ceasas) ──┼─> dados brutos ─> DuckDB (limpeza e SQL) ─> CSV ─> Streamlit
+IBGE (IPCA) ─────┘
 ```
+O painel usa os preços de varejo. As outras duas fontes alimentam o estudo abaixo.
+
+## Estudo: a alta na Ceasa chega rápido ao consumidor?
+**Sim, no mesmo mês.** Comparei a variação mensal dos preços nas Ceasas com a do IPCA, de janeiro de 2024 a outubro de 2026, para 7 alimentos. A correlação no mesmo mês foi de 0,71 (batata-doce) a 0,97 (cenoura), e caiu no mês seguinte em todos.
+
+A consulta está em [`sql/05_defasagem.sql`](sql/05_defasagem.sql).
 
 ## Decisões de tratamento
-- 67.255 linhas repetidas da Conab, todas com o mesmo preço, foram removidas.
-- Cada Ceasa é comparada com ela mesma no mês anterior, porque nem todas informam preços todos os meses.
-- Usei a mediana entre as Ceasas para reduzir o efeito de valores extremos.
-- Produtos das duas fontes são ligados pelo código do IPCA, não pelo nome.
+- "Caro" e "barato" significam mais de 5% acima ou abaixo do mês anterior, no mesmo estado.
+- Os preços por kg foram convertidos para a embalagem comum: arroz de 5 kg, café de 500 g, dúzia de ovos.
+- O óleo de soja ficou de fora, porque não foi possível confirmar a conversão de kg para garrafa.
+- 67.255 linhas repetidas da base das Ceasas, todas com o mesmo preço, foram removidas.
 
 ## Limitações
+- São médias mensais por estado: o preço em um mercado específico pode ser diferente.
+- O arquivo de varejo da Conab traz só os últimos 12 meses.
+- Os dados das Ceasas usados aqui vão até 4 de novembro de 2026.
 - Correlação não prova causa.
-- Os dados da Conab usados aqui vão até 4 de novembro de 2026, então a comparação termina em outubro.
-- As Ceasas e as regiões do IPCA não cobrem exatamente os mesmos lugares.
 
 ## Como rodar (Windows, Prompt de Comando)
 ```
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-python ipca_alimentos.py --inicio 202401 --fim 202611
-python conab_precos.py
-python exportar_painel.py
 streamlit run app.py
 ```
 
+Para refazer os dados desde a origem:
+```
+python ipca_alimentos.py --inicio 202401 --fim 202611
+python conab_precos.py
+python conab_varejo.py
+python exportar_painel.py
+python exportar_varejo.py
+```
+
 ## Fontes
+- Conab: preços agropecuários (varejo) e Prohort (Ceasas)
 - IBGE: IPCA, tabela 7060
-- Conab: Programa Brasileiro de Modernização do Mercado Hortigranjeiro (Prohort)
+
+Este projeto não tem vínculo com o governo.

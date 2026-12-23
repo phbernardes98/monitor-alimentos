@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#1a7f37"
+baseFontSize = 18
+
+[client]
+showSidebarNavigation = false
