@@ -1,4 +1,5 @@
 import json
+from html import escape
 from urllib.parse import quote
 
 import altair as alt
@@ -84,20 +85,41 @@ def resumir(tabela, ultimo_mes):
     return pd.DataFrame(linhas)
 
 
-def cartoes(itens):
-    itens = itens.to_dict("records")
-    for i in range(0, len(itens), 2):
-        for coluna, item in zip(st.columns(2), itens[i:i + 2]):
-            with coluna.container(border=True):
-                st.markdown(f"**{item['icone']} {item['alimento']}**  \n{item['unidade']}")
-                st.markdown(tela(f"## {reais(item['preco'])}"))
-                if item["situacao"] == "sem comparação":
-                    continue
-                mes_antes = MESES[(item["mes"] - pd.DateOffset(months=1)).month - 1]
-                st.markdown(tela(f"Em {mes_antes} custava **{reais(item['anterior'])}**"))
-                if item["situacao"] != "normal":
-                    mudou = "Subiu" if item["situacao"] == "caro" else "Baixou"
-                    st.markdown(tela(f"**{mudou} {reais(abs(item['preco'] - item['anterior']))}**"))
+ESTILO_LINHAS = """<style>
+.linha { display: flex; align-items: center; gap: 12px; padding: 10px 4px; border-bottom: 1px solid #e6e3da; }
+.linha .icone { font-size: 1.7rem; width: 2.2rem; text-align: center; }
+.linha .nome { flex: 1; line-height: 1.3; }
+.linha .preco { text-align: right; line-height: 1.3; }
+.linha .preco b { font-size: 1.3rem; white-space: nowrap; }
+.linha small { color: #5c5a55; font-size: .85rem; }
+.linha .subiu { color: #b3261e; font-weight: 600; }
+.linha .baixou { color: #1a7f37; font-weight: 600; }
+</style>"""
+GRUPOS = {"Básicos": "🍚", "Carnes, ovos e leite": "🥩", "Legumes e verduras": "🥕", "Frutas": "🍌"}
+
+
+def mostrar(itens):
+    """Um alimento por linha, separados por tipo."""
+    for grupo, icone in GRUPOS.items():
+        do_grupo = itens[itens["grupo"] == grupo]
+        if not len(do_grupo):
+            continue
+        linhas = []
+        for item in do_grupo.to_dict("records"):
+            detalhe = ""
+            if item["situacao"] in ("caro", "barato"):
+                classe, seta = ("subiu", "▲ subiu") if item["situacao"] == "caro" else ("baixou", "▼ baixou")
+                diferenca = reais(abs(item["preco"] - item["anterior"]))
+                detalhe = f'<br><small class="{classe}">{seta} {diferenca}</small>'
+            unidade = escape(item["unidade"])
+            if item["mes"] < itens["mes"].max():
+                unidade += f"<br>preço de {MESES[item['mes'].month - 1]}"
+            linhas.append(
+                f'<div class="linha"><div class="icone">{item["icone"]}</div>'
+                f'<div class="nome"><b>{escape(item["alimento"])}</b><br><small>{unidade}</small></div>'
+                f'<div class="preco"><b>{reais(item["preco"])}</b>{detalhe}</div></div>')
+        st.markdown(f"#### {icone} {grupo}")
+        st.html(ESTILO_LINHAS + "".join(linhas))
 
 
 dados = carregar()
@@ -111,9 +133,9 @@ uf = st.selectbox("**1. Onde você mora?**", siglas, format_func=ESTADOS.get,
                   index=siglas.index(inicial if inicial in ESTADOS else "MG"))
 st.query_params["uf"] = uf
 
-CARO_BARATO, LISTA, ALIMENTO = "👍 Caro ou barato?", "📝 Minha lista", "🔎 Ver um alimento"
-opcao = st.segmented_control("**2. O que você quer ver?**", [CARO_BARATO, LISTA, ALIMENTO],
-                             default=CARO_BARATO, required=True, width="stretch")
+PRECOS, LISTA, ALIMENTO = "💰 Preços", "📝 Minha lista", "🔎 Alimento"
+opcao = st.segmented_control("**2. O que você quer ver?**", [PRECOS, LISTA, ALIMENTO],
+                             default=PRECOS, required=True, width="stretch")
 
 do_estado = dados[dados["uf"] == uf]
 resumo = resumir(do_estado, ultimo_mes)
@@ -125,61 +147,50 @@ def com_icone(nome):
     return f"{icones[nome]} {nome}"
 
 
-st.divider()
+# De um mês para o outro, a Conab demora um pouco. Depois disso, avisa que o preço está velho
+if pd.Timestamp.today() >= ultimo_mes + pd.DateOffset(months=3):
+    st.warning(f"⚠️ **Atenção: preços antigos.** Os últimos que temos são de {nome_mes(ultimo_mes)}.")
 
-if opcao == CARO_BARATO:
+if opcao == PRECOS:
     agora = MESES[ultimo_mes.month - 1]
     antes = MESES[(ultimo_mes - pd.DateOffset(months=1)).month - 1]
     no_mercado = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] == ultimo_mes)]
-    baratos = no_mercado[no_mercado["situacao"] == "barato"].sort_values("razao")
-    caros = no_mercado[no_mercado["situacao"] == "caro"].sort_values("razao", ascending=False)
-    normais = no_mercado[no_mercado["situacao"] == "normal"].sort_values("alimento")
-    atrasados = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] < ultimo_mes)].sort_values("alimento")
     da_ceasa = resumo[resumo["origem"] == "ceasa"].sort_values("alimento")
+    atrasados = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] < ultimo_mes)].sort_values("alimento")
+    partes = {
+        "caro": no_mercado[no_mercado["situacao"] == "caro"].sort_values("razao", ascending=False),
+        "barato": no_mercado[no_mercado["situacao"] == "barato"].sort_values("razao"),
+        "normal": no_mercado[~no_mercado["situacao"].isin(["caro", "barato"])].sort_values("alimento"),
+        "mais": pd.concat([da_ceasa, atrasados]),
+    }
+    nomes_partes = {"caro": "👎 Caro", "barato": "👍 Barato", "normal": "👌 Normal", "mais": "➕ Outros"}
+    explicacao = {
+        "caro": f"Em {agora}, estes alimentos ficaram **mais caros** do que em {antes}.",
+        "barato": f"Em {agora}, estes alimentos ficaram **mais baratos** do que em {antes}.",
+        "normal": f"Em {agora}, estes alimentos custam **quase o mesmo** que em {antes}.",
+        "mais": "Alimentos que só têm preço da Ceasa ou preço de um mês antes.",
+    }
+    parte = st.segmented_control("**3. Escolha quais preços ver**", list(partes), default="caro", required=True,
+                                 format_func=lambda p: f"{nomes_partes[p]} ({len(partes[p])})", width="stretch")
+    itens = partes[parte]
 
-    with st.container(border=True):
-        st.markdown(f"**❓ O que é caro e o que é barato?**\n\n"
-                    f"Comparamos o preço de **{agora}** com o de **{antes}**.")
-        st.markdown(tela(
-            f"👍 **Barato:** o alimento custa **menos** do que em {antes}.\n\n"
-            f"👎 **Caro:** o alimento custa **mais** do que em {antes}.\n\n"
-            "👌 **Normal:** o preço quase não mudou."))
-        if len(caros):
-            exemplo = caros.iloc[0]
-            st.markdown(tela(f"**Exemplo:** {exemplo['alimento']} ({exemplo['unidade']}) custava "
-                             f"{reais(exemplo['anterior'])} em {antes} e foi para {reais(exemplo['preco'])} em {agora}. "
-                             "Por isso, está **caro**."))
+    st.markdown(explicacao[parte])
+    if len(itens):
+        lidos = ". ".join(f"{i.alimento}, {i.unidade}, {reais(i.preco)}" for i in itens.itertuples())
+        ouvir(f"{ESTADOS[uf]}. {explicacao[parte].replace('**', '')} {lidos}.")
 
-    def falar(itens):
-        return ". ".join(f"{i.alimento}, {i.unidade}, {reais(i.preco)}" for i in itens.itertuples())
-
-    ouvir(f"Preços em {ESTADOS[uf]}. Comparamos o preço de {agora} com o de {antes}. "
-          + (f"Ficou mais barato: {falar(baratos)}. " if len(baratos) else "Nenhum alimento ficou mais barato. ")
-          + (f"Ficou mais caro: {falar(caros)}." if len(caros) else "Nenhum alimento ficou mais caro."))
-
-    st.success(f"### 👍 Está barato\nO preço baixou depois de {antes}.")
-    if len(baratos):
-        cartoes(baratos)
+    if not len(itens):
+        st.info("Nenhum alimento aqui neste mês.")
+    elif parte != "mais":
+        mostrar(itens)
     else:
-        st.write("Neste mês, nenhum alimento ficou mais barato.")
-
-    st.error(f"### 👎 Está caro\nO preço subiu depois de {antes}.")
-    if len(caros):
-        cartoes(caros)
-    else:
-        st.write("Neste mês, nenhum alimento ficou mais caro.")
-
-    st.info(f"### 👌 Preço normal\nCusta quase o mesmo que em {antes}.")
-    cartoes(normais)
-
-    if len(da_ceasa):
-        st.warning(f"### 🚚 Preço na Ceasa\nA Ceasa é onde as feiras e os mercados compram. "
-                   f"**No mercado, você paga mais do que isso.** Preços de {nome_mes(da_ceasa['mes'].max())}.")
-        cartoes(da_ceasa)
-
-    if len(atrasados):
-        st.info(f"### 📅 Preço de meses antes\nAinda não temos o preço de {agora} destes alimentos.")
-        cartoes(atrasados)
+        if len(da_ceasa):
+            st.warning(f"🚚 **Preço da Ceasa**, de {nome_mes(da_ceasa['mes'].max())}. É onde as feiras e os mercados "
+                       "compram. **No mercado, você paga mais.**")
+            mostrar(da_ceasa)
+        if len(atrasados):
+            st.warning(f"📅 **Preço de {nome_mes(atrasados['mes'].max())}.** Ainda não temos o de {agora}.")
+            mostrar(atrasados)
 
 elif opcao == LISTA:
     lista = st.session_state.setdefault("lista", {})  # começa vazia: {alimento: quantidade}
