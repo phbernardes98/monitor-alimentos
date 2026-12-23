@@ -1,3 +1,5 @@
+### 👉 [Abrir o painel](https://preco-dos-alimentos.streamlit.app)
+
 # Preço dos Alimentos
 
 **Painel simples que mostra o que está caro e o que está barato em cada estado do Brasil.**
