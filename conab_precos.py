@@ -24,7 +24,7 @@ SELECT * FROM read_csv('{ARQUIVO.as_posix()}',
 # 2) Tira espaços sobrando e converte data e preço
 LIMPAR = """
 CREATE OR REPLACE TABLE stg_preco_atacado AS
-SELECT TRY_CAST(REPLACE(LEFT(TRIM(data_preco), 10), '/', '-') AS DATE) AS data,
+SELECT DISTINCT TRY_CAST(REPLACE(LEFT(TRIM(data_preco), 10), '/', '-') AS DATE) AS data,
        TRIM(cod_ibge_municipio)        AS municipio_id,
        TRIM(municipio_ceasa)           AS municipio,
        TRIM(uf_ceasa)                  AS uf,
