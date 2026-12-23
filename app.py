@@ -59,39 +59,49 @@ def ouvir(texto):
 
 
 def resumir(tabela, ultimo_mes):
-    """Preço mais recente de cada alimento, comparado com o do mês anterior."""
-    mes_anterior = ultimo_mes - pd.DateOffset(months=1)
+    """Preço mais recente de cada alimento, comparado com o do mês anterior.
+
+    Vale o preço de mercado. O da Ceasa só entra quando não há preço de mercado no estado.
+    """
+    limite = ultimo_mes - pd.DateOffset(months=2)  # mais antigo que isso não aparece
     linhas = []
     for _, g in tabela.sort_values("mes").groupby("alimento"):
-        atual = g.iloc[-1]
-        if atual["mes"] < ultimo_mes - pd.DateOffset(months=2):
-            continue  # preço antigo demais
-        antes = g.loc[g["mes"] == mes_anterior, "preco"]
-        if atual["mes"] == ultimo_mes and len(antes):
-            anterior = antes.iloc[0]
-            razao = atual["preco"] / anterior
-            situacao = "caro" if razao > 1.05 else "barato" if razao < 0.95 else "normal"
+        for origem in ["mercado", "ceasa"]:
+            h = g[g["origem"] == origem]
+            if len(h) and h["mes"].iloc[-1] >= limite:
+                break
         else:
-            anterior, razao, situacao = None, None, "sem comparação"
+            continue
+        atual = h.iloc[-1]
+        antes = h.loc[h["mes"] == atual["mes"] - pd.DateOffset(months=1), "preco"]
+        anterior = antes.iloc[0] if len(antes) else None
+        razao = atual["preco"] / anterior if anterior else None
+        if razao is None:
+            situacao = "sem comparação"
+        else:
+            situacao = "caro" if razao > 1.05 else "barato" if razao < 0.95 else "normal"
         linhas.append({**atual.to_dict(), "anterior": anterior, "razao": razao, "situacao": situacao})
     return pd.DataFrame(linhas)
 
 
-def cartoes(itens, mes_anterior):
+def cartoes(itens):
     itens = itens.to_dict("records")
     for i in range(0, len(itens), 2):
         for coluna, item in zip(st.columns(2), itens[i:i + 2]):
             with coluna.container(border=True):
                 st.markdown(f"**{item['icone']} {item['alimento']}**  \n{item['unidade']}")
                 st.markdown(tela(f"## {reais(item['preco'])}"))
-                st.markdown(tela(f"Em {mes_anterior} custava **{reais(item['anterior'])}**"))
+                if item["situacao"] == "sem comparação":
+                    continue
+                mes_antes = MESES[(item["mes"] - pd.DateOffset(months=1)).month - 1]
+                st.markdown(tela(f"Em {mes_antes} custava **{reais(item['anterior'])}**"))
                 if item["situacao"] != "normal":
                     mudou = "Subiu" if item["situacao"] == "caro" else "Baixou"
                     st.markdown(tela(f"**{mudou} {reais(abs(item['preco'] - item['anterior']))}**"))
 
 
 dados = carregar()
-ultimo_mes = dados["mes"].max()
+ultimo_mes = dados.loc[dados["origem"] == "mercado", "mes"].max()
 
 aplicar_visual()
 
@@ -120,9 +130,12 @@ st.divider()
 if opcao == CARO_BARATO:
     agora = MESES[ultimo_mes.month - 1]
     antes = MESES[(ultimo_mes - pd.DateOffset(months=1)).month - 1]
-    baratos = resumo[resumo["situacao"] == "barato"].sort_values("razao")
-    caros = resumo[resumo["situacao"] == "caro"].sort_values("razao", ascending=False)
-    normais = resumo[resumo["situacao"] == "normal"].sort_values("alimento")
+    no_mercado = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] == ultimo_mes)]
+    baratos = no_mercado[no_mercado["situacao"] == "barato"].sort_values("razao")
+    caros = no_mercado[no_mercado["situacao"] == "caro"].sort_values("razao", ascending=False)
+    normais = no_mercado[no_mercado["situacao"] == "normal"].sort_values("alimento")
+    atrasados = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] < ultimo_mes)].sort_values("alimento")
+    da_ceasa = resumo[resumo["origem"] == "ceasa"].sort_values("alimento")
 
     with st.container(border=True):
         st.markdown(f"**❓ O que é caro e o que é barato?**\n\n"
@@ -146,18 +159,27 @@ if opcao == CARO_BARATO:
 
     st.success(f"### 👍 Está barato\nO preço baixou depois de {antes}.")
     if len(baratos):
-        cartoes(baratos, antes)
+        cartoes(baratos)
     else:
         st.write("Neste mês, nenhum alimento ficou mais barato.")
 
     st.error(f"### 👎 Está caro\nO preço subiu depois de {antes}.")
     if len(caros):
-        cartoes(caros, antes)
+        cartoes(caros)
     else:
         st.write("Neste mês, nenhum alimento ficou mais caro.")
 
     st.info(f"### 👌 Preço normal\nCusta quase o mesmo que em {antes}.")
-    cartoes(normais, antes)
+    cartoes(normais)
+
+    if len(da_ceasa):
+        st.warning(f"### 🚚 Preço na Ceasa\nA Ceasa é onde as feiras e os mercados compram. "
+                   f"**No mercado, você paga mais do que isso.** Preços de {nome_mes(da_ceasa['mes'].max())}.")
+        cartoes(da_ceasa)
+
+    if len(atrasados):
+        st.info(f"### 📅 Preço de meses antes\nAinda não temos o preço de {agora} destes alimentos.")
+        cartoes(atrasados)
 
 elif opcao == LISTA:
     lista = st.session_state.setdefault("lista", {})  # começa vazia: {alimento: quantidade}
@@ -184,15 +206,22 @@ elif opcao == LISTA:
         total, texto = 0.0, []
         for nome, quantidade in lista.items():
             with st.container(border=True):
-                if nome in itens.index:
+                if nome not in itens.index:
+                    st.markdown(f"**{nome}**  \nSem preço neste estado. Não entra na conta.")
+                    texto.append(f"{quantidade} x {nome}")
+                elif itens.loc[nome, "origem"] == "ceasa":
+                    item = itens.loc[nome]
+                    st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
+                                     f"Só temos o preço da Ceasa: {reais(item['preco'])}. "
+                                     "No mercado é mais caro, por isso **não entra na conta**."))
+                    texto.append(f"{quantidade} x {nome} ({item['unidade']}): ver o preço no mercado")
+                else:
                     item = itens.loc[nome]
                     valor = quantidade * item["preco"]
                     total += valor
                     texto.append(f"{quantidade} x {nome} ({item['unidade']}): {reais(valor)}")
                     st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
                                      f"{quantidade} x {reais(item['preco'])} = **{reais(valor)}**"))
-                else:
-                    st.markdown(f"**{nome}**  \nSem preço neste estado. Não entra na conta.")
                 with st.container(horizontal=True, vertical_alignment="center"):
                     st.button("➖", key=f"menos_{nome}", on_click=mudar, args=(nome, -1), disabled=quantidade == 1)
                     st.markdown(f"**{quantidade}**", width="content")
@@ -211,7 +240,9 @@ elif opcao == LISTA:
 else:
     nome = st.selectbox("**Qual alimento?**", nomes, format_func=com_icone,
                         index=nomes.index("Tomate") if "Tomate" in nomes else 0)
-    historico = do_estado[do_estado["alimento"] == nome].set_index("mes").sort_index()
+    origem = resumo.set_index("alimento").loc[nome, "origem"]
+    da_origem = dados[(dados["alimento"] == nome) & (dados["origem"] == origem)]
+    historico = da_origem[da_origem["uf"] == uf].set_index("mes").sort_index()
     atual, mes_atual = historico.iloc[-1], historico.index[-1]
     mes_antes = mes_atual - pd.DateOffset(months=1)
     quando = f"Em {nome_mes(mes_atual)}"
@@ -231,12 +262,16 @@ else:
         st.markdown(tela(f"**{com_icone(nome)}** ({atual['unidade']})  \n{quando}"))
         st.markdown(tela(f"# {reais(atual['preco'])}"))
         st.markdown(tela(comparacao))
+        if origem == "ceasa":
+            aviso = "Este é o preço na Ceasa, onde as feiras e os mercados compram. No mercado, você paga mais."
+            st.markdown(f"🚚 **{aviso}**")
+            comparacao += f" {aviso}"
     ouvir(f"{nome}, {atual['unidade']}. {quando}, {reais(atual['preco'])}. {comparacao}")
 
     st.subheader("Preço em cada mês")
     # Todos os meses em ordem, mesmo os que ficaram sem pesquisa
     meses = pd.date_range(mes_atual - pd.DateOffset(months=11), mes_atual, freq="MS")
-    meses = meses[meses >= dados["mes"].min()]
+    meses = meses[meses >= da_origem["mes"].min()]
     historico = historico["preco"].reindex(meses).rename_axis("mes").reset_index()
     historico = historico.assign(
         nome_mes=[f"{MESES[m.month - 1][:3]}/{m:%y}" for m in historico["mes"]],
@@ -251,7 +286,7 @@ else:
     valores = base.mark_text(align="left", dx=6, fontSize=16, color="#333333").encode(text="texto:N")
     st.altair_chart((barras + valores).properties(height=alt.Step(36)), width="stretch")
 
-    outros = dados[(dados["alimento"] == nome) & (dados["mes"] == mes_atual)].sort_values("preco")
+    outros = da_origem[da_origem["mes"] == mes_atual].sort_values("preco")
     if len(outros) > 1:
         menor, maior = outros.iloc[0], outros.iloc[-1]
         st.subheader("No Brasil")
@@ -259,5 +294,5 @@ else:
                          f"👎 Mais caro: **{ESTADOS[maior['uf']]}**, {reais(maior['preco'])}"))
 
 st.divider()
-st.markdown(f"📅 Preços de **{nome_mes(ultimo_mes)}**. No seu mercado, o preço pode ser um pouco diferente.")
+st.markdown(f"📅 Preços de mercado de **{nome_mes(ultimo_mes)}**. No seu mercado, o preço pode ser um pouco diferente.")
 st.caption("Fonte: Conab, órgão do governo federal. Este site não é do governo.")
