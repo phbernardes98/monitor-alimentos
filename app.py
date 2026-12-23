@@ -94,8 +94,18 @@ ESTILO_LINHAS = """<style>
 .linha small { color: #5c5a55; font-size: .85rem; }
 .linha .subiu { color: #b3261e; font-weight: 600; }
 .linha .baixou { color: #1a7f37; font-weight: 600; }
+.tag { display: inline-block; font-size: .75rem; font-weight: 600; line-height: 1.5; padding: 0 8px;
+       border-radius: 99px; white-space: nowrap; }
+.tag.mercado { background: #dcefe1; color: #14612a; }
+.tag.ceasa { background: #ffe9b8; color: #6b4700; }
 </style>"""
 GRUPOS = {"Básicos": "🍚", "Carnes, ovos e leite": "🥩", "Legumes e verduras": "🥕", "Frutas": "🍌"}
+
+
+def etiqueta(item):
+    """Diz de onde é o preço e de que mês."""
+    nome = "Mercado" if item["origem"] == "mercado" else "Ceasa"
+    return f'<span class="tag {item["origem"]}">{nome} · {MESES[item["mes"].month - 1][:3]}/{item["mes"]:%y}</span>'
 
 
 def mostrar(itens):
@@ -111,13 +121,10 @@ def mostrar(itens):
                 classe, seta = ("subiu", "▲ subiu") if item["situacao"] == "caro" else ("baixou", "▼ baixou")
                 diferenca = reais(abs(item["preco"] - item["anterior"]))
                 detalhe = f'<br><small class="{classe}">{seta} {diferenca}</small>'
-            unidade = escape(item["unidade"])
-            if item["mes"] < itens["mes"].max():
-                unidade += f"<br>preço de {MESES[item['mes'].month - 1]}"
             linhas.append(
                 f'<div class="linha"><div class="icone">{item["icone"]}</div>'
-                f'<div class="nome"><b>{escape(item["alimento"])}</b><br><small>{unidade}</small></div>'
-                f'<div class="preco"><b>{reais(item["preco"])}</b>{detalhe}</div></div>')
+                f'<div class="nome"><b>{escape(item["alimento"])}</b><br><small>{escape(item["unidade"])}</small></div>'
+                f'<div class="preco"><b>{reais(item["preco"])}</b>{detalhe}<br>{etiqueta(item)}</div></div>')
         st.markdown(f"#### {icone} {grupo}")
         st.html(ESTILO_LINHAS + "".join(linhas))
 
@@ -233,6 +240,8 @@ elif opcao == LISTA:
                     texto.append(f"{quantidade} x {nome} ({item['unidade']}): {reais(valor)}")
                     st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
                                      f"{quantidade} x {reais(item['preco'])} = **{reais(valor)}**"))
+                if nome in itens.index:
+                    st.html(ESTILO_LINHAS + etiqueta(itens.loc[nome]))
                 with st.container(horizontal=True, vertical_alignment="center"):
                     st.button("➖", key=f"menos_{nome}", on_click=mudar, args=(nome, -1), disabled=quantidade == 1)
                     st.markdown(f"**{quantidade}**", width="content")
@@ -272,6 +281,7 @@ else:
     with st.container(border=True):
         st.markdown(tela(f"**{com_icone(nome)}** ({atual['unidade']})  \n{quando}"))
         st.markdown(tela(f"# {reais(atual['preco'])}"))
+        st.html(ESTILO_LINHAS + etiqueta({"origem": origem, "mes": mes_atual}))
         st.markdown(tela(comparacao))
         if origem == "ceasa":
             aviso = "Este é o preço na Ceasa, onde as feiras e os mercados compram. No mercado, você paga mais."
