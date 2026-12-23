@@ -62,3 +62,9 @@ python exportar_varejo.py
 - IBGE: IPCA, tabela 7060
 
 Este projeto não tem vínculo com o governo.
+
+## Sobre o projeto
+Este é um projeto antigo que eu queria tirar do papel: usar dados públicos para ajudar as pessoas no dia a dia.
+
+## Agradecimentos
+À minha amiga Amanda, que me ajudou neste projeto. 💚
