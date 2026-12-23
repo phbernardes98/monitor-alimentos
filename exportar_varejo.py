@@ -12,7 +12,7 @@ with duckdb.connect("data/alimentos.duckdb", read_only=True) as con:
     novos = con.sql(consulta).df()
 
 alimentos, estados = novos["alimento"].nunique(), novos["uf"].nunique()
-if alimentos < 35 or estados < 27:
+if alimentos < 56 or estados < 27:
     raise SystemExit(f"Só {alimentos} alimentos e {estados} estados. O arquivo antigo foi mantido.")
 
 # Junta com o que já estava publicado: o preço novo vale, e os meses antigos continuam

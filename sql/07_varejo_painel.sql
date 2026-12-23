@@ -1,10 +1,31 @@
 WITH alimentos (alimento, grupo, icone, produto, tipo, unidade, fator) AS (
     VALUES
+    ('Óleo de soja',       'Básicos', '🛢️', 'OLEO DE SOJA', 'REFINADO', 'garrafa de 900 ml', 0.9),
+    ('Açúcar refinado',    'Básicos', '🍬', 'ACUCAR', 'REFINADO', 'pacote de 1 kg', 1),
+    ('Farinha de mandioca torrada', 'Básicos', '🥣', 'FARINHA DE MANDIOCA', 'TORRADA BRANCA', 'pacote de 1 kg', 1),
+    ('Fubá',               'Básicos', '🌽', 'FUBA DE MILHO', 'COMUM AMARELO', 'pacote de 1 kg', 1),
+    ('Biscoito cream cracker', 'Básicos', '🍪', 'BISCOITO', 'CREAM CRACKER', 'pacote de 350 g', 0.35),
+    ('Biscoito maisena',   'Básicos', '🍪', 'BISCOITO', 'MAISENA', 'pacote de 350 g', 0.35),
+    ('Margarina',          'Básicos', '🧈', 'MARGARINA', 'NÃO INFORMADO', 'pote de 500 g', 0.5),
+    ('Refrigerante de cola', 'Básicos', '🥤', 'REFRIGERANTE', 'TIPO COLA', 'garrafa de 2 litros', 2),
+    ('Acém',               'Carnes, ovos e leite', '🥩', 'CARNE BOVINA', 'ACÉM', '1 kg', 1),
+    ('Carne seca',         'Carnes, ovos e leite', '🥩', 'CARNE BOVINA', 'JERKED BEEF', '1 kg', 1),
+    ('Coxa e sobrecoxa',   'Carnes, ovos e leite', '🍗', 'CARNE DE FRANGO', 'COXA E SOBRECOXA', '1 kg', 1),
+    ('Bisteca de porco',   'Carnes, ovos e leite', '🥓', 'CARNE SUINA', 'BISTECA', '1 kg', 1),
+    ('Costela de porco',   'Carnes, ovos e leite', '🥓', 'CARNE SUINA', 'COSTELA', '1 kg', 1),
+    ('Linguiça toscana',   'Carnes, ovos e leite', '🌭', 'CARNE SUINA', 'LINGÜIÇA TOSCANA', '1 kg', 1),
+    ('Tambaqui',           'Carnes, ovos e leite', '🐟', 'TAMBAQUI', 'INTEIRO OU POSTA', '1 kg', 1),
+    ('Filé de tilápia',    'Carnes, ovos e leite', '🐟', 'TILAPIA', 'FILÉ', '1 kg', 1),
+    ('Queijo mussarela',   'Carnes, ovos e leite', '🧀', 'QUEIJO', 'MUSSARELA FATIADO', '100 gramas', 0.1),
+    ('Leite em pó',        'Carnes, ovos e leite', '🥛', 'LEITE DE VACA', 'EM PÓ INTEGRAL', 'pacote de 400 g', 0.4),
+    ('Pimentão',           'Legumes e verduras', '🫑', 'PIMENTAO', 'VERDE', '1 kg', 1),
+    ('Coentro',            'Legumes e verduras', '🌿', 'COENTRO', 'NÃO INFORMADO', '100 gramas', 0.1),
+    ('Mandioca descascada', 'Legumes e verduras', '🍠', 'RAIZ DE MANDIOCA', 'DESCASCADA A VÁCUO', '1 kg', 1),
     ('Arroz',              'Básicos',          '🍚', 'ARROZ', 'LONGO FINO TIPO 1 BE', 'pacote de 5 kg', 5),
     ('Feijão carioca',     'Básicos',          '🫘', 'FEIJAO', 'COMUM CORES TIPO 1', 'pacote de 1 kg', 1),
     ('Feijão preto',       'Básicos',          '🫘', 'FEIJAO', 'COMUM PRETO TIPO 1', 'pacote de 1 kg', 1),
     ('Açúcar',             'Básicos',          '🍬', 'ACUCAR', 'CRISTAL', 'pacote de 1 kg', 1),
-    ('Café',               'Básicos',          '☕', 'CAFE', 'MOÍDO E TORRADO', 'pacote de 500 g', 0.5),
+    ('Café',               'Básicos',          '☕️', 'CAFE', 'MOÍDO E TORRADO', 'pacote de 500 g', 0.5),
     ('Macarrão',           'Básicos',          '🍝', 'MACARRAO', 'ESPAGUETE SÊMOLA', 'pacote de 500 g', 0.5),
     ('Farinha de trigo',   'Básicos',          '🌾', 'FARINHA DE TRIGO', 'NÃO INFORMADO', 'pacote de 1 kg', 1),
     ('Farinha de mandioca','Básicos',          '🥣', 'FARINHA DE MANDIOCA', 'CRUA BRANCA', 'pacote de 1 kg', 1),
@@ -40,4 +61,6 @@ SELECT a.alimento, a.grupo, a.icone, a.unidade, v.uf, v.mes,
        ROUND(v.preco_kg * a.fator, 2) AS preco
 FROM alimentos AS a
 JOIN stg_preco_varejo AS v ON v.produto = a.produto AND v.tipo = a.tipo
+-- há um registro de leite em pó a mais de R$ 100 o kg, fora do padrão dos outros estados
+WHERE NOT (a.alimento = 'Leite em pó' AND v.preco_kg > 80)
 ORDER BY a.grupo, a.alimento, v.uf, v.mes;

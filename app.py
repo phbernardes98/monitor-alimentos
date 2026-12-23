@@ -17,9 +17,8 @@ ESTADOS = {
 }
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
-LISTA_INICIAL = ["Arroz", "Feijão carioca", "Café", "Leite", "Ovos", "Tomate"]
 
-st.set_page_config(page_title="Preço dos Alimentos", page_icon="🛒", layout="centered")
+st.set_page_config(page_title="Alimente-se: preço dos alimentos", page_icon="🛒", layout="centered")
 
 
 @st.cache_data(ttl=600)
@@ -126,11 +125,17 @@ if opcao == CARO_BARATO:
     normais = resumo[resumo["situacao"] == "normal"].sort_values("alimento")
 
     with st.container(border=True):
-        st.markdown(f"**❓ Por que está caro ou barato?**\n\n"
-                    f"Comparamos o preço de **{agora}** com o do mês anterior, **{antes}**.\n\n"
-                    "👍 **Barato:** o preço baixou.\n\n"
-                    "👎 **Caro:** o preço subiu.\n\n"
-                    "👌 **Normal:** quase não mudou.")
+        st.markdown(f"**❓ O que é caro e o que é barato?**\n\n"
+                    f"Comparamos o preço de **{agora}** com o de **{antes}**.")
+        st.markdown(tela(
+            f"👍 **Barato:** o alimento custa **menos** do que em {antes}.\n\n"
+            f"👎 **Caro:** o alimento custa **mais** do que em {antes}.\n\n"
+            "👌 **Normal:** o preço quase não mudou."))
+        if len(caros):
+            exemplo = caros.iloc[0]
+            st.markdown(tela(f"**Exemplo:** {exemplo['alimento']} ({exemplo['unidade']}) custava "
+                             f"{reais(exemplo['anterior'])} em {antes} e foi para {reais(exemplo['preco'])} em {agora}. "
+                             "Por isso, está **caro**."))
 
     def falar(itens):
         return ". ".join(f"{i.alimento}, {i.unidade}, {reais(i.preco)}" for i in itens.itertuples())
@@ -155,53 +160,88 @@ if opcao == CARO_BARATO:
     cartoes(normais, antes)
 
 elif opcao == LISTA:
-    st.subheader("Toque no que você vai comprar")
-    escolhidos = st.pills("Alimentos", nomes, selection_mode="multi", format_func=com_icone,
-                          default=[n for n in LISTA_INICIAL if n in nomes], label_visibility="collapsed",
-                          key=f"itens_{uf}")
-    if not escolhidos:
-        st.info("Toque em um alimento para começar a sua lista.")
+    lista = st.session_state.setdefault("lista", {})  # começa vazia: {alimento: quantidade}
+    itens = resumo.set_index("alimento")
+
+    def adicionar():
+        escolhido = st.session_state["novo_alimento"]
+        if escolhido:
+            lista[escolhido] = lista.get(escolhido, 0) + 1
+        st.session_state["novo_alimento"] = None
+
+    def mudar(nome, quanto):
+        lista[nome] = max(1, lista[nome] + quanto)
+
+    st.subheader("O que você vai comprar?")
+    st.selectbox("**Escolha um alimento para colocar na lista**", [n for n in nomes if n not in lista],
+                 index=None, format_func=com_icone, placeholder="Toque aqui para escolher",
+                 key="novo_alimento", on_change=adicionar)
+
+    if not lista:
+        st.info("Sua lista está vazia. Escolha o primeiro alimento.")
     else:
-        st.subheader("Quantos você vai levar?")
-        itens = resumo.set_index("alimento")
+        st.subheader("Sua lista")
         total, texto = 0.0, []
-        for nome in escolhidos:
-            item = itens.loc[nome]
-            quantidade = st.number_input(tela(f"**{com_icone(nome)}** ({item['unidade']}): {reais(item['preco'])}"),
-                                         min_value=1, max_value=99, value=1, step=1, key=f"q_{uf}_{nome}")
-            total += quantidade * item["preco"]
-            texto.append(f"{quantidade} x {nome} ({item['unidade']}): {reais(quantidade * item['preco'])}")
+        for nome, quantidade in lista.items():
+            with st.container(border=True):
+                if nome in itens.index:
+                    item = itens.loc[nome]
+                    valor = quantidade * item["preco"]
+                    total += valor
+                    texto.append(f"{quantidade} x {nome} ({item['unidade']}): {reais(valor)}")
+                    st.markdown(tela(f"**{com_icone(nome)}** ({item['unidade']})  \n"
+                                     f"{quantidade} x {reais(item['preco'])} = **{reais(valor)}**"))
+                else:
+                    st.markdown(f"**{nome}**  \nSem preço neste estado. Não entra na conta.")
+                with st.container(horizontal=True, vertical_alignment="center"):
+                    st.button("➖", key=f"menos_{nome}", on_click=mudar, args=(nome, -1), disabled=quantidade == 1)
+                    st.markdown(f"**{quantidade}**", width="content")
+                    st.button("➕", key=f"mais_{nome}", on_click=mudar, args=(nome, 1), disabled=quantidade >= 99)
+                    st.button("🗑️ Tirar", key=f"tirar_{nome}", on_click=lista.pop, args=(nome, None))
 
         with st.container(border=True):
             st.markdown("**Sua compra vai dar mais ou menos:**")
             st.markdown(tela(f"# {reais(total)}"))
         ouvir(f"Sua compra vai dar mais ou menos {reais(total)}.")
-        mensagem = "🛒 Minha lista\n" + "\n".join(texto) + f"\n\nTotal, mais ou menos: {reais(total)}"
-        st.link_button("💬 Mandar a lista no WhatsApp", f"https://wa.me/?text={quote(mensagem)}", width="stretch")
+        if texto:
+            mensagem = "🛒 Minha lista\n" + "\n".join(texto) + f"\n\nTotal, mais ou menos: {reais(total)}"
+            st.link_button("💬 Mandar a lista no WhatsApp", f"https://wa.me/?text={quote(mensagem)}", width="stretch")
+        st.button("🗑️ Limpar a lista toda", on_click=lista.clear, width="stretch")
 
 else:
     nome = st.selectbox("**Qual alimento?**", nomes, format_func=com_icone,
                         index=nomes.index("Tomate") if "Tomate" in nomes else 0)
-    historico = do_estado[do_estado["alimento"] == nome].sort_values("mes")
-    primeiro, atual = historico.iloc[0], historico.iloc[-1]
-    diferenca = atual["preco"] - primeiro["preco"]
+    historico = do_estado[do_estado["alimento"] == nome].set_index("mes").sort_index()
+    atual, mes_atual = historico.iloc[-1], historico.index[-1]
+    mes_antes = mes_atual - pd.DateOffset(months=1)
+    quando = f"Em {nome_mes(mes_atual)}"
 
-    if abs(diferenca) < 0.05:
-        mudou = "O preço quase não mudou."
+    if mes_antes in historico.index:
+        preco_antes = historico.loc[mes_antes, "preco"]
+        diferenca = atual["preco"] - preco_antes
+        if abs(diferenca) < 0.05:
+            mudou = "O preço quase não mudou."
+        else:
+            mudou = f"{'Subiu' if diferenca > 0 else 'Baixou'} {reais(abs(diferenca))}."
+        comparacao = f"No mês anterior, {MESES[mes_antes.month - 1]}, custava {reais(preco_antes)}. {mudou}"
     else:
-        mudou = f"{'Subiu' if diferenca > 0 else 'Baixou'} {reais(abs(diferenca))}."
+        comparacao = "Não temos o preço do mês anterior para comparar."
 
     with st.container(border=True):
-        st.markdown(f"**{com_icone(nome)}** ({atual['unidade']})")
+        st.markdown(tela(f"**{com_icone(nome)}** ({atual['unidade']})  \n{quando}"))
         st.markdown(tela(f"# {reais(atual['preco'])}"))
-        st.markdown(tela(f"Em {nome_mes(primeiro['mes'])} custava **{reais(primeiro['preco'])}**. **{mudou}**"))
-    ouvir(f"{nome}, {atual['unidade']}. Em {nome_mes(atual['mes'])}, {reais(atual['preco'])}. "
-          f"Em {nome_mes(primeiro['mes'])}, custava {reais(primeiro['preco'])}. {mudou}")
+        st.markdown(tela(comparacao))
+    ouvir(f"{nome}, {atual['unidade']}. {quando}, {reais(atual['preco'])}. {comparacao}")
 
     st.subheader("Preço em cada mês")
+    # Todos os meses em ordem, mesmo os que ficaram sem pesquisa
+    meses = pd.date_range(mes_atual - pd.DateOffset(months=11), mes_atual, freq="MS")
+    meses = meses[meses >= dados["mes"].min()]
+    historico = historico["preco"].reindex(meses).rename_axis("mes").reset_index()
     historico = historico.assign(
         nome_mes=[f"{MESES[m.month - 1][:3]}/{m:%y}" for m in historico["mes"]],
-        texto=historico["preco"].map(reais), agora=historico["mes"] == atual["mes"])
+        texto=[reais(p) if pd.notna(p) else "sem preço" for p in historico["preco"]],
+        agora=historico["mes"] == mes_atual, preco=historico["preco"].fillna(0))
     base = alt.Chart(historico).encode(
         y=alt.Y("nome_mes:N", title=None, sort=None, axis=alt.Axis(labelFontSize=16, ticks=False, domain=False)),
         x=alt.X("preco:Q", axis=None, scale=alt.Scale(domain=[0, historico["preco"].max() * 1.25])))
@@ -211,7 +251,7 @@ else:
     valores = base.mark_text(align="left", dx=6, fontSize=16, color="#333333").encode(text="texto:N")
     st.altair_chart((barras + valores).properties(height=alt.Step(36)), width="stretch")
 
-    outros = dados[(dados["alimento"] == nome) & (dados["mes"] == atual["mes"])].sort_values("preco")
+    outros = dados[(dados["alimento"] == nome) & (dados["mes"] == mes_atual)].sort_values("preco")
     if len(outros) > 1:
         menor, maior = outros.iloc[0], outros.iloc[-1]
         st.subheader("No Brasil")

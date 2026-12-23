@@ -31,11 +31,11 @@ FRUTAS = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 130">
   <ellipse cx="0" cy="64" rx="29" ry="42" fill="#f0a11e"/>
   <path d="M-24 42 L20 92 M-29 62 L6 103 M-8 24 L28 68 M24 42 L-20 92 M29 62 L-6 103 M8 24 L-28 68" stroke="#b96f0c" stroke-width="3"/>
 </g>
-<g transform="translate(165 20)">
-  <path d="M-22 6 C-34 6 -40 24 -34 44 C-28 66 -14 74 0 74 C14 74 28 66 34 44 C40 24 34 6 22 6 C10 0 -10 0 -22 6Z" fill="#e8472b"/>
-  <path d="M-22 22 C-28 32 -27 44 -20 54" stroke="#ff9a78" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <path d="M-16 74 C-20 94 -2 104 12 94 C24 86 18 76 8 72Z" fill="#7a5a3a"/>
-  <path d="M0 4 V-12" stroke="#4e7a2c" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(165 28)">
+  <path d="M-50 10 A50 50 0 0 0 50 10 Z" fill="#2c8f45"/>
+  <path d="M-43 10 A43 43 0 0 0 43 10 Z" fill="#e9f5c9"/>
+  <path d="M-38 10 A38 38 0 0 0 38 10 Z" fill="#e5383b"/>
+  <path d="M-20 18 v6 M0 18 v6 M20 18 v6 M-11 31 v6 M11 31 v6" stroke="#2b1a12" stroke-width="5" stroke-linecap="round"/>
 </g>
 <g transform="translate(270 14)" stroke="#c98f00" stroke-width="2">
   <path d="M8 4 C-52 26 -52 82 -6 104 C-24 76 -16 38 18 12Z" fill="#ffd33d"/>
@@ -66,6 +66,7 @@ def aplicar_visual():
     st.html(f"""<style>
     .stApp {{ background: {CREME} url("{imagem(ONDAS)}"); }}
     [data-testid="stHeader"] {{ background: transparent; }}
+    [data-testid="stHeaderActionElements"] {{ display: none; }}
     .stMainBlockContainer {{
         background: #ffffff; border-radius: 0 0 24px 24px;
         padding-top: 0; box-shadow: 0 4px 24px rgba(90, 60, 0, .18);
@@ -78,7 +79,7 @@ def aplicar_visual():
     </style>
     <div class="feira">
       <img class="toldo" src="{imagem(toldo())}" alt="">
-      <img class="frutas" src="{imagem(FRUTAS)}" alt="Abacaxi, caju, banana, tomate, milho e manga">
-      <h1>Preço dos Alimentos</h1>
-      <p>Veja o que está <b>caro</b> e o que está <b>barato</b> no seu estado.</p>
+      <img class="frutas" src="{imagem(FRUTAS)}" alt="Abacaxi, melancia, banana, tomate, milho e manga">
+      <h1>Alimente-se</h1>
+      <p><b>Preço dos alimentos</b> no seu estado: veja o que está caro e o que está barato.</p>
     </div>""")

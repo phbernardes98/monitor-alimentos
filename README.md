@@ -1,6 +1,6 @@
 ### 👉 [Abrir o painel](https://preco-dos-alimentos.streamlit.app)
 
-# Preço dos Alimentos
+# Alimente-se: preço dos alimentos
 
 **Painel simples que mostra o que está caro e o que está barato em cada estado do Brasil.**
 
@@ -13,7 +13,7 @@ Feito para qualquer pessoa usar, inclusive quem tem pouca leitura: frases curtas
 - Montar uma lista de compras, ver o total e mandar pelo WhatsApp
 - Ver o preço de um alimento mês a mês
 
-São 35 alimentos. Nem todos têm preço em todos os estados.
+São 56 alimentos. Nem todos têm preço em todos os estados.
 
 ## Como funciona
 ```
@@ -31,7 +31,7 @@ A consulta está em [`sql/05_defasagem.sql`](sql/05_defasagem.sql).
 ## Decisões de tratamento
 - "Caro" e "barato" significam mais de 5% acima ou abaixo do mês anterior, no mesmo estado.
 - Os preços por kg foram convertidos para a embalagem comum: arroz de 5 kg, café de 500 g, dúzia de ovos.
-- O óleo de soja ficou de fora, porque não foi possível confirmar a conversão de kg para garrafa.
+- A Conab informa o óleo por kg. A garrafa de 900 ml foi calculada como 0,9 do valor, conta que ficou próxima dos preços de mercado em Belo Horizonte.
 - 67.255 linhas repetidas da base das Ceasas, todas com o mesmo preço, foram removidas.
 
 ## Limitações
