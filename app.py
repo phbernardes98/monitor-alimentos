@@ -5,6 +5,8 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+from visual import aplicar_visual
+
 ESTADOS = {
     "AC": "Acre", "AL": "Alagoas", "AM": "Amazonas", "AP": "Amapá", "BA": "Bahia", "CE": "Ceará",
     "DF": "Distrito Federal", "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão",
@@ -92,8 +94,7 @@ def cartoes(itens, mes_anterior):
 dados = carregar()
 ultimo_mes = dados["mes"].max()
 
-st.title("Preço dos Alimentos")
-st.markdown("Veja o que está **caro** e o que está **barato** no seu estado.")
+aplicar_visual()
 
 siglas = sorted(ESTADOS, key=ESTADOS.get)
 inicial = st.query_params.get("uf", "MG")
