@@ -130,7 +130,7 @@ limite AS (
     FROM stg_preco_atacado
 ),
 ceasa_mes AS (
-    SELECT DATE_TRUNC('month', data)::DATE AS mes, uf, ceasa, produto, AVG(preco) AS preco
+    SELECT DATE_TRUNC('month', data)::DATE AS mes, uf, ceasa, produto, AVG(CAST(preco AS DECIMAL(12, 4))) AS preco
     FROM stg_preco_atacado, limite
     WHERE data < fim AND data >= fim - INTERVAL 13 MONTH
     GROUP BY ALL
