@@ -1,0 +1,54 @@
+name: Atualizar preços
+
+on:
+  schedule:
+    - cron: "17 9 * * 2"   # toda terça, 6h17 em Brasília
+  workflow_dispatch:        # permite rodar pelo botão no site do GitHub
+
+permissions:
+  contents: write           # para poder salvar os preços novos
+
+concurrency:
+  group: atualizar-precos
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Instalar bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Baixar os dados da Conab
+        run: |
+          python conab_varejo.py
+          python conab_precos.py --baixar
+
+      - name: Gerar o arquivo do painel
+        run: python exportar_varejo.py
+
+      - name: Testar o painel antes de publicar
+        run: |
+          python -c "
+          from streamlit.testing.v1 import AppTest
+          painel = AppTest.from_file('app.py', default_timeout=60).run()
+          assert not painel.exception, painel.exception
+          print('Painel abriu sem erros')
+          "
+
+      - name: Publicar, se houver preço novo
+        run: |
+          if git diff --quiet -- painel/precos_varejo.csv; then
+            echo "Nenhum preço novo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add painel/precos_varejo.csv
+          git commit -m "data: atualiza precos automaticamente"
+          git push
