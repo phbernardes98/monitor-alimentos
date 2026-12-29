@@ -1,0 +1,5307 @@
+nivel,local,fruta,mes,indice,anos
+estado,AL,Abacate,1,1.17,3
+estado,AL,Abacate,2,0.99,3
+estado,AL,Abacate,3,0.96,3
+estado,AL,Abacate,4,0.81,3
+estado,AL,Abacate,5,0.86,3
+estado,AL,Abacate,6,0.86,3
+estado,AL,Abacate,9,0.89,3
+estado,AL,Abacate,10,1.11,3
+estado,AL,Abacate,11,1.09,4
+estado,AL,Abacate,12,1.05,3
+estado,AL,Abacaxi,1,1.34,3
+estado,AL,Abacaxi,2,1.39,3
+estado,AL,Abacaxi,3,1.14,3
+estado,AL,Abacaxi,4,1.08,3
+estado,AL,Abacaxi,5,0.81,3
+estado,AL,Abacaxi,6,0.94,3
+estado,AL,Abacaxi,9,0.91,3
+estado,AL,Abacaxi,10,0.76,3
+estado,AL,Abacaxi,11,0.87,4
+estado,AL,Abacaxi,12,0.8,3
+estado,AL,Banana nanica,9,0.94,3
+estado,AL,Banana nanica,10,0.94,3
+estado,AL,Banana nanica,11,0.96,3
+estado,AL,Banana prata,1,0.82,3
+estado,AL,Banana prata,2,0.94,3
+estado,AL,Banana prata,3,1.06,3
+estado,AL,Banana prata,4,1.11,3
+estado,AL,Banana prata,5,1.05,3
+estado,AL,Banana prata,6,1.05,3
+estado,AL,Banana prata,9,0.97,3
+estado,AL,Banana prata,10,0.91,3
+estado,AL,Banana prata,11,0.88,4
+estado,AL,Banana prata,12,0.82,3
+estado,AL,Coco verde,1,0.99,3
+estado,AL,Coco verde,2,1.0,3
+estado,AL,Coco verde,3,1.1,3
+estado,AL,Coco verde,4,1.08,3
+estado,AL,Coco verde,5,1.06,3
+estado,AL,Coco verde,6,0.98,3
+estado,AL,Coco verde,9,0.97,3
+estado,AL,Coco verde,10,0.96,3
+estado,AL,Coco verde,11,0.97,4
+estado,AL,Coco verde,12,0.99,3
+estado,AL,Goiaba,1,1.12,3
+estado,AL,Goiaba,2,1.01,3
+estado,AL,Goiaba,3,1.01,3
+estado,AL,Goiaba,4,1.0,3
+estado,AL,Goiaba,5,0.9,3
+estado,AL,Goiaba,6,0.94,3
+estado,AL,Goiaba,9,0.91,3
+estado,AL,Goiaba,10,0.91,3
+estado,AL,Goiaba,11,1.04,4
+estado,AL,Goiaba,12,1.19,3
+estado,AL,Laranja,1,0.89,3
+estado,AL,Laranja,2,0.94,3
+estado,AL,Laranja,3,0.94,3
+estado,AL,Laranja,4,1.01,3
+estado,AL,Laranja,5,1.0,3
+estado,AL,Laranja,6,0.97,3
+estado,AL,Laranja,9,0.89,3
+estado,AL,Laranja,10,1.1,3
+estado,AL,Laranja,11,1.0,4
+estado,AL,Laranja,12,0.96,3
+estado,AL,Limão,1,0.92,3
+estado,AL,Limão,2,0.7,3
+estado,AL,Limão,3,0.66,3
+estado,AL,Limão,4,0.73,3
+estado,AL,Limão,5,0.71,3
+estado,AL,Limão,6,0.56,3
+estado,AL,Limão,9,1.39,3
+estado,AL,Limão,10,1.99,3
+estado,AL,Limão,11,1.55,4
+estado,AL,Limão,12,0.98,3
+estado,AL,Mamão,1,0.92,3
+estado,AL,Mamão,2,0.86,3
+estado,AL,Mamão,3,1.0,3
+estado,AL,Mamão,4,1.0,3
+estado,AL,Mamão,5,1.0,3
+estado,AL,Mamão,6,0.94,3
+estado,AL,Mamão,9,1.01,3
+estado,AL,Mamão,10,0.98,3
+estado,AL,Mamão,11,1.08,4
+estado,AL,Mamão,12,0.95,3
+estado,AL,Mamão papaia,1,1.0,3
+estado,AL,Mamão papaia,2,0.95,3
+estado,AL,Mamão papaia,3,1.0,3
+estado,AL,Mamão papaia,4,1.0,3
+estado,AL,Mamão papaia,5,1.0,3
+estado,AL,Mamão papaia,6,1.0,3
+estado,AL,Mamão papaia,9,1.03,3
+estado,AL,Mamão papaia,10,0.99,3
+estado,AL,Mamão papaia,11,1.01,4
+estado,AL,Mamão papaia,12,1.0,3
+estado,AL,Manga,1,0.98,3
+estado,AL,Manga,2,0.8,3
+estado,AL,Manga,3,0.92,3
+estado,AL,Manga,4,0.87,3
+estado,AL,Manga,5,0.93,3
+estado,AL,Manga,6,0.98,3
+estado,AL,Manga,9,1.23,3
+estado,AL,Manga,10,0.97,3
+estado,AL,Manga,11,0.94,4
+estado,AL,Manga,12,1.03,3
+estado,AL,Maracujá,1,1.03,3
+estado,AL,Maracujá,2,1.05,3
+estado,AL,Maracujá,3,1.04,3
+estado,AL,Maracujá,4,0.97,3
+estado,AL,Maracujá,5,0.8,3
+estado,AL,Maracujá,6,0.85,3
+estado,AL,Maracujá,9,1.01,3
+estado,AL,Maracujá,10,1.08,3
+estado,AL,Maracujá,11,1.03,4
+estado,AL,Maracujá,12,1.04,3
+estado,AL,Maçã,1,1.0,3
+estado,AL,Maçã,2,1.05,3
+estado,AL,Maçã,3,1.0,3
+estado,AL,Maçã,4,1.0,3
+estado,AL,Maçã,5,1.0,3
+estado,AL,Maçã,6,1.0,3
+estado,AL,Maçã,9,0.98,3
+estado,AL,Maçã,10,1.04,3
+estado,AL,Maçã,11,1.04,4
+estado,AL,Maçã,12,1.0,3
+estado,AL,Melancia,1,0.97,3
+estado,AL,Melancia,2,0.86,3
+estado,AL,Melancia,3,0.99,3
+estado,AL,Melancia,4,0.94,3
+estado,AL,Melancia,5,1.1,3
+estado,AL,Melancia,6,1.16,3
+estado,AL,Melancia,9,1.02,3
+estado,AL,Melancia,10,0.92,3
+estado,AL,Melancia,11,0.9,4
+estado,AL,Melancia,12,0.96,3
+estado,AL,Melão,1,0.94,3
+estado,AL,Melão,2,0.99,3
+estado,AL,Melão,3,0.97,3
+estado,AL,Melão,4,1.03,3
+estado,AL,Melão,5,1.16,3
+estado,AL,Melão,6,1.21,3
+estado,AL,Melão,9,1.05,3
+estado,AL,Melão,10,0.99,3
+estado,AL,Melão,11,0.92,4
+estado,AL,Melão,12,0.98,3
+estado,AL,Morango,1,0.97,3
+estado,AL,Morango,2,0.95,3
+estado,AL,Morango,3,1.07,3
+estado,AL,Morango,4,1.16,3
+estado,AL,Morango,5,1.24,3
+estado,AL,Morango,6,1.0,3
+estado,AL,Morango,9,0.76,3
+estado,AL,Morango,10,0.94,3
+estado,AL,Morango,11,0.96,4
+estado,AL,Morango,12,0.99,3
+estado,AL,Pera,1,1.0,3
+estado,AL,Pera,2,1.0,3
+estado,AL,Pera,3,1.0,3
+estado,AL,Pera,4,1.0,3
+estado,AL,Pera,5,1.0,3
+estado,AL,Pera,6,1.0,3
+estado,AL,Pera,9,1.0,3
+estado,AL,Pera,10,0.95,3
+estado,AL,Pera,11,0.98,4
+estado,AL,Pera,12,1.0,3
+estado,AL,Tangerina,1,1.19,3
+estado,AL,Tangerina,3,1.29,3
+estado,AL,Tangerina,4,1.17,3
+estado,AL,Tangerina,5,0.86,3
+estado,AL,Tangerina,6,0.75,3
+estado,AL,Tangerina,9,0.77,3
+estado,AL,Tangerina,10,0.97,3
+estado,AL,Tangerina,11,0.98,4
+estado,AL,Tangerina,12,1.02,3
+estado,AL,Uva Itália,1,1.13,3
+estado,AL,Uva Itália,2,1.1,3
+estado,AL,Uva Itália,3,1.04,3
+estado,AL,Uva Itália,4,1.0,3
+estado,AL,Uva Itália,5,0.91,3
+estado,AL,Uva Itália,6,0.9,3
+estado,AL,Uva Itália,9,0.89,3
+estado,AL,Uva Itália,10,1.03,3
+estado,AL,Uva Itália,11,1.1,4
+estado,AL,Uva Itália,12,1.03,3
+estado,AL,Uva Niágara,9,0.93,3
+estado,AL,Uva Niágara,10,1.11,3
+estado,AL,Uva Niágara,11,1.12,3
+estado,AL,Uva rubi,1,1.09,3
+estado,AL,Uva rubi,2,1.07,3
+estado,AL,Uva rubi,3,1.06,3
+estado,AL,Uva rubi,4,1.0,3
+estado,AL,Uva rubi,5,0.92,3
+estado,AL,Uva rubi,6,0.84,3
+estado,AL,Uva rubi,9,0.9,3
+estado,AL,Uva rubi,10,1.13,3
+estado,AL,Uva rubi,11,1.07,4
+estado,AL,Uva rubi,12,1.11,3
+estado,BA,Abacate,1,1.22,4
+estado,BA,Abacate,2,0.97,4
+estado,BA,Abacate,3,0.82,4
+estado,BA,Abacate,4,0.71,4
+estado,BA,Abacate,5,0.74,4
+estado,BA,Abacate,6,0.85,4
+estado,BA,Abacate,7,0.9,4
+estado,BA,Abacate,8,0.9,3
+estado,BA,Abacate,9,0.99,4
+estado,BA,Abacate,10,1.05,4
+estado,BA,Abacate,11,1.22,4
+estado,BA,Abacate,12,1.46,4
+estado,BA,Abacaxi,1,1.02,4
+estado,BA,Abacaxi,2,1.1,4
+estado,BA,Abacaxi,3,1.02,4
+estado,BA,Abacaxi,4,1.03,4
+estado,BA,Abacaxi,5,1.0,4
+estado,BA,Abacaxi,6,1.01,4
+estado,BA,Abacaxi,7,0.98,4
+estado,BA,Abacaxi,8,0.94,3
+estado,BA,Abacaxi,9,0.91,4
+estado,BA,Abacaxi,10,0.92,4
+estado,BA,Abacaxi,11,0.95,4
+estado,BA,Abacaxi,12,0.99,4
+estado,BA,Banana nanica,1,1.0,4
+estado,BA,Banana nanica,2,0.99,4
+estado,BA,Banana nanica,3,0.99,4
+estado,BA,Banana nanica,4,0.98,4
+estado,BA,Banana nanica,5,1.01,4
+estado,BA,Banana nanica,6,1.04,4
+estado,BA,Banana nanica,7,1.02,4
+estado,BA,Banana nanica,8,1.0,3
+estado,BA,Banana nanica,9,1.0,4
+estado,BA,Banana nanica,10,0.98,4
+estado,BA,Banana nanica,11,0.97,4
+estado,BA,Banana nanica,12,0.98,4
+estado,BA,Banana prata,1,0.97,4
+estado,BA,Banana prata,2,1.13,4
+estado,BA,Banana prata,3,1.14,4
+estado,BA,Banana prata,4,1.08,4
+estado,BA,Banana prata,5,1.04,4
+estado,BA,Banana prata,6,0.96,4
+estado,BA,Banana prata,7,0.93,4
+estado,BA,Banana prata,8,0.97,3
+estado,BA,Banana prata,9,0.94,4
+estado,BA,Banana prata,10,0.87,4
+estado,BA,Banana prata,11,0.85,4
+estado,BA,Banana prata,12,0.98,4
+estado,BA,Coco verde,1,1.14,4
+estado,BA,Coco verde,2,1.13,4
+estado,BA,Coco verde,3,1.09,4
+estado,BA,Coco verde,4,1.1,4
+estado,BA,Coco verde,5,1.04,4
+estado,BA,Coco verde,6,0.91,4
+estado,BA,Coco verde,7,0.85,4
+estado,BA,Coco verde,8,0.85,3
+estado,BA,Coco verde,9,0.84,4
+estado,BA,Coco verde,10,0.9,4
+estado,BA,Coco verde,11,0.94,4
+estado,BA,Coco verde,12,0.92,4
+estado,BA,Goiaba,1,1.06,4
+estado,BA,Goiaba,2,0.94,4
+estado,BA,Goiaba,3,1.03,4
+estado,BA,Goiaba,4,0.98,4
+estado,BA,Goiaba,5,1.02,4
+estado,BA,Goiaba,6,1.05,4
+estado,BA,Goiaba,7,0.98,4
+estado,BA,Goiaba,8,0.91,3
+estado,BA,Goiaba,9,0.9,4
+estado,BA,Goiaba,10,1.01,4
+estado,BA,Goiaba,11,1.03,4
+estado,BA,Goiaba,12,1.07,4
+estado,BA,Laranja,1,1.12,4
+estado,BA,Laranja,2,1.1,4
+estado,BA,Laranja,3,1.12,4
+estado,BA,Laranja,4,1.08,4
+estado,BA,Laranja,5,0.97,4
+estado,BA,Laranja,6,0.92,4
+estado,BA,Laranja,7,0.84,4
+estado,BA,Laranja,8,0.82,3
+estado,BA,Laranja,9,0.89,4
+estado,BA,Laranja,10,0.97,4
+estado,BA,Laranja,11,1.01,4
+estado,BA,Laranja,12,1.02,4
+estado,BA,Limão,1,0.75,4
+estado,BA,Limão,2,0.64,4
+estado,BA,Limão,3,0.67,4
+estado,BA,Limão,4,0.76,4
+estado,BA,Limão,5,0.65,4
+estado,BA,Limão,6,0.68,4
+estado,BA,Limão,7,0.81,4
+estado,BA,Limão,8,1.19,3
+estado,BA,Limão,9,1.55,4
+estado,BA,Limão,10,1.77,4
+estado,BA,Limão,11,1.44,4
+estado,BA,Limão,12,0.94,4
+estado,BA,Mamão,1,0.94,4
+estado,BA,Mamão,2,0.93,4
+estado,BA,Mamão,3,1.05,4
+estado,BA,Mamão,4,1.02,4
+estado,BA,Mamão,5,0.88,4
+estado,BA,Mamão,6,0.91,4
+estado,BA,Mamão,7,0.93,4
+estado,BA,Mamão,8,1.01,3
+estado,BA,Mamão,9,1.03,4
+estado,BA,Mamão,10,1.07,4
+estado,BA,Mamão,11,1.05,4
+estado,BA,Mamão,12,1.06,4
+estado,BA,Mamão papaia,1,1.02,4
+estado,BA,Mamão papaia,2,1.0,4
+estado,BA,Mamão papaia,3,0.99,4
+estado,BA,Mamão papaia,4,1.03,4
+estado,BA,Mamão papaia,5,1.03,4
+estado,BA,Mamão papaia,6,1.0,4
+estado,BA,Mamão papaia,7,0.96,4
+estado,BA,Mamão papaia,8,0.98,3
+estado,BA,Mamão papaia,9,0.99,4
+estado,BA,Mamão papaia,10,1.01,4
+estado,BA,Mamão papaia,11,1.03,4
+estado,BA,Mamão papaia,12,1.03,4
+estado,BA,Manga,1,0.87,4
+estado,BA,Manga,2,0.91,4
+estado,BA,Manga,3,1.09,4
+estado,BA,Manga,4,0.85,4
+estado,BA,Manga,5,1.02,4
+estado,BA,Manga,6,1.41,4
+estado,BA,Manga,7,1.01,4
+estado,BA,Manga,8,1.12,3
+estado,BA,Manga,9,1.0,4
+estado,BA,Manga,10,0.86,4
+estado,BA,Manga,11,0.67,4
+estado,BA,Manga,12,0.79,4
+estado,BA,Maracujá,1,1.14,4
+estado,BA,Maracujá,2,1.07,4
+estado,BA,Maracujá,3,0.99,4
+estado,BA,Maracujá,4,0.82,4
+estado,BA,Maracujá,5,0.93,4
+estado,BA,Maracujá,6,0.85,4
+estado,BA,Maracujá,7,0.72,4
+estado,BA,Maracujá,8,0.75,3
+estado,BA,Maracujá,9,1.02,4
+estado,BA,Maracujá,10,0.98,4
+estado,BA,Maracujá,11,0.99,4
+estado,BA,Maracujá,12,1.33,4
+estado,BA,Maçã,1,1.15,4
+estado,BA,Maçã,2,1.06,4
+estado,BA,Maçã,3,1.0,4
+estado,BA,Maçã,4,0.93,4
+estado,BA,Maçã,5,0.9,4
+estado,BA,Maçã,6,0.98,4
+estado,BA,Maçã,7,0.85,4
+estado,BA,Maçã,8,0.98,3
+estado,BA,Maçã,9,0.98,4
+estado,BA,Maçã,10,1.05,4
+estado,BA,Maçã,11,1.04,4
+estado,BA,Maçã,12,1.15,4
+estado,BA,Melancia,1,1.12,4
+estado,BA,Melancia,2,0.98,4
+estado,BA,Melancia,3,1.08,4
+estado,BA,Melancia,4,1.09,4
+estado,BA,Melancia,5,1.07,4
+estado,BA,Melancia,6,1.01,4
+estado,BA,Melancia,7,0.96,4
+estado,BA,Melancia,8,0.97,3
+estado,BA,Melancia,9,0.96,4
+estado,BA,Melancia,10,0.79,4
+estado,BA,Melancia,11,0.83,4
+estado,BA,Melancia,12,0.87,4
+estado,BA,Melão,1,0.89,4
+estado,BA,Melão,2,0.88,4
+estado,BA,Melão,3,1.02,4
+estado,BA,Melão,4,1.13,4
+estado,BA,Melão,5,1.24,4
+estado,BA,Melão,6,1.1,4
+estado,BA,Melão,7,0.91,4
+estado,BA,Melão,8,0.88,3
+estado,BA,Melão,9,0.95,4
+estado,BA,Melão,10,0.92,4
+estado,BA,Melão,11,0.83,4
+estado,BA,Melão,12,0.92,4
+estado,BA,Morango,1,0.92,4
+estado,BA,Morango,2,0.87,4
+estado,BA,Morango,3,1.01,4
+estado,BA,Morango,4,1.19,4
+estado,BA,Morango,5,1.16,4
+estado,BA,Morango,6,1.1,4
+estado,BA,Morango,7,0.99,4
+estado,BA,Morango,8,0.83,3
+estado,BA,Morango,9,0.7,4
+estado,BA,Morango,10,0.87,4
+estado,BA,Morango,11,0.94,4
+estado,BA,Morango,12,1.03,4
+estado,BA,Pera,1,1.06,4
+estado,BA,Pera,2,1.1,4
+estado,BA,Pera,3,1.07,4
+estado,BA,Pera,4,1.02,4
+estado,BA,Pera,5,0.99,4
+estado,BA,Pera,6,0.94,4
+estado,BA,Pera,7,0.93,4
+estado,BA,Pera,8,0.91,3
+estado,BA,Pera,9,0.9,4
+estado,BA,Pera,10,0.96,4
+estado,BA,Pera,11,0.98,4
+estado,BA,Pera,12,1.07,4
+estado,BA,Tangerina,1,1.28,4
+estado,BA,Tangerina,2,1.24,4
+estado,BA,Tangerina,3,1.1,4
+estado,BA,Tangerina,4,0.93,4
+estado,BA,Tangerina,5,0.83,4
+estado,BA,Tangerina,6,0.82,4
+estado,BA,Tangerina,7,0.87,4
+estado,BA,Tangerina,8,0.8,3
+estado,BA,Tangerina,9,0.86,4
+estado,BA,Tangerina,10,0.94,4
+estado,BA,Tangerina,11,1.16,4
+estado,BA,Tangerina,12,1.2,4
+estado,BA,Uva Itália,1,1.06,4
+estado,BA,Uva Itália,2,1.08,4
+estado,BA,Uva Itália,3,1.01,4
+estado,BA,Uva Itália,4,1.09,4
+estado,BA,Uva Itália,5,1.03,4
+estado,BA,Uva Itália,6,0.85,4
+estado,BA,Uva Itália,7,0.86,4
+estado,BA,Uva Itália,8,0.81,3
+estado,BA,Uva Itália,9,0.97,4
+estado,BA,Uva Itália,10,1.13,4
+estado,BA,Uva Itália,11,1.11,4
+estado,BA,Uva Itália,12,1.11,4
+estado,CE,Abacate,1,1.04,4
+estado,CE,Abacate,2,0.92,4
+estado,CE,Abacate,3,0.74,4
+estado,CE,Abacate,4,0.78,4
+estado,CE,Abacate,5,0.83,4
+estado,CE,Abacate,6,0.93,3
+estado,CE,Abacate,7,1.05,3
+estado,CE,Abacate,8,1.09,3
+estado,CE,Abacate,9,1.08,4
+estado,CE,Abacate,10,1.15,4
+estado,CE,Abacate,11,1.18,4
+estado,CE,Abacate,12,1.13,4
+estado,CE,Abacaxi,1,1.0,4
+estado,CE,Abacaxi,2,1.05,4
+estado,CE,Abacaxi,3,1.07,4
+estado,CE,Abacaxi,4,1.01,4
+estado,CE,Abacaxi,5,1.02,4
+estado,CE,Abacaxi,6,1.01,3
+estado,CE,Abacaxi,7,0.98,3
+estado,CE,Abacaxi,8,0.96,3
+estado,CE,Abacaxi,9,0.92,4
+estado,CE,Abacaxi,10,0.89,4
+estado,CE,Abacaxi,11,0.97,4
+estado,CE,Abacaxi,12,1.0,4
+estado,CE,Banana nanica,1,0.96,4
+estado,CE,Banana nanica,2,1.0,4
+estado,CE,Banana nanica,3,1.06,4
+estado,CE,Banana nanica,4,1.08,4
+estado,CE,Banana nanica,5,1.02,4
+estado,CE,Banana nanica,6,1.04,3
+estado,CE,Banana nanica,7,1.02,3
+estado,CE,Banana nanica,8,0.98,3
+estado,CE,Banana nanica,9,1.0,4
+estado,CE,Banana nanica,10,0.93,4
+estado,CE,Banana nanica,11,0.89,4
+estado,CE,Banana nanica,12,0.88,4
+estado,CE,Banana prata,1,0.92,4
+estado,CE,Banana prata,2,0.96,4
+estado,CE,Banana prata,3,1.03,4
+estado,CE,Banana prata,4,1.11,4
+estado,CE,Banana prata,5,1.06,4
+estado,CE,Banana prata,6,1.12,3
+estado,CE,Banana prata,7,0.93,3
+estado,CE,Banana prata,8,0.97,3
+estado,CE,Banana prata,9,0.99,4
+estado,CE,Banana prata,10,0.88,4
+estado,CE,Banana prata,11,0.72,4
+estado,CE,Banana prata,12,0.88,4
+estado,CE,Coco verde,1,1.04,4
+estado,CE,Coco verde,2,1.05,4
+estado,CE,Coco verde,3,1.03,4
+estado,CE,Coco verde,4,1.01,4
+estado,CE,Coco verde,5,1.01,4
+estado,CE,Coco verde,6,1.02,3
+estado,CE,Coco verde,7,0.96,3
+estado,CE,Coco verde,8,0.95,3
+estado,CE,Coco verde,9,0.99,4
+estado,CE,Coco verde,10,0.96,4
+estado,CE,Coco verde,11,0.98,4
+estado,CE,Coco verde,12,1.01,4
+estado,CE,Goiaba,1,1.07,4
+estado,CE,Goiaba,2,1.0,4
+estado,CE,Goiaba,3,1.02,4
+estado,CE,Goiaba,4,0.98,4
+estado,CE,Goiaba,5,1.08,4
+estado,CE,Goiaba,6,1.07,3
+estado,CE,Goiaba,7,0.91,3
+estado,CE,Goiaba,8,0.87,3
+estado,CE,Goiaba,9,0.86,4
+estado,CE,Goiaba,10,0.99,4
+estado,CE,Goiaba,11,0.99,4
+estado,CE,Goiaba,12,1.08,4
+estado,CE,Laranja,1,0.99,4
+estado,CE,Laranja,2,0.99,4
+estado,CE,Laranja,3,1.05,4
+estado,CE,Laranja,4,1.06,4
+estado,CE,Laranja,5,0.99,4
+estado,CE,Laranja,6,0.96,3
+estado,CE,Laranja,7,0.92,3
+estado,CE,Laranja,8,0.91,3
+estado,CE,Laranja,9,0.93,4
+estado,CE,Laranja,10,0.95,4
+estado,CE,Laranja,11,1.0,4
+estado,CE,Laranja,12,1.02,4
+estado,CE,Limão,1,0.9,4
+estado,CE,Limão,2,0.89,4
+estado,CE,Limão,3,0.89,4
+estado,CE,Limão,4,0.89,4
+estado,CE,Limão,5,0.88,4
+estado,CE,Limão,6,0.76,3
+estado,CE,Limão,7,0.89,3
+estado,CE,Limão,8,0.87,3
+estado,CE,Limão,9,1.36,4
+estado,CE,Limão,10,1.45,4
+estado,CE,Limão,11,1.15,4
+estado,CE,Limão,12,0.96,4
+estado,CE,Mamão,1,0.89,4
+estado,CE,Mamão,2,0.92,4
+estado,CE,Mamão,3,1.02,4
+estado,CE,Mamão,4,1.01,4
+estado,CE,Mamão,5,0.94,4
+estado,CE,Mamão,6,0.99,3
+estado,CE,Mamão,7,1.07,3
+estado,CE,Mamão,8,1.04,3
+estado,CE,Mamão,9,1.01,4
+estado,CE,Mamão,10,1.01,4
+estado,CE,Mamão,11,0.98,4
+estado,CE,Mamão,12,0.93,4
+estado,CE,Mamão papaia,1,0.94,4
+estado,CE,Mamão papaia,2,1.0,4
+estado,CE,Mamão papaia,3,0.99,4
+estado,CE,Mamão papaia,4,1.01,4
+estado,CE,Mamão papaia,5,0.99,4
+estado,CE,Mamão papaia,6,1.04,3
+estado,CE,Mamão papaia,7,1.06,3
+estado,CE,Mamão papaia,8,0.99,3
+estado,CE,Mamão papaia,9,1.03,4
+estado,CE,Mamão papaia,10,1.01,4
+estado,CE,Mamão papaia,11,0.97,4
+estado,CE,Mamão papaia,12,0.95,4
+estado,CE,Manga,1,0.69,4
+estado,CE,Manga,2,0.76,4
+estado,CE,Manga,3,1.02,4
+estado,CE,Manga,4,0.96,4
+estado,CE,Manga,5,1.09,4
+estado,CE,Manga,6,1.58,3
+estado,CE,Manga,7,1.2,3
+estado,CE,Manga,8,1.24,3
+estado,CE,Manga,9,1.04,4
+estado,CE,Manga,10,0.8,4
+estado,CE,Manga,11,0.66,4
+estado,CE,Manga,12,0.64,4
+estado,CE,Maracujá,1,0.9,4
+estado,CE,Maracujá,2,0.95,4
+estado,CE,Maracujá,3,0.99,4
+estado,CE,Maracujá,4,1.04,4
+estado,CE,Maracujá,5,1.05,4
+estado,CE,Maracujá,6,1.01,3
+estado,CE,Maracujá,7,0.87,3
+estado,CE,Maracujá,8,0.89,3
+estado,CE,Maracujá,9,1.06,4
+estado,CE,Maracujá,10,0.89,4
+estado,CE,Maracujá,11,0.98,4
+estado,CE,Maracujá,12,1.16,4
+estado,CE,Maçã,1,1.0,4
+estado,CE,Maçã,2,1.0,4
+estado,CE,Maçã,3,1.01,4
+estado,CE,Maçã,4,1.01,4
+estado,CE,Maçã,5,1.01,4
+estado,CE,Maçã,6,1.0,3
+estado,CE,Maçã,7,1.01,3
+estado,CE,Maçã,8,1.0,3
+estado,CE,Maçã,9,1.0,4
+estado,CE,Maçã,10,0.99,4
+estado,CE,Maçã,11,1.02,4
+estado,CE,Maçã,12,1.02,4
+estado,CE,Melancia,1,0.97,4
+estado,CE,Melancia,2,0.97,4
+estado,CE,Melancia,3,1.02,4
+estado,CE,Melancia,4,1.04,4
+estado,CE,Melancia,5,1.05,4
+estado,CE,Melancia,6,1.2,3
+estado,CE,Melancia,7,0.98,3
+estado,CE,Melancia,8,0.97,3
+estado,CE,Melancia,9,0.93,4
+estado,CE,Melancia,10,0.89,4
+estado,CE,Melancia,11,0.88,4
+estado,CE,Melancia,12,0.93,4
+estado,CE,Melão,1,0.93,4
+estado,CE,Melão,2,0.99,4
+estado,CE,Melão,3,0.98,4
+estado,CE,Melão,4,1.03,4
+estado,CE,Melão,5,1.08,4
+estado,CE,Melão,6,1.11,3
+estado,CE,Melão,7,1.03,3
+estado,CE,Melão,8,1.0,3
+estado,CE,Melão,9,1.04,4
+estado,CE,Melão,10,0.98,4
+estado,CE,Melão,11,0.85,4
+estado,CE,Melão,12,0.88,4
+estado,CE,Morango,1,0.9,4
+estado,CE,Morango,2,0.86,4
+estado,CE,Morango,3,0.97,4
+estado,CE,Morango,4,1.13,4
+estado,CE,Morango,5,1.29,4
+estado,CE,Morango,6,1.27,3
+estado,CE,Morango,7,1.08,3
+estado,CE,Morango,8,0.87,3
+estado,CE,Morango,9,0.78,4
+estado,CE,Morango,10,0.78,4
+estado,CE,Morango,11,0.86,4
+estado,CE,Morango,12,1.03,4
+estado,CE,Pera,1,1.09,4
+estado,CE,Pera,2,1.13,4
+estado,CE,Pera,3,1.09,4
+estado,CE,Pera,4,1.03,4
+estado,CE,Pera,5,0.98,4
+estado,CE,Pera,6,0.95,3
+estado,CE,Pera,7,0.88,3
+estado,CE,Pera,8,0.9,3
+estado,CE,Pera,9,0.94,4
+estado,CE,Pera,10,0.95,4
+estado,CE,Pera,11,1.0,4
+estado,CE,Pera,12,1.06,4
+estado,CE,Tangerina,1,1.28,4
+estado,CE,Tangerina,2,1.24,4
+estado,CE,Tangerina,3,1.19,4
+estado,CE,Tangerina,4,1.05,4
+estado,CE,Tangerina,5,0.93,4
+estado,CE,Tangerina,6,0.86,3
+estado,CE,Tangerina,7,0.76,3
+estado,CE,Tangerina,8,0.69,3
+estado,CE,Tangerina,9,0.75,4
+estado,CE,Tangerina,10,0.89,4
+estado,CE,Tangerina,11,1.06,4
+estado,CE,Tangerina,12,1.17,4
+estado,CE,Uva Itália,1,1.14,4
+estado,CE,Uva Itália,2,1.08,4
+estado,CE,Uva Itália,3,1.04,4
+estado,CE,Uva Itália,4,1.02,4
+estado,CE,Uva Itália,5,0.96,4
+estado,CE,Uva Itália,6,0.91,3
+estado,CE,Uva Itália,7,0.89,3
+estado,CE,Uva Itália,8,0.89,3
+estado,CE,Uva Itália,9,0.96,4
+estado,CE,Uva Itália,10,1.1,4
+estado,CE,Uva Itália,11,1.09,4
+estado,CE,Uva Itália,12,1.13,4
+estado,DF,Abacate,1,1.27,4
+estado,DF,Abacate,2,0.74,4
+estado,DF,Abacate,3,0.73,4
+estado,DF,Abacate,4,0.88,4
+estado,DF,Abacate,5,0.69,4
+estado,DF,Abacate,6,0.77,4
+estado,DF,Abacate,7,0.83,3
+estado,DF,Abacate,8,0.95,3
+estado,DF,Abacate,9,0.97,4
+estado,DF,Abacate,10,1.09,4
+estado,DF,Abacate,11,1.13,4
+estado,DF,Abacate,12,1.18,4
+estado,DF,Abacaxi,1,1.13,4
+estado,DF,Abacaxi,2,1.0,4
+estado,DF,Abacaxi,3,0.96,4
+estado,DF,Abacaxi,4,0.93,4
+estado,DF,Abacaxi,5,0.96,4
+estado,DF,Abacaxi,6,0.99,4
+estado,DF,Abacaxi,7,0.91,3
+estado,DF,Abacaxi,8,0.89,3
+estado,DF,Abacaxi,9,0.87,4
+estado,DF,Abacaxi,10,0.97,4
+estado,DF,Abacaxi,11,1.02,4
+estado,DF,Abacaxi,12,1.0,4
+estado,DF,Banana nanica,1,0.9,4
+estado,DF,Banana nanica,2,0.89,4
+estado,DF,Banana nanica,3,1.02,4
+estado,DF,Banana nanica,4,0.99,4
+estado,DF,Banana nanica,5,0.65,4
+estado,DF,Banana nanica,6,0.79,4
+estado,DF,Banana nanica,7,0.81,3
+estado,DF,Banana nanica,8,1.09,3
+estado,DF,Banana nanica,9,1.29,4
+estado,DF,Banana nanica,10,1.22,4
+estado,DF,Banana nanica,11,1.19,4
+estado,DF,Banana nanica,12,1.13,4
+estado,DF,Banana prata,1,1.05,4
+estado,DF,Banana prata,2,1.03,4
+estado,DF,Banana prata,3,1.12,4
+estado,DF,Banana prata,4,1.05,4
+estado,DF,Banana prata,5,0.87,4
+estado,DF,Banana prata,6,0.92,4
+estado,DF,Banana prata,7,0.97,3
+estado,DF,Banana prata,8,1.02,3
+estado,DF,Banana prata,9,1.04,4
+estado,DF,Banana prata,10,0.98,4
+estado,DF,Banana prata,11,0.98,4
+estado,DF,Banana prata,12,0.99,4
+estado,DF,Coco verde,1,1.11,4
+estado,DF,Coco verde,2,1.14,4
+estado,DF,Coco verde,3,1.06,4
+estado,DF,Coco verde,4,1.07,4
+estado,DF,Coco verde,5,0.94,4
+estado,DF,Coco verde,6,0.92,4
+estado,DF,Coco verde,7,0.87,3
+estado,DF,Coco verde,8,0.94,3
+estado,DF,Coco verde,9,0.99,4
+estado,DF,Coco verde,10,0.91,4
+estado,DF,Coco verde,11,0.86,4
+estado,DF,Coco verde,12,1.01,4
+estado,DF,Goiaba,1,0.75,4
+estado,DF,Goiaba,2,0.73,4
+estado,DF,Goiaba,3,0.7,4
+estado,DF,Goiaba,4,0.82,4
+estado,DF,Goiaba,5,1.03,4
+estado,DF,Goiaba,6,1.14,4
+estado,DF,Goiaba,7,1.03,3
+estado,DF,Goiaba,8,1.03,3
+estado,DF,Goiaba,9,1.15,4
+estado,DF,Goiaba,10,1.04,4
+estado,DF,Goiaba,11,1.08,4
+estado,DF,Goiaba,12,1.08,4
+estado,DF,Laranja,1,0.87,4
+estado,DF,Laranja,2,1.01,4
+estado,DF,Laranja,3,0.98,4
+estado,DF,Laranja,4,0.98,4
+estado,DF,Laranja,5,1.01,4
+estado,DF,Laranja,6,1.01,4
+estado,DF,Laranja,7,1.1,3
+estado,DF,Laranja,8,0.98,3
+estado,DF,Laranja,9,1.04,4
+estado,DF,Laranja,10,1.04,4
+estado,DF,Laranja,11,0.96,4
+estado,DF,Laranja,12,0.87,4
+estado,DF,Limão,1,0.66,4
+estado,DF,Limão,2,0.68,4
+estado,DF,Limão,3,0.62,4
+estado,DF,Limão,4,0.68,4
+estado,DF,Limão,5,0.7,4
+estado,DF,Limão,6,0.69,4
+estado,DF,Limão,7,0.85,3
+estado,DF,Limão,8,1.47,3
+estado,DF,Limão,9,1.61,4
+estado,DF,Limão,10,1.54,4
+estado,DF,Limão,11,1.51,4
+estado,DF,Limão,12,1.11,4
+estado,DF,Mamão,1,0.88,4
+estado,DF,Mamão,2,0.83,4
+estado,DF,Mamão,3,0.94,4
+estado,DF,Mamão,4,1.03,4
+estado,DF,Mamão,5,0.91,4
+estado,DF,Mamão,6,0.86,4
+estado,DF,Mamão,7,1.08,3
+estado,DF,Mamão,8,0.99,3
+estado,DF,Mamão,9,1.1,4
+estado,DF,Mamão,10,1.08,4
+estado,DF,Mamão,11,1.01,4
+estado,DF,Mamão,12,1.04,4
+estado,DF,Mamão papaia,1,0.95,4
+estado,DF,Mamão papaia,2,0.88,4
+estado,DF,Mamão papaia,3,0.93,4
+estado,DF,Mamão papaia,4,0.95,4
+estado,DF,Mamão papaia,5,1.0,4
+estado,DF,Mamão papaia,6,1.15,4
+estado,DF,Mamão papaia,7,1.23,3
+estado,DF,Mamão papaia,8,1.14,3
+estado,DF,Mamão papaia,9,1.04,4
+estado,DF,Mamão papaia,10,0.88,4
+estado,DF,Mamão papaia,11,0.99,4
+estado,DF,Mamão papaia,12,0.97,4
+estado,DF,Manga,1,0.71,4
+estado,DF,Manga,2,0.67,4
+estado,DF,Manga,3,0.73,4
+estado,DF,Manga,4,0.79,4
+estado,DF,Manga,5,1.16,4
+estado,DF,Manga,6,1.17,4
+estado,DF,Manga,7,1.08,3
+estado,DF,Manga,8,1.02,3
+estado,DF,Manga,9,1.18,4
+estado,DF,Manga,10,1.0,4
+estado,DF,Manga,11,0.77,4
+estado,DF,Manga,12,0.96,4
+estado,DF,Maracujá,1,1.07,4
+estado,DF,Maracujá,2,0.96,4
+estado,DF,Maracujá,3,0.9,4
+estado,DF,Maracujá,4,0.91,4
+estado,DF,Maracujá,5,0.94,4
+estado,DF,Maracujá,6,0.92,4
+estado,DF,Maracujá,7,0.8,3
+estado,DF,Maracujá,8,0.85,3
+estado,DF,Maracujá,9,0.95,4
+estado,DF,Maracujá,10,1.07,4
+estado,DF,Maracujá,11,1.08,4
+estado,DF,Maracujá,12,1.18,4
+estado,DF,Maçã,1,1.03,4
+estado,DF,Maçã,2,1.05,4
+estado,DF,Maçã,3,1.07,4
+estado,DF,Maçã,4,1.03,4
+estado,DF,Maçã,5,0.97,4
+estado,DF,Maçã,6,1.03,4
+estado,DF,Maçã,7,0.96,3
+estado,DF,Maçã,8,0.96,3
+estado,DF,Maçã,9,0.96,4
+estado,DF,Maçã,10,0.97,4
+estado,DF,Maçã,11,1.0,4
+estado,DF,Maçã,12,0.98,4
+estado,DF,Melancia,1,0.95,4
+estado,DF,Melancia,2,1.07,4
+estado,DF,Melancia,3,1.09,4
+estado,DF,Melancia,4,1.08,4
+estado,DF,Melancia,5,1.09,4
+estado,DF,Melancia,6,0.97,4
+estado,DF,Melancia,7,0.93,3
+estado,DF,Melancia,8,0.94,3
+estado,DF,Melancia,9,0.97,4
+estado,DF,Melancia,10,0.93,4
+estado,DF,Melancia,11,0.94,4
+estado,DF,Melancia,12,0.88,4
+estado,DF,Melão,1,0.89,4
+estado,DF,Melão,2,1.01,4
+estado,DF,Melão,3,1.02,4
+estado,DF,Melão,4,1.09,4
+estado,DF,Melão,5,0.95,4
+estado,DF,Melão,6,0.95,4
+estado,DF,Melão,7,1.04,3
+estado,DF,Melão,8,1.04,3
+estado,DF,Melão,9,1.16,4
+estado,DF,Melão,10,1.06,4
+estado,DF,Melão,11,0.93,4
+estado,DF,Melão,12,0.95,4
+estado,DF,Morango,1,0.88,4
+estado,DF,Morango,2,1.01,4
+estado,DF,Morango,3,1.02,4
+estado,DF,Morango,4,1.11,4
+estado,DF,Morango,5,1.21,4
+estado,DF,Morango,6,1.29,4
+estado,DF,Morango,7,1.05,3
+estado,DF,Morango,8,0.81,3
+estado,DF,Morango,9,0.77,4
+estado,DF,Morango,10,0.84,4
+estado,DF,Morango,11,1.07,4
+estado,DF,Morango,12,1.0,4
+estado,DF,Pera,1,1.01,4
+estado,DF,Pera,2,0.98,4
+estado,DF,Pera,3,0.97,4
+estado,DF,Pera,4,0.92,4
+estado,DF,Pera,5,0.87,4
+estado,DF,Pera,6,0.86,4
+estado,DF,Pera,7,0.92,3
+estado,DF,Pera,8,0.95,3
+estado,DF,Pera,9,1.07,4
+estado,DF,Pera,10,1.13,4
+estado,DF,Pera,11,1.03,4
+estado,DF,Pera,12,1.16,4
+estado,DF,Tangerina,1,0.91,4
+estado,DF,Tangerina,2,1.14,4
+estado,DF,Tangerina,3,0.93,4
+estado,DF,Tangerina,4,0.91,4
+estado,DF,Tangerina,5,0.83,4
+estado,DF,Tangerina,6,0.73,4
+estado,DF,Tangerina,7,0.69,3
+estado,DF,Tangerina,8,0.76,3
+estado,DF,Tangerina,9,1.0,4
+estado,DF,Tangerina,10,1.11,4
+estado,DF,Tangerina,11,1.21,4
+estado,DF,Tangerina,12,1.13,4
+estado,DF,Uva Itália,1,0.89,4
+estado,DF,Uva Itália,2,0.98,4
+estado,DF,Uva Itália,3,1.0,4
+estado,DF,Uva Itália,4,1.09,4
+estado,DF,Uva Itália,5,0.97,4
+estado,DF,Uva Itália,6,1.0,4
+estado,DF,Uva Itália,7,1.08,3
+estado,DF,Uva Itália,8,1.07,3
+estado,DF,Uva Itália,9,0.96,4
+estado,DF,Uva Itália,10,0.96,4
+estado,DF,Uva Itália,11,0.97,4
+estado,DF,Uva Itália,12,0.96,4
+estado,DF,Uva Niágara,1,1.03,4
+estado,DF,Uva Niágara,2,1.03,4
+estado,DF,Uva Niágara,3,1.03,4
+estado,DF,Uva Niágara,4,1.03,4
+estado,DF,Uva Niágara,5,0.97,4
+estado,DF,Uva Niágara,6,0.89,4
+estado,DF,Uva Niágara,7,0.88,3
+estado,DF,Uva Niágara,8,0.98,3
+estado,DF,Uva Niágara,9,0.97,4
+estado,DF,Uva Niágara,10,0.97,4
+estado,DF,Uva Niágara,11,1.06,4
+estado,DF,Uva Niágara,12,1.11,4
+estado,DF,Uva rubi,1,0.99,4
+estado,DF,Uva rubi,2,1.02,4
+estado,DF,Uva rubi,3,1.01,4
+estado,DF,Uva rubi,4,0.98,4
+estado,DF,Uva rubi,5,0.87,4
+estado,DF,Uva rubi,6,1.0,4
+estado,DF,Uva rubi,7,1.06,3
+estado,DF,Uva rubi,8,1.02,3
+estado,DF,Uva rubi,9,1.0,4
+estado,DF,Uva rubi,10,1.06,4
+estado,DF,Uva rubi,11,1.02,4
+estado,DF,Uva rubi,12,1.13,4
+estado,ES,Abacate,1,1.33,4
+estado,ES,Abacate,2,0.79,4
+estado,ES,Abacate,3,0.73,4
+estado,ES,Abacate,4,0.65,4
+estado,ES,Abacate,5,0.69,4
+estado,ES,Abacate,6,0.76,4
+estado,ES,Abacate,7,0.73,4
+estado,ES,Abacate,8,0.83,3
+estado,ES,Abacate,9,0.96,4
+estado,ES,Abacate,10,1.13,4
+estado,ES,Abacate,11,1.53,4
+estado,ES,Abacate,12,1.87,4
+estado,ES,Abacaxi,1,0.99,4
+estado,ES,Abacaxi,2,1.07,4
+estado,ES,Abacaxi,3,1.08,4
+estado,ES,Abacaxi,4,1.04,4
+estado,ES,Abacaxi,5,1.05,4
+estado,ES,Abacaxi,6,1.03,4
+estado,ES,Abacaxi,7,1.03,4
+estado,ES,Abacaxi,8,0.98,3
+estado,ES,Abacaxi,9,0.97,4
+estado,ES,Abacaxi,10,0.9,4
+estado,ES,Abacaxi,11,0.89,4
+estado,ES,Abacaxi,12,0.89,4
+estado,ES,Banana nanica,1,0.92,4
+estado,ES,Banana nanica,2,0.92,4
+estado,ES,Banana nanica,3,0.98,4
+estado,ES,Banana nanica,4,0.94,4
+estado,ES,Banana nanica,5,0.88,4
+estado,ES,Banana nanica,6,0.93,4
+estado,ES,Banana nanica,7,0.99,4
+estado,ES,Banana nanica,8,1.13,3
+estado,ES,Banana nanica,9,1.19,4
+estado,ES,Banana nanica,10,1.16,4
+estado,ES,Banana nanica,11,1.07,4
+estado,ES,Banana nanica,12,1.0,4
+estado,ES,Banana prata,1,1.05,4
+estado,ES,Banana prata,2,1.07,4
+estado,ES,Banana prata,3,1.02,4
+estado,ES,Banana prata,4,1.01,4
+estado,ES,Banana prata,5,0.91,4
+estado,ES,Banana prata,6,0.89,4
+estado,ES,Banana prata,7,0.98,4
+estado,ES,Banana prata,8,1.06,3
+estado,ES,Banana prata,9,1.05,4
+estado,ES,Banana prata,10,1.02,4
+estado,ES,Banana prata,11,0.97,4
+estado,ES,Banana prata,12,1.02,4
+estado,ES,Coco verde,1,1.08,4
+estado,ES,Coco verde,2,1.07,4
+estado,ES,Coco verde,3,1.16,4
+estado,ES,Coco verde,4,1.21,4
+estado,ES,Coco verde,5,1.18,4
+estado,ES,Coco verde,6,1.05,4
+estado,ES,Coco verde,7,0.94,4
+estado,ES,Coco verde,8,0.83,3
+estado,ES,Coco verde,9,0.86,4
+estado,ES,Coco verde,10,0.82,4
+estado,ES,Coco verde,11,0.84,4
+estado,ES,Coco verde,12,0.87,4
+estado,ES,Goiaba,1,1.17,4
+estado,ES,Goiaba,2,0.97,4
+estado,ES,Goiaba,3,0.79,4
+estado,ES,Goiaba,4,0.72,4
+estado,ES,Goiaba,5,0.93,4
+estado,ES,Goiaba,6,0.93,4
+estado,ES,Goiaba,7,1.0,4
+estado,ES,Goiaba,8,1.08,3
+estado,ES,Goiaba,9,1.04,4
+estado,ES,Goiaba,10,1.07,4
+estado,ES,Goiaba,11,1.11,4
+estado,ES,Goiaba,12,1.17,4
+estado,ES,Laranja,1,1.1,4
+estado,ES,Laranja,2,1.11,4
+estado,ES,Laranja,3,1.12,4
+estado,ES,Laranja,4,1.09,4
+estado,ES,Laranja,5,1.01,4
+estado,ES,Laranja,6,0.84,4
+estado,ES,Laranja,7,0.81,4
+estado,ES,Laranja,8,0.82,3
+estado,ES,Laranja,9,0.91,4
+estado,ES,Laranja,10,1.03,4
+estado,ES,Laranja,11,1.05,4
+estado,ES,Laranja,12,1.04,4
+estado,ES,Limão,1,0.74,4
+estado,ES,Limão,2,0.61,4
+estado,ES,Limão,3,0.66,4
+estado,ES,Limão,4,0.78,4
+estado,ES,Limão,5,0.71,4
+estado,ES,Limão,6,0.69,4
+estado,ES,Limão,7,0.83,4
+estado,ES,Limão,8,1.24,3
+estado,ES,Limão,9,1.5,4
+estado,ES,Limão,10,1.61,4
+estado,ES,Limão,11,1.49,4
+estado,ES,Limão,12,1.02,4
+estado,ES,Mamão,1,0.86,4
+estado,ES,Mamão,2,0.91,4
+estado,ES,Mamão,3,1.09,4
+estado,ES,Mamão,4,1.11,4
+estado,ES,Mamão,5,0.99,4
+estado,ES,Mamão,6,0.94,4
+estado,ES,Mamão,7,1.09,4
+estado,ES,Mamão,8,0.97,3
+estado,ES,Mamão,9,0.9,4
+estado,ES,Mamão,10,1.04,4
+estado,ES,Mamão,11,1.21,4
+estado,ES,Mamão,12,1.08,4
+estado,ES,Mamão papaia,1,0.88,4
+estado,ES,Mamão papaia,2,1.07,4
+estado,ES,Mamão papaia,3,1.15,4
+estado,ES,Mamão papaia,4,1.21,4
+estado,ES,Mamão papaia,5,1.3,4
+estado,ES,Mamão papaia,6,1.02,4
+estado,ES,Mamão papaia,7,1.33,4
+estado,ES,Mamão papaia,8,0.75,3
+estado,ES,Mamão papaia,9,0.75,4
+estado,ES,Mamão papaia,10,0.75,4
+estado,ES,Mamão papaia,11,0.77,4
+estado,ES,Mamão papaia,12,0.9,4
+estado,ES,Manga,1,0.83,4
+estado,ES,Manga,2,1.02,4
+estado,ES,Manga,3,1.14,4
+estado,ES,Manga,4,1.01,4
+estado,ES,Manga,5,1.1,4
+estado,ES,Manga,6,1.29,4
+estado,ES,Manga,7,1.18,4
+estado,ES,Manga,8,0.9,3
+estado,ES,Manga,9,0.93,4
+estado,ES,Manga,10,0.89,4
+estado,ES,Manga,11,0.76,4
+estado,ES,Manga,12,0.77,4
+estado,ES,Maracujá,1,1.11,4
+estado,ES,Maracujá,2,1.03,4
+estado,ES,Maracujá,3,0.9,4
+estado,ES,Maracujá,4,0.91,4
+estado,ES,Maracujá,5,0.94,4
+estado,ES,Maracujá,6,0.82,4
+estado,ES,Maracujá,7,0.78,4
+estado,ES,Maracujá,8,0.8,3
+estado,ES,Maracujá,9,1.08,4
+estado,ES,Maracujá,10,1.01,4
+estado,ES,Maracujá,11,0.98,4
+estado,ES,Maracujá,12,1.22,4
+estado,ES,Maçã,1,1.11,4
+estado,ES,Maçã,2,1.07,4
+estado,ES,Maçã,3,0.97,4
+estado,ES,Maçã,4,0.91,4
+estado,ES,Maçã,5,0.94,4
+estado,ES,Maçã,6,0.96,4
+estado,ES,Maçã,7,0.95,4
+estado,ES,Maçã,8,0.99,3
+estado,ES,Maçã,9,1.01,4
+estado,ES,Maçã,10,1.01,4
+estado,ES,Maçã,11,1.03,4
+estado,ES,Maçã,12,1.09,4
+estado,ES,Melancia,1,0.98,4
+estado,ES,Melancia,2,0.97,4
+estado,ES,Melancia,3,1.07,4
+estado,ES,Melancia,4,1.12,4
+estado,ES,Melancia,5,1.16,4
+estado,ES,Melancia,6,0.94,4
+estado,ES,Melancia,7,0.91,4
+estado,ES,Melancia,8,0.95,3
+estado,ES,Melancia,9,0.94,4
+estado,ES,Melancia,10,0.94,4
+estado,ES,Melancia,11,0.85,4
+estado,ES,Melancia,12,0.89,4
+estado,ES,Melão,1,0.94,4
+estado,ES,Melão,2,0.93,4
+estado,ES,Melão,3,0.98,4
+estado,ES,Melão,4,1.08,4
+estado,ES,Melão,5,1.1,4
+estado,ES,Melão,6,1.05,4
+estado,ES,Melão,7,0.94,4
+estado,ES,Melão,8,0.99,3
+estado,ES,Melão,9,1.07,4
+estado,ES,Melão,10,0.97,4
+estado,ES,Melão,11,0.92,4
+estado,ES,Melão,12,0.94,4
+estado,ES,Morango,1,0.8,4
+estado,ES,Morango,2,0.75,4
+estado,ES,Morango,3,0.84,4
+estado,ES,Morango,4,1.03,4
+estado,ES,Morango,5,1.4,4
+estado,ES,Morango,6,1.18,4
+estado,ES,Morango,7,1.13,4
+estado,ES,Morango,8,0.93,3
+estado,ES,Morango,9,0.89,4
+estado,ES,Morango,10,0.97,4
+estado,ES,Morango,11,0.94,4
+estado,ES,Morango,12,0.92,4
+estado,ES,Pera,1,1.1,4
+estado,ES,Pera,2,1.05,4
+estado,ES,Pera,3,0.99,4
+estado,ES,Pera,4,1.0,4
+estado,ES,Pera,5,0.99,4
+estado,ES,Pera,6,0.97,4
+estado,ES,Pera,7,0.92,4
+estado,ES,Pera,8,0.89,3
+estado,ES,Pera,9,0.95,4
+estado,ES,Pera,10,0.99,4
+estado,ES,Pera,11,1.04,4
+estado,ES,Pera,12,1.08,4
+estado,ES,Tangerina,1,1.51,4
+estado,ES,Tangerina,2,1.43,4
+estado,ES,Tangerina,3,1.27,4
+estado,ES,Tangerina,4,1.0,4
+estado,ES,Tangerina,5,0.49,4
+estado,ES,Tangerina,6,0.44,4
+estado,ES,Tangerina,7,0.56,4
+estado,ES,Tangerina,8,0.82,3
+estado,ES,Tangerina,9,0.85,4
+estado,ES,Tangerina,10,1.08,4
+estado,ES,Tangerina,11,1.2,4
+estado,ES,Tangerina,12,1.41,4
+estado,ES,Uva Itália,1,1.17,4
+estado,ES,Uva Itália,2,1.08,4
+estado,ES,Uva Itália,3,1.02,4
+estado,ES,Uva Itália,4,1.04,4
+estado,ES,Uva Itália,5,1.02,4
+estado,ES,Uva Itália,6,0.98,4
+estado,ES,Uva Itália,7,0.94,4
+estado,ES,Uva Itália,8,0.84,3
+estado,ES,Uva Itália,9,0.92,4
+estado,ES,Uva Itália,10,0.97,4
+estado,ES,Uva Itália,11,1.05,4
+estado,ES,Uva Itália,12,1.07,4
+estado,ES,Uva Niágara,1,0.86,4
+estado,ES,Uva Niágara,2,0.78,4
+estado,ES,Uva Niágara,3,1.06,4
+estado,ES,Uva Niágara,4,1.06,4
+estado,ES,Uva Niágara,5,0.98,4
+estado,ES,Uva Niágara,6,0.99,4
+estado,ES,Uva Niágara,7,1.02,4
+estado,ES,Uva Niágara,8,0.96,3
+estado,ES,Uva Niágara,9,1.02,4
+estado,ES,Uva Niágara,10,1.11,4
+estado,ES,Uva Niágara,11,1.22,4
+estado,ES,Uva Niágara,12,1.02,4
+estado,GO,Abacate,1,1.05,3
+estado,GO,Abacate,3,0.83,3
+estado,GO,Abacate,4,0.76,3
+estado,GO,Abacate,6,0.78,3
+estado,GO,Abacate,7,0.92,3
+estado,GO,Abacate,8,0.92,3
+estado,GO,Abacate,9,0.96,3
+estado,GO,Abacaxi,1,1.07,3
+estado,GO,Abacaxi,3,0.95,3
+estado,GO,Abacaxi,4,0.74,3
+estado,GO,Abacaxi,6,0.94,3
+estado,GO,Abacaxi,7,0.93,3
+estado,GO,Abacaxi,8,0.84,3
+estado,GO,Abacaxi,9,0.96,3
+estado,GO,Banana nanica,1,0.95,3
+estado,GO,Banana nanica,3,0.96,3
+estado,GO,Banana nanica,4,1.02,3
+estado,GO,Banana nanica,6,0.9,3
+estado,GO,Banana nanica,7,0.91,3
+estado,GO,Banana nanica,8,1.17,3
+estado,GO,Banana nanica,9,1.15,3
+estado,GO,Banana prata,1,0.97,3
+estado,GO,Banana prata,3,1.13,3
+estado,GO,Banana prata,4,1.05,3
+estado,GO,Banana prata,6,0.82,3
+estado,GO,Banana prata,7,0.83,3
+estado,GO,Banana prata,8,1.21,3
+estado,GO,Banana prata,9,1.0,3
+estado,GO,Coco verde,1,0.99,3
+estado,GO,Coco verde,3,0.99,3
+estado,GO,Coco verde,4,1.0,3
+estado,GO,Coco verde,6,1.01,3
+estado,GO,Coco verde,7,1.0,3
+estado,GO,Coco verde,8,1.0,3
+estado,GO,Coco verde,9,1.0,3
+estado,GO,Goiaba,1,0.98,3
+estado,GO,Goiaba,3,0.94,3
+estado,GO,Goiaba,4,0.94,3
+estado,GO,Goiaba,6,0.91,3
+estado,GO,Goiaba,7,1.01,3
+estado,GO,Goiaba,8,1.06,3
+estado,GO,Goiaba,9,1.04,3
+estado,GO,Laranja,1,0.93,3
+estado,GO,Laranja,3,1.01,3
+estado,GO,Laranja,4,1.16,3
+estado,GO,Laranja,6,0.99,3
+estado,GO,Laranja,7,0.98,3
+estado,GO,Laranja,8,0.96,3
+estado,GO,Laranja,9,1.01,3
+estado,GO,Limão,1,1.06,3
+estado,GO,Limão,3,0.65,3
+estado,GO,Limão,4,0.75,3
+estado,GO,Limão,6,0.68,3
+estado,GO,Limão,7,0.75,3
+estado,GO,Limão,8,1.29,3
+estado,GO,Limão,9,1.43,3
+estado,GO,Mamão,1,0.82,3
+estado,GO,Mamão,3,1.11,3
+estado,GO,Mamão,4,1.36,3
+estado,GO,Mamão,6,1.09,3
+estado,GO,Mamão,7,0.99,3
+estado,GO,Mamão,8,0.92,3
+estado,GO,Mamão,9,1.02,3
+estado,GO,Mamão papaia,1,0.86,3
+estado,GO,Mamão papaia,3,1.06,3
+estado,GO,Mamão papaia,4,1.26,3
+estado,GO,Mamão papaia,6,1.34,3
+estado,GO,Mamão papaia,7,1.1,3
+estado,GO,Mamão papaia,8,0.78,3
+estado,GO,Mamão papaia,9,0.81,3
+estado,GO,Manga,1,1.0,3
+estado,GO,Manga,3,1.0,3
+estado,GO,Manga,4,1.0,3
+estado,GO,Manga,6,1.0,3
+estado,GO,Manga,7,1.0,3
+estado,GO,Manga,8,1.0,3
+estado,GO,Manga,9,1.0,3
+estado,GO,Maracujá,1,1.04,3
+estado,GO,Maracujá,3,0.93,3
+estado,GO,Maracujá,4,0.95,3
+estado,GO,Maracujá,6,0.81,3
+estado,GO,Maracujá,7,0.74,3
+estado,GO,Maracujá,8,0.79,3
+estado,GO,Maracujá,9,1.13,3
+estado,GO,Maçã,1,1.0,3
+estado,GO,Maçã,3,1.0,3
+estado,GO,Maçã,4,0.91,3
+estado,GO,Maçã,6,0.9,3
+estado,GO,Maçã,7,0.93,3
+estado,GO,Maçã,8,1.0,3
+estado,GO,Maçã,9,1.0,3
+estado,GO,Melancia,1,1.03,3
+estado,GO,Melancia,3,1.28,3
+estado,GO,Melancia,4,1.26,3
+estado,GO,Melancia,6,0.81,3
+estado,GO,Melancia,7,0.81,3
+estado,GO,Melancia,8,0.83,3
+estado,GO,Melancia,9,0.78,3
+estado,GO,Melão,1,0.91,3
+estado,GO,Melão,3,1.04,3
+estado,GO,Melão,4,1.04,3
+estado,GO,Melão,6,0.96,3
+estado,GO,Melão,7,0.99,3
+estado,GO,Melão,8,0.99,3
+estado,GO,Melão,9,0.99,3
+estado,GO,Morango,1,0.9,3
+estado,GO,Morango,3,1.02,3
+estado,GO,Morango,4,1.02,3
+estado,GO,Morango,6,1.03,3
+estado,GO,Morango,7,1.01,3
+estado,GO,Morango,8,1.05,3
+estado,GO,Morango,9,1.12,3
+estado,GO,Pera,1,1.0,3
+estado,GO,Pera,3,1.0,3
+estado,GO,Pera,4,1.0,3
+estado,GO,Pera,6,1.0,3
+estado,GO,Pera,7,1.0,3
+estado,GO,Pera,8,1.0,3
+estado,GO,Pera,9,1.0,3
+estado,GO,Tangerina,1,1.22,3
+estado,GO,Tangerina,3,1.16,3
+estado,GO,Tangerina,4,1.09,3
+estado,GO,Tangerina,6,0.93,3
+estado,GO,Tangerina,7,0.91,3
+estado,GO,Tangerina,8,0.91,3
+estado,GO,Tangerina,9,0.89,3
+estado,GO,Uva Itália,1,1.05,3
+estado,GO,Uva Itália,3,1.03,3
+estado,GO,Uva Itália,4,0.98,3
+estado,GO,Uva Itália,6,1.0,3
+estado,GO,Uva Itália,7,0.99,3
+estado,GO,Uva Itália,8,1.02,3
+estado,GO,Uva Itália,9,0.95,3
+estado,GO,Uva Niágara,1,1.07,3
+estado,GO,Uva Niágara,3,1.03,3
+estado,GO,Uva Niágara,4,1.02,3
+estado,GO,Uva Niágara,6,0.95,3
+estado,GO,Uva Niágara,7,0.93,3
+estado,GO,Uva Niágara,8,0.94,3
+estado,GO,Uva Niágara,9,0.97,3
+estado,GO,Uva rubi,1,1.0,3
+estado,GO,Uva rubi,3,1.0,3
+estado,GO,Uva rubi,4,1.0,3
+estado,GO,Uva rubi,6,1.0,3
+estado,GO,Uva rubi,7,1.0,3
+estado,GO,Uva rubi,8,1.0,3
+estado,GO,Uva rubi,9,1.0,3
+estado,MA,Abacate,1,1.13,3
+estado,MA,Abacate,2,0.94,3
+estado,MA,Abacate,3,0.94,3
+estado,MA,Abacate,4,0.86,3
+estado,MA,Abacate,5,0.85,4
+estado,MA,Abacate,6,0.94,4
+estado,MA,Abacate,7,0.97,4
+estado,MA,Abacate,8,0.99,3
+estado,MA,Abacate,9,1.05,3
+estado,MA,Abacate,10,1.01,3
+estado,MA,Abacate,11,1.0,3
+estado,MA,Abacate,12,1.22,3
+estado,MA,Abacaxi,1,0.99,3
+estado,MA,Abacaxi,2,0.99,3
+estado,MA,Abacaxi,3,1.13,3
+estado,MA,Abacaxi,4,1.03,3
+estado,MA,Abacaxi,5,0.95,3
+estado,MA,Abacaxi,6,0.91,4
+estado,MA,Abacaxi,7,0.97,4
+estado,MA,Abacaxi,8,1.08,3
+estado,MA,Abacaxi,9,1.04,3
+estado,MA,Abacaxi,10,1.06,3
+estado,MA,Abacaxi,11,0.87,3
+estado,MA,Abacaxi,12,1.05,3
+estado,MA,Banana nanica,1,0.98,3
+estado,MA,Banana nanica,2,0.92,3
+estado,MA,Banana nanica,3,0.96,3
+estado,MA,Banana nanica,4,1.0,3
+estado,MA,Banana nanica,5,0.98,3
+estado,MA,Banana nanica,6,0.99,4
+estado,MA,Banana nanica,7,1.07,4
+estado,MA,Banana nanica,8,0.95,3
+estado,MA,Banana nanica,9,0.94,3
+estado,MA,Banana nanica,10,0.94,3
+estado,MA,Banana nanica,11,0.9,3
+estado,MA,Banana nanica,12,0.9,3
+estado,MA,Banana prata,1,0.84,3
+estado,MA,Banana prata,2,0.85,3
+estado,MA,Banana prata,3,1.07,3
+estado,MA,Banana prata,4,1.16,3
+estado,MA,Banana prata,5,1.07,3
+estado,MA,Banana prata,6,1.06,4
+estado,MA,Banana prata,7,1.1,4
+estado,MA,Banana prata,8,1.05,3
+estado,MA,Banana prata,9,1.07,3
+estado,MA,Banana prata,10,0.96,3
+estado,MA,Banana prata,11,0.92,3
+estado,MA,Banana prata,12,0.84,3
+estado,MA,Coco verde,1,1.0,3
+estado,MA,Coco verde,2,1.08,3
+estado,MA,Coco verde,3,1.04,3
+estado,MA,Coco verde,4,1.0,3
+estado,MA,Coco verde,5,1.01,4
+estado,MA,Coco verde,6,0.99,4
+estado,MA,Coco verde,7,1.0,4
+estado,MA,Coco verde,8,1.01,3
+estado,MA,Coco verde,9,0.99,3
+estado,MA,Coco verde,10,1.03,3
+estado,MA,Coco verde,11,1.03,3
+estado,MA,Coco verde,12,0.94,3
+estado,MA,Goiaba,1,1.09,3
+estado,MA,Goiaba,2,0.99,3
+estado,MA,Goiaba,3,1.0,3
+estado,MA,Goiaba,4,0.99,3
+estado,MA,Goiaba,5,0.96,3
+estado,MA,Goiaba,6,0.95,4
+estado,MA,Goiaba,7,0.99,4
+estado,MA,Goiaba,8,0.98,3
+estado,MA,Goiaba,9,1.1,3
+estado,MA,Goiaba,10,0.92,3
+estado,MA,Goiaba,11,0.95,3
+estado,MA,Goiaba,12,1.07,3
+estado,MA,Laranja,1,0.99,3
+estado,MA,Laranja,2,1.01,3
+estado,MA,Laranja,3,1.03,3
+estado,MA,Laranja,4,1.1,3
+estado,MA,Laranja,5,1.02,4
+estado,MA,Laranja,6,0.97,4
+estado,MA,Laranja,7,0.97,4
+estado,MA,Laranja,8,0.93,3
+estado,MA,Laranja,9,0.91,3
+estado,MA,Laranja,10,1.03,3
+estado,MA,Laranja,11,0.99,3
+estado,MA,Laranja,12,0.98,3
+estado,MA,Limão,1,0.86,3
+estado,MA,Limão,2,0.77,3
+estado,MA,Limão,3,0.66,3
+estado,MA,Limão,4,0.7,3
+estado,MA,Limão,5,0.58,4
+estado,MA,Limão,6,0.69,4
+estado,MA,Limão,7,0.86,4
+estado,MA,Limão,8,1.16,3
+estado,MA,Limão,9,1.43,3
+estado,MA,Limão,10,1.59,3
+estado,MA,Limão,11,1.23,3
+estado,MA,Limão,12,1.0,3
+estado,MA,Mamão,1,0.95,3
+estado,MA,Mamão,2,0.97,3
+estado,MA,Mamão,3,0.91,3
+estado,MA,Mamão,4,0.97,3
+estado,MA,Mamão,5,0.99,3
+estado,MA,Mamão,6,1.08,4
+estado,MA,Mamão,7,1.08,4
+estado,MA,Mamão,8,0.94,3
+estado,MA,Mamão,9,1.08,3
+estado,MA,Mamão,10,1.04,3
+estado,MA,Mamão,11,0.87,3
+estado,MA,Mamão,12,0.89,3
+estado,MA,Mamão papaia,1,0.95,3
+estado,MA,Mamão papaia,2,0.99,3
+estado,MA,Mamão papaia,3,0.99,3
+estado,MA,Mamão papaia,4,1.02,3
+estado,MA,Mamão papaia,5,1.0,3
+estado,MA,Mamão papaia,6,1.03,4
+estado,MA,Mamão papaia,7,1.0,4
+estado,MA,Mamão papaia,8,0.88,3
+estado,MA,Mamão papaia,9,1.03,3
+estado,MA,Mamão papaia,10,1.08,3
+estado,MA,Mamão papaia,11,0.91,3
+estado,MA,Mamão papaia,12,0.94,3
+estado,MA,Manga,1,0.86,3
+estado,MA,Manga,2,0.82,3
+estado,MA,Manga,3,0.96,3
+estado,MA,Manga,4,0.94,3
+estado,MA,Manga,5,0.98,4
+estado,MA,Manga,6,1.15,4
+estado,MA,Manga,7,1.24,4
+estado,MA,Manga,8,0.92,3
+estado,MA,Manga,9,0.97,3
+estado,MA,Manga,10,1.06,3
+estado,MA,Manga,11,0.87,3
+estado,MA,Manga,12,0.78,3
+estado,MA,Maracujá,1,0.97,3
+estado,MA,Maracujá,2,0.89,3
+estado,MA,Maracujá,3,0.89,3
+estado,MA,Maracujá,4,1.12,3
+estado,MA,Maracujá,5,1.08,3
+estado,MA,Maracujá,6,1.16,4
+estado,MA,Maracujá,7,1.08,4
+estado,MA,Maracujá,8,0.84,3
+estado,MA,Maracujá,9,0.98,3
+estado,MA,Maracujá,10,0.96,3
+estado,MA,Maracujá,11,0.94,3
+estado,MA,Maracujá,12,1.04,3
+estado,MA,Maçã,1,0.97,3
+estado,MA,Maçã,2,0.97,3
+estado,MA,Maçã,3,0.93,3
+estado,MA,Maçã,4,0.99,3
+estado,MA,Maçã,5,0.99,4
+estado,MA,Maçã,6,1.02,4
+estado,MA,Maçã,7,1.02,4
+estado,MA,Maçã,8,1.01,3
+estado,MA,Maçã,9,1.03,3
+estado,MA,Maçã,10,1.03,3
+estado,MA,Maçã,11,1.01,3
+estado,MA,Maçã,12,1.06,3
+estado,MA,Melancia,1,0.92,3
+estado,MA,Melancia,2,0.87,3
+estado,MA,Melancia,3,1.06,3
+estado,MA,Melancia,4,1.14,3
+estado,MA,Melancia,5,1.05,4
+estado,MA,Melancia,6,1.16,4
+estado,MA,Melancia,7,0.97,4
+estado,MA,Melancia,8,0.91,3
+estado,MA,Melancia,9,0.99,3
+estado,MA,Melancia,10,1.02,3
+estado,MA,Melancia,11,0.8,3
+estado,MA,Melancia,12,0.93,3
+estado,MA,Melão,1,0.88,3
+estado,MA,Melão,2,0.84,3
+estado,MA,Melão,3,0.97,3
+estado,MA,Melão,4,1.09,3
+estado,MA,Melão,5,0.97,4
+estado,MA,Melão,6,1.09,4
+estado,MA,Melão,7,1.09,4
+estado,MA,Melão,8,0.96,3
+estado,MA,Melão,9,1.04,3
+estado,MA,Melão,10,1.1,3
+estado,MA,Melão,11,0.93,3
+estado,MA,Melão,12,0.81,3
+estado,MA,Morango,1,0.91,3
+estado,MA,Morango,2,0.83,3
+estado,MA,Morango,3,1.02,3
+estado,MA,Morango,4,1.08,3
+estado,MA,Morango,5,1.27,3
+estado,MA,Morango,6,1.19,4
+estado,MA,Morango,7,1.07,4
+estado,MA,Morango,8,1.05,3
+estado,MA,Morango,9,0.73,3
+estado,MA,Morango,10,0.75,3
+estado,MA,Morango,11,0.78,3
+estado,MA,Morango,12,0.87,3
+estado,MA,Pera,1,1.09,3
+estado,MA,Pera,2,1.02,3
+estado,MA,Pera,3,1.01,3
+estado,MA,Pera,4,1.05,3
+estado,MA,Pera,5,0.97,3
+estado,MA,Pera,6,1.0,4
+estado,MA,Pera,7,0.98,4
+estado,MA,Pera,8,0.87,3
+estado,MA,Pera,9,0.87,3
+estado,MA,Pera,10,0.93,3
+estado,MA,Pera,11,0.96,3
+estado,MA,Pera,12,1.02,3
+estado,MA,Tangerina,1,1.02,3
+estado,MA,Tangerina,2,1.05,3
+estado,MA,Tangerina,3,1.26,3
+estado,MA,Tangerina,4,1.23,3
+estado,MA,Tangerina,5,0.99,3
+estado,MA,Tangerina,6,0.97,4
+estado,MA,Tangerina,7,0.88,4
+estado,MA,Tangerina,8,0.56,3
+estado,MA,Tangerina,9,0.8,3
+estado,MA,Tangerina,10,1.02,3
+estado,MA,Tangerina,11,0.95,3
+estado,MA,Tangerina,12,1.03,3
+estado,MA,Uva Itália,1,0.93,3
+estado,MA,Uva Itália,2,0.95,3
+estado,MA,Uva Itália,3,1.06,3
+estado,MA,Uva Itália,4,0.93,3
+estado,MA,Uva Itália,5,0.91,3
+estado,MA,Uva Itália,6,1.0,4
+estado,MA,Uva Itália,7,1.11,4
+estado,MA,Uva Itália,8,1.02,3
+estado,MA,Uva Itália,9,1.0,3
+estado,MA,Uva Itália,10,0.92,3
+estado,MA,Uva Itália,11,1.06,3
+estado,MA,Uva Itália,12,1.01,3
+estado,MG,Abacate,1,1.18,4
+estado,MG,Abacate,2,0.68,4
+estado,MG,Abacate,3,0.67,4
+estado,MG,Abacate,4,0.64,4
+estado,MG,Abacate,5,0.64,4
+estado,MG,Abacate,6,0.73,4
+estado,MG,Abacate,7,0.74,4
+estado,MG,Abacate,8,0.85,3
+estado,MG,Abacate,9,0.98,4
+estado,MG,Abacate,10,1.25,4
+estado,MG,Abacate,11,1.55,4
+estado,MG,Abacate,12,1.63,4
+estado,MG,Abacaxi,1,1.09,4
+estado,MG,Abacaxi,2,1.13,4
+estado,MG,Abacaxi,3,1.06,4
+estado,MG,Abacaxi,4,1.04,4
+estado,MG,Abacaxi,5,1.0,4
+estado,MG,Abacaxi,6,1.01,4
+estado,MG,Abacaxi,7,0.98,4
+estado,MG,Abacaxi,8,0.95,3
+estado,MG,Abacaxi,9,0.88,4
+estado,MG,Abacaxi,10,0.91,4
+estado,MG,Abacaxi,11,0.94,4
+estado,MG,Abacaxi,12,0.97,4
+estado,MG,Banana nanica,1,0.94,4
+estado,MG,Banana nanica,2,0.98,4
+estado,MG,Banana nanica,3,1.04,4
+estado,MG,Banana nanica,4,0.95,4
+estado,MG,Banana nanica,5,0.83,4
+estado,MG,Banana nanica,6,0.89,4
+estado,MG,Banana nanica,7,1.0,4
+estado,MG,Banana nanica,8,1.13,3
+estado,MG,Banana nanica,9,1.1,4
+estado,MG,Banana nanica,10,1.12,4
+estado,MG,Banana nanica,11,1.14,4
+estado,MG,Banana nanica,12,1.08,4
+estado,MG,Banana prata,1,1.18,4
+estado,MG,Banana prata,2,1.17,4
+estado,MG,Banana prata,3,1.07,4
+estado,MG,Banana prata,4,1.05,4
+estado,MG,Banana prata,5,0.89,4
+estado,MG,Banana prata,6,0.85,4
+estado,MG,Banana prata,7,0.93,4
+estado,MG,Banana prata,8,1.01,3
+estado,MG,Banana prata,9,1.03,4
+estado,MG,Banana prata,10,0.88,4
+estado,MG,Banana prata,11,0.89,4
+estado,MG,Banana prata,12,1.12,4
+estado,MG,Coco verde,1,1.0,4
+estado,MG,Coco verde,2,1.07,4
+estado,MG,Coco verde,3,1.09,4
+estado,MG,Coco verde,4,1.11,4
+estado,MG,Coco verde,5,1.07,4
+estado,MG,Coco verde,6,0.93,4
+estado,MG,Coco verde,7,0.89,4
+estado,MG,Coco verde,8,0.94,3
+estado,MG,Coco verde,9,0.92,4
+estado,MG,Coco verde,10,0.93,4
+estado,MG,Coco verde,11,0.92,4
+estado,MG,Coco verde,12,0.97,4
+estado,MG,Goiaba,1,0.97,4
+estado,MG,Goiaba,2,0.89,4
+estado,MG,Goiaba,3,0.88,4
+estado,MG,Goiaba,4,0.89,4
+estado,MG,Goiaba,5,0.86,4
+estado,MG,Goiaba,6,0.89,4
+estado,MG,Goiaba,7,0.94,4
+estado,MG,Goiaba,8,1.03,3
+estado,MG,Goiaba,9,1.13,4
+estado,MG,Goiaba,10,1.07,4
+estado,MG,Goiaba,11,1.07,4
+estado,MG,Goiaba,12,1.13,4
+estado,MG,Laranja,1,1.05,4
+estado,MG,Laranja,2,1.09,4
+estado,MG,Laranja,3,1.09,4
+estado,MG,Laranja,4,1.07,4
+estado,MG,Laranja,5,0.99,4
+estado,MG,Laranja,6,0.85,4
+estado,MG,Laranja,7,0.8,4
+estado,MG,Laranja,8,0.87,3
+estado,MG,Laranja,9,0.95,4
+estado,MG,Laranja,10,1.01,4
+estado,MG,Laranja,11,1.01,4
+estado,MG,Laranja,12,1.0,4
+estado,MG,Limão,1,0.75,4
+estado,MG,Limão,2,0.63,4
+estado,MG,Limão,3,0.69,4
+estado,MG,Limão,4,0.69,4
+estado,MG,Limão,5,0.67,4
+estado,MG,Limão,6,0.63,4
+estado,MG,Limão,7,0.8,4
+estado,MG,Limão,8,1.17,3
+estado,MG,Limão,9,1.46,4
+estado,MG,Limão,10,1.62,4
+estado,MG,Limão,11,1.4,4
+estado,MG,Limão,12,0.99,4
+estado,MG,Mamão,1,0.89,4
+estado,MG,Mamão,2,0.99,4
+estado,MG,Mamão,3,1.2,4
+estado,MG,Mamão,4,1.18,4
+estado,MG,Mamão,5,0.95,4
+estado,MG,Mamão,6,0.87,4
+estado,MG,Mamão,7,0.94,4
+estado,MG,Mamão,8,0.95,3
+estado,MG,Mamão,9,0.96,4
+estado,MG,Mamão,10,1.05,4
+estado,MG,Mamão,11,0.96,4
+estado,MG,Mamão,12,0.94,4
+estado,MG,Mamão papaia,1,0.92,4
+estado,MG,Mamão papaia,2,1.06,4
+estado,MG,Mamão papaia,3,1.1,4
+estado,MG,Mamão papaia,4,1.2,4
+estado,MG,Mamão papaia,5,1.25,4
+estado,MG,Mamão papaia,6,0.95,4
+estado,MG,Mamão papaia,7,1.14,4
+estado,MG,Mamão papaia,8,0.86,3
+estado,MG,Mamão papaia,9,0.86,4
+estado,MG,Mamão papaia,10,0.86,4
+estado,MG,Mamão papaia,11,0.83,4
+estado,MG,Mamão papaia,12,0.88,4
+estado,MG,Manga,1,0.8,4
+estado,MG,Manga,2,0.93,4
+estado,MG,Manga,3,1.09,4
+estado,MG,Manga,4,1.1,4
+estado,MG,Manga,5,1.19,4
+estado,MG,Manga,6,1.27,4
+estado,MG,Manga,7,1.08,4
+estado,MG,Manga,8,0.92,3
+estado,MG,Manga,9,0.99,4
+estado,MG,Manga,10,0.99,4
+estado,MG,Manga,11,0.82,4
+estado,MG,Manga,12,0.65,4
+estado,MG,Maracujá,1,1.14,4
+estado,MG,Maracujá,2,1.03,4
+estado,MG,Maracujá,3,0.97,4
+estado,MG,Maracujá,4,0.88,4
+estado,MG,Maracujá,5,0.98,4
+estado,MG,Maracujá,6,0.83,4
+estado,MG,Maracujá,7,0.78,4
+estado,MG,Maracujá,8,0.82,3
+estado,MG,Maracujá,9,0.94,4
+estado,MG,Maracujá,10,0.94,4
+estado,MG,Maracujá,11,1.1,4
+estado,MG,Maracujá,12,1.32,4
+estado,MG,Maçã,1,1.15,4
+estado,MG,Maçã,2,1.06,4
+estado,MG,Maçã,3,0.89,4
+estado,MG,Maçã,4,0.95,4
+estado,MG,Maçã,5,0.97,4
+estado,MG,Maçã,6,0.96,4
+estado,MG,Maçã,7,0.96,4
+estado,MG,Maçã,8,0.97,3
+estado,MG,Maçã,9,1.0,4
+estado,MG,Maçã,10,1.0,4
+estado,MG,Maçã,11,1.01,4
+estado,MG,Maçã,12,1.04,4
+estado,MG,Melancia,1,1.02,4
+estado,MG,Melancia,2,0.99,4
+estado,MG,Melancia,3,1.09,4
+estado,MG,Melancia,4,1.08,4
+estado,MG,Melancia,5,1.11,4
+estado,MG,Melancia,6,0.83,4
+estado,MG,Melancia,7,0.82,4
+estado,MG,Melancia,8,0.88,3
+estado,MG,Melancia,9,0.87,4
+estado,MG,Melancia,10,0.94,4
+estado,MG,Melancia,11,0.95,4
+estado,MG,Melancia,12,0.95,4
+estado,MG,Melão,1,0.89,4
+estado,MG,Melão,2,0.95,4
+estado,MG,Melão,3,1.08,4
+estado,MG,Melão,4,1.15,4
+estado,MG,Melão,5,1.13,4
+estado,MG,Melão,6,1.07,4
+estado,MG,Melão,7,0.86,4
+estado,MG,Melão,8,0.95,3
+estado,MG,Melão,9,1.0,4
+estado,MG,Melão,10,0.93,4
+estado,MG,Melão,11,0.91,4
+estado,MG,Melão,12,0.9,4
+estado,MG,Morango,1,0.82,4
+estado,MG,Morango,2,0.89,4
+estado,MG,Morango,3,0.94,4
+estado,MG,Morango,4,1.1,4
+estado,MG,Morango,5,1.26,4
+estado,MG,Morango,6,1.17,4
+estado,MG,Morango,7,1.09,4
+estado,MG,Morango,8,0.96,3
+estado,MG,Morango,9,0.77,4
+estado,MG,Morango,10,0.89,4
+estado,MG,Morango,11,0.87,4
+estado,MG,Morango,12,1.02,4
+estado,MG,Pera,1,0.99,4
+estado,MG,Pera,2,1.0,4
+estado,MG,Pera,3,0.92,4
+estado,MG,Pera,4,0.91,4
+estado,MG,Pera,5,0.94,4
+estado,MG,Pera,6,0.98,4
+estado,MG,Pera,7,0.96,4
+estado,MG,Pera,8,1.02,3
+estado,MG,Pera,9,1.04,4
+estado,MG,Pera,10,1.05,4
+estado,MG,Pera,11,1.02,4
+estado,MG,Pera,12,1.01,4
+estado,MG,Tangerina,1,1.48,4
+estado,MG,Tangerina,2,1.37,4
+estado,MG,Tangerina,3,1.12,4
+estado,MG,Tangerina,4,0.84,4
+estado,MG,Tangerina,5,0.72,4
+estado,MG,Tangerina,6,0.59,4
+estado,MG,Tangerina,7,0.6,4
+estado,MG,Tangerina,8,0.71,3
+estado,MG,Tangerina,9,0.82,4
+estado,MG,Tangerina,10,1.05,4
+estado,MG,Tangerina,11,1.23,4
+estado,MG,Tangerina,12,1.4,4
+estado,MG,Uva Itália,1,1.1,4
+estado,MG,Uva Itália,2,1.04,4
+estado,MG,Uva Itália,3,1.03,4
+estado,MG,Uva Itália,4,1.1,4
+estado,MG,Uva Itália,5,1.08,4
+estado,MG,Uva Itália,6,0.99,4
+estado,MG,Uva Itália,7,0.9,4
+estado,MG,Uva Itália,8,0.89,3
+estado,MG,Uva Itália,9,0.9,4
+estado,MG,Uva Itália,10,1.03,4
+estado,MG,Uva Itália,11,1.04,4
+estado,MG,Uva Itália,12,1.05,4
+estado,MG,Uva Niágara,1,0.98,4
+estado,MG,Uva Niágara,2,0.99,4
+estado,MG,Uva Niágara,3,1.05,4
+estado,MG,Uva Niágara,4,1.07,4
+estado,MG,Uva Niágara,5,0.97,4
+estado,MG,Uva Niágara,6,1.0,4
+estado,MG,Uva Niágara,7,0.89,4
+estado,MG,Uva Niágara,8,0.83,3
+estado,MG,Uva Niágara,9,0.9,4
+estado,MG,Uva Niágara,10,0.99,4
+estado,MG,Uva Niágara,11,1.0,4
+estado,MG,Uva Niágara,12,1.04,4
+estado,MG,Uva rubi,1,1.04,4
+estado,MG,Uva rubi,2,1.04,4
+estado,MG,Uva rubi,3,1.02,4
+estado,MG,Uva rubi,4,1.06,4
+estado,MG,Uva rubi,5,1.06,4
+estado,MG,Uva rubi,6,1.01,4
+estado,MG,Uva rubi,7,0.84,3
+estado,MG,Uva rubi,8,0.89,3
+estado,MG,Uva rubi,9,0.86,4
+estado,MG,Uva rubi,10,1.02,4
+estado,MG,Uva rubi,11,1.03,4
+estado,MG,Uva rubi,12,1.05,4
+estado,MS,Abacate,2,0.96,3
+estado,MS,Abacate,3,0.65,3
+estado,MS,Abacate,4,0.66,3
+estado,MS,Abacate,5,0.73,3
+estado,MS,Abacate,6,0.89,3
+estado,MS,Abacate,7,0.95,3
+estado,MS,Abacaxi,2,0.93,3
+estado,MS,Abacaxi,3,0.92,3
+estado,MS,Abacaxi,4,1.15,3
+estado,MS,Abacaxi,5,1.06,3
+estado,MS,Abacaxi,6,0.95,3
+estado,MS,Abacaxi,7,0.9,3
+estado,MS,Banana nanica,2,0.91,3
+estado,MS,Banana nanica,3,0.87,3
+estado,MS,Banana nanica,4,1.01,3
+estado,MS,Banana nanica,5,0.92,3
+estado,MS,Banana nanica,6,0.84,3
+estado,MS,Banana nanica,7,0.96,3
+estado,MS,Banana prata,2,1.02,3
+estado,MS,Banana prata,3,1.0,3
+estado,MS,Banana prata,4,1.03,3
+estado,MS,Banana prata,5,0.93,3
+estado,MS,Banana prata,6,0.95,3
+estado,MS,Banana prata,7,1.01,3
+estado,MS,Coco verde,2,0.94,3
+estado,MS,Coco verde,3,1.0,3
+estado,MS,Coco verde,4,1.01,3
+estado,MS,Coco verde,5,1.03,3
+estado,MS,Coco verde,6,1.09,3
+estado,MS,Coco verde,7,1.02,3
+estado,MS,Goiaba,2,1.04,3
+estado,MS,Goiaba,3,0.91,3
+estado,MS,Goiaba,4,0.89,3
+estado,MS,Goiaba,5,0.91,3
+estado,MS,Goiaba,6,0.87,3
+estado,MS,Goiaba,7,0.85,3
+estado,MS,Laranja,2,1.03,3
+estado,MS,Laranja,3,1.03,3
+estado,MS,Laranja,4,1.08,3
+estado,MS,Laranja,5,1.08,3
+estado,MS,Laranja,6,0.92,3
+estado,MS,Laranja,7,0.88,3
+estado,MS,Limão,2,0.7,3
+estado,MS,Limão,3,0.66,3
+estado,MS,Limão,4,0.69,3
+estado,MS,Limão,5,0.73,3
+estado,MS,Limão,6,0.61,3
+estado,MS,Limão,7,0.73,3
+estado,MS,Mamão,2,1.26,3
+estado,MS,Mamão,3,1.22,3
+estado,MS,Mamão,4,0.9,3
+estado,MS,Mamão,5,0.67,3
+estado,MS,Mamão,6,0.73,3
+estado,MS,Mamão,7,0.93,3
+estado,MS,Mamão papaia,2,1.03,3
+estado,MS,Mamão papaia,3,1.22,3
+estado,MS,Mamão papaia,4,1.18,3
+estado,MS,Mamão papaia,5,1.11,3
+estado,MS,Mamão papaia,6,1.03,3
+estado,MS,Mamão papaia,7,1.19,3
+estado,MS,Manga,2,0.93,3
+estado,MS,Manga,3,1.01,3
+estado,MS,Manga,4,1.02,3
+estado,MS,Manga,5,1.0,3
+estado,MS,Manga,6,1.03,3
+estado,MS,Manga,7,1.0,3
+estado,MS,Maracujá,2,0.86,3
+estado,MS,Maracujá,3,0.86,3
+estado,MS,Maracujá,4,0.95,3
+estado,MS,Maracujá,5,0.98,3
+estado,MS,Maracujá,6,0.9,3
+estado,MS,Maracujá,7,0.8,3
+estado,MS,Maçã,2,1.07,3
+estado,MS,Maçã,3,0.96,3
+estado,MS,Maçã,4,0.94,3
+estado,MS,Maçã,5,0.95,3
+estado,MS,Maçã,6,0.96,3
+estado,MS,Maçã,7,0.92,3
+estado,MS,Melancia,2,1.15,3
+estado,MS,Melancia,3,1.37,3
+estado,MS,Melancia,4,1.16,3
+estado,MS,Melancia,5,0.95,3
+estado,MS,Melancia,6,0.88,3
+estado,MS,Melancia,7,0.86,3
+estado,MS,Melão,2,1.03,3
+estado,MS,Melão,3,0.96,3
+estado,MS,Melão,4,1.16,3
+estado,MS,Melão,5,1.1,3
+estado,MS,Melão,6,0.91,3
+estado,MS,Melão,7,0.95,3
+estado,MS,Morango,2,0.9,3
+estado,MS,Morango,3,0.96,3
+estado,MS,Morango,4,1.25,3
+estado,MS,Morango,5,1.3,3
+estado,MS,Morango,6,1.09,3
+estado,MS,Morango,7,1.07,3
+estado,MS,Pera,2,1.09,3
+estado,MS,Pera,3,1.03,3
+estado,MS,Pera,4,1.0,3
+estado,MS,Pera,5,0.91,3
+estado,MS,Pera,6,0.92,3
+estado,MS,Pera,7,0.91,3
+estado,MS,Tangerina,2,1.39,3
+estado,MS,Tangerina,3,1.25,3
+estado,MS,Tangerina,4,0.75,3
+estado,MS,Tangerina,5,0.59,3
+estado,MS,Tangerina,6,0.51,3
+estado,MS,Tangerina,7,0.64,3
+estado,MS,Uva Itália,2,0.97,3
+estado,MS,Uva Itália,3,0.95,3
+estado,MS,Uva Itália,4,0.98,3
+estado,MS,Uva Itália,5,1.01,3
+estado,MS,Uva Itália,6,0.97,3
+estado,MS,Uva Itália,7,1.04,3
+estado,MS,Uva Niágara,2,0.85,3
+estado,MS,Uva Niágara,3,0.84,3
+estado,MS,Uva Niágara,4,1.18,3
+estado,MS,Uva Niágara,5,1.09,3
+estado,MS,Uva Niágara,6,0.95,3
+estado,MS,Uva Niágara,7,1.01,3
+estado,MS,Uva rubi,2,0.91,3
+estado,MS,Uva rubi,3,0.89,3
+estado,MS,Uva rubi,4,0.96,3
+estado,MS,Uva rubi,5,1.06,3
+estado,MS,Uva rubi,6,1.03,3
+estado,MS,Uva rubi,7,1.04,3
+estado,MT,Abacate,1,0.92,4
+estado,MT,Abacate,2,0.79,4
+estado,MT,Abacate,3,0.78,4
+estado,MT,Abacate,4,0.77,4
+estado,MT,Abacate,5,0.8,4
+estado,MT,Abacate,6,0.81,4
+estado,MT,Abacate,7,0.87,4
+estado,MT,Abacate,8,0.92,3
+estado,MT,Abacate,9,1.12,4
+estado,MT,Abacate,10,1.19,4
+estado,MT,Abacate,11,1.41,4
+estado,MT,Abacate,12,1.37,4
+estado,MT,Abacaxi,1,1.01,4
+estado,MT,Abacaxi,2,1.11,4
+estado,MT,Abacaxi,3,1.05,4
+estado,MT,Abacaxi,4,1.05,4
+estado,MT,Abacaxi,5,0.98,4
+estado,MT,Abacaxi,6,0.95,4
+estado,MT,Abacaxi,7,0.97,4
+estado,MT,Abacaxi,8,0.91,3
+estado,MT,Abacaxi,9,0.97,4
+estado,MT,Abacaxi,10,1.01,4
+estado,MT,Abacaxi,11,0.97,4
+estado,MT,Abacaxi,12,0.96,4
+estado,MT,Banana nanica,1,1.05,4
+estado,MT,Banana nanica,2,0.96,4
+estado,MT,Banana nanica,3,0.98,4
+estado,MT,Banana nanica,4,0.86,4
+estado,MT,Banana nanica,5,0.8,4
+estado,MT,Banana nanica,6,0.81,4
+estado,MT,Banana nanica,7,0.99,4
+estado,MT,Banana nanica,8,1.1,3
+estado,MT,Banana nanica,9,1.18,4
+estado,MT,Banana nanica,10,1.09,4
+estado,MT,Banana nanica,11,1.15,4
+estado,MT,Banana nanica,12,1.13,4
+estado,MT,Banana prata,1,0.96,4
+estado,MT,Banana prata,2,1.1,4
+estado,MT,Banana prata,3,1.11,4
+estado,MT,Banana prata,4,1.04,4
+estado,MT,Banana prata,5,0.99,4
+estado,MT,Banana prata,6,0.96,4
+estado,MT,Banana prata,7,0.92,4
+estado,MT,Banana prata,8,0.86,3
+estado,MT,Banana prata,9,1.0,4
+estado,MT,Banana prata,10,0.97,4
+estado,MT,Banana prata,11,1.04,4
+estado,MT,Banana prata,12,1.0,4
+estado,MT,Coco verde,1,1.01,4
+estado,MT,Coco verde,2,1.01,4
+estado,MT,Coco verde,3,0.98,4
+estado,MT,Coco verde,4,1.01,4
+estado,MT,Coco verde,5,0.99,4
+estado,MT,Coco verde,6,0.96,4
+estado,MT,Coco verde,7,0.98,4
+estado,MT,Coco verde,8,0.94,3
+estado,MT,Coco verde,9,0.97,4
+estado,MT,Coco verde,10,1.02,4
+estado,MT,Coco verde,11,1.01,4
+estado,MT,Coco verde,12,0.99,4
+estado,MT,Laranja,1,1.02,4
+estado,MT,Laranja,2,1.04,4
+estado,MT,Laranja,3,1.06,4
+estado,MT,Laranja,4,1.07,4
+estado,MT,Laranja,5,1.01,4
+estado,MT,Laranja,6,0.97,4
+estado,MT,Laranja,7,0.9,4
+estado,MT,Laranja,8,0.91,3
+estado,MT,Laranja,9,0.95,4
+estado,MT,Laranja,10,0.99,4
+estado,MT,Laranja,11,1.0,4
+estado,MT,Laranja,12,1.0,4
+estado,MT,Limão,1,0.79,4
+estado,MT,Limão,2,0.72,4
+estado,MT,Limão,3,0.64,4
+estado,MT,Limão,4,0.65,4
+estado,MT,Limão,5,0.69,4
+estado,MT,Limão,6,0.71,4
+estado,MT,Limão,7,0.81,4
+estado,MT,Limão,8,1.2,3
+estado,MT,Limão,9,1.61,4
+estado,MT,Limão,10,1.71,4
+estado,MT,Limão,11,1.46,4
+estado,MT,Limão,12,0.94,4
+estado,MT,Mamão,1,1.02,4
+estado,MT,Mamão,2,1.07,4
+estado,MT,Mamão,3,1.04,4
+estado,MT,Mamão,4,0.95,4
+estado,MT,Mamão,5,0.94,4
+estado,MT,Mamão,6,0.95,4
+estado,MT,Mamão,7,0.96,4
+estado,MT,Mamão,9,1.02,4
+estado,MT,Mamão,10,1.02,4
+estado,MT,Mamão,11,1.05,4
+estado,MT,Mamão,12,1.03,4
+estado,MT,Mamão papaia,1,0.94,4
+estado,MT,Mamão papaia,2,0.93,4
+estado,MT,Mamão papaia,3,1.05,4
+estado,MT,Mamão papaia,4,1.11,4
+estado,MT,Mamão papaia,5,1.12,4
+estado,MT,Mamão papaia,6,1.07,4
+estado,MT,Mamão papaia,7,1.16,4
+estado,MT,Mamão papaia,8,0.93,3
+estado,MT,Mamão papaia,9,0.86,4
+estado,MT,Mamão papaia,10,0.83,4
+estado,MT,Mamão papaia,11,0.92,4
+estado,MT,Mamão papaia,12,0.93,4
+estado,MT,Manga,1,0.88,4
+estado,MT,Manga,2,0.96,4
+estado,MT,Manga,3,1.09,4
+estado,MT,Manga,4,1.09,4
+estado,MT,Manga,5,1.07,4
+estado,MT,Manga,6,1.17,4
+estado,MT,Manga,7,1.14,4
+estado,MT,Manga,8,0.99,3
+estado,MT,Manga,9,1.05,4
+estado,MT,Manga,10,0.92,4
+estado,MT,Manga,11,0.83,4
+estado,MT,Manga,12,0.76,4
+estado,MT,Maracujá,1,1.12,4
+estado,MT,Maracujá,2,1.03,4
+estado,MT,Maracujá,3,0.86,4
+estado,MT,Maracujá,4,0.87,4
+estado,MT,Maracujá,5,0.87,4
+estado,MT,Maracujá,6,0.88,4
+estado,MT,Maracujá,7,0.88,4
+estado,MT,Maracujá,8,0.83,3
+estado,MT,Maracujá,9,1.09,4
+estado,MT,Maracujá,10,1.07,4
+estado,MT,Maracujá,11,1.07,4
+estado,MT,Maracujá,12,1.25,4
+estado,MT,Maçã,1,1.12,4
+estado,MT,Maçã,2,1.04,4
+estado,MT,Maçã,3,0.93,4
+estado,MT,Maçã,4,0.94,4
+estado,MT,Maçã,5,0.95,4
+estado,MT,Maçã,6,0.99,4
+estado,MT,Maçã,7,0.95,4
+estado,MT,Maçã,8,0.98,3
+estado,MT,Maçã,9,1.01,4
+estado,MT,Maçã,10,1.02,4
+estado,MT,Maçã,11,1.04,4
+estado,MT,Maçã,12,1.04,4
+estado,MT,Melancia,1,1.08,4
+estado,MT,Melancia,2,1.08,4
+estado,MT,Melancia,3,1.15,4
+estado,MT,Melancia,4,1.11,4
+estado,MT,Melancia,5,1.12,4
+estado,MT,Melancia,6,0.87,4
+estado,MT,Melancia,7,0.77,4
+estado,MT,Melancia,8,0.91,3
+estado,MT,Melancia,9,0.9,4
+estado,MT,Melancia,10,0.94,4
+estado,MT,Melancia,11,0.97,4
+estado,MT,Melancia,12,0.99,4
+estado,MT,Melão,1,0.92,4
+estado,MT,Melão,2,0.92,4
+estado,MT,Melão,3,1.08,4
+estado,MT,Melão,4,1.18,4
+estado,MT,Melão,5,1.18,4
+estado,MT,Melão,6,1.08,4
+estado,MT,Melão,7,0.89,4
+estado,MT,Melão,8,0.86,3
+estado,MT,Melão,9,1.0,4
+estado,MT,Melão,10,0.97,4
+estado,MT,Melão,11,0.83,4
+estado,MT,Melão,12,0.87,4
+estado,MT,Morango,1,0.84,4
+estado,MT,Morango,2,0.84,4
+estado,MT,Morango,3,0.92,4
+estado,MT,Morango,4,1.15,4
+estado,MT,Morango,5,1.28,4
+estado,MT,Morango,6,1.32,4
+estado,MT,Morango,7,1.13,4
+estado,MT,Morango,8,1.0,3
+estado,MT,Morango,9,0.81,4
+estado,MT,Morango,10,0.85,4
+estado,MT,Morango,11,0.92,4
+estado,MT,Morango,12,0.86,4
+estado,MT,Tangerina,1,1.38,3
+estado,MT,Tangerina,2,1.25,3
+estado,MT,Tangerina,3,1.01,3
+estado,MT,Tangerina,4,0.82,3
+estado,MT,Tangerina,5,0.75,3
+estado,MT,Tangerina,6,0.73,3
+estado,MT,Tangerina,9,0.91,3
+estado,MT,Tangerina,10,1.15,3
+estado,MT,Uva Niágara,1,1.04,4
+estado,MT,Uva Niágara,2,0.91,4
+estado,MT,Uva Niágara,3,0.92,4
+estado,MT,Uva Niágara,4,1.0,4
+estado,MT,Uva Niágara,5,1.06,4
+estado,MT,Uva Niágara,6,1.03,4
+estado,MT,Uva Niágara,7,1.0,4
+estado,MT,Uva Niágara,8,0.94,3
+estado,MT,Uva Niágara,9,0.92,4
+estado,MT,Uva Niágara,10,1.01,4
+estado,MT,Uva Niágara,11,1.06,4
+estado,MT,Uva Niágara,12,1.01,4
+estado,MT,Uva rubi,1,1.11,3
+estado,MT,Uva rubi,2,1.07,3
+estado,MT,Uva rubi,3,0.98,3
+estado,MT,Uva rubi,4,1.0,3
+estado,MT,Uva rubi,5,1.05,3
+estado,MT,Uva rubi,6,1.05,3
+estado,MT,Uva rubi,7,0.93,3
+estado,MT,Uva rubi,8,0.99,3
+estado,MT,Uva rubi,9,0.94,4
+estado,MT,Uva rubi,10,0.97,3
+estado,MT,Uva rubi,11,0.95,3
+estado,MT,Uva rubi,12,1.09,3
+estado,PA,Abacate,9,0.97,3
+estado,PA,Abacate,10,0.99,3
+estado,PA,Abacate,11,1.14,3
+estado,PA,Abacaxi,9,0.85,3
+estado,PA,Abacaxi,10,0.97,3
+estado,PA,Abacaxi,11,1.0,3
+estado,PA,Banana nanica,9,1.14,3
+estado,PA,Banana nanica,10,1.04,3
+estado,PA,Banana nanica,11,1.06,3
+estado,PA,Banana prata,9,0.92,3
+estado,PA,Banana prata,10,0.94,3
+estado,PA,Banana prata,11,0.85,3
+estado,PA,Coco verde,9,0.84,3
+estado,PA,Coco verde,10,1.07,3
+estado,PA,Coco verde,11,1.0,3
+estado,PA,Goiaba,9,0.89,3
+estado,PA,Goiaba,10,0.99,3
+estado,PA,Goiaba,11,1.02,3
+estado,PA,Laranja,9,0.95,3
+estado,PA,Laranja,10,0.93,3
+estado,PA,Laranja,11,1.0,3
+estado,PA,Limão,9,1.5,3
+estado,PA,Limão,10,1.44,3
+estado,PA,Limão,11,1.5,3
+estado,PA,Mamão papaia,9,1.21,3
+estado,PA,Mamão papaia,10,1.17,3
+estado,PA,Mamão papaia,11,0.66,3
+estado,PA,Manga,9,1.03,3
+estado,PA,Manga,10,0.99,3
+estado,PA,Manga,11,0.89,3
+estado,PA,Maracujá,9,0.89,3
+estado,PA,Maracujá,10,0.83,3
+estado,PA,Maracujá,11,1.02,3
+estado,PA,Maçã,9,1.03,3
+estado,PA,Maçã,10,1.02,3
+estado,PA,Maçã,11,1.01,3
+estado,PA,Melancia,9,0.79,3
+estado,PA,Melancia,10,0.9,3
+estado,PA,Melancia,11,0.85,3
+estado,PA,Melão,9,0.91,3
+estado,PA,Melão,10,1.01,3
+estado,PA,Melão,11,1.0,3
+estado,PA,Morango,9,0.83,3
+estado,PA,Morango,10,0.85,3
+estado,PA,Morango,11,0.98,3
+estado,PA,Pera,9,1.07,3
+estado,PA,Pera,10,1.03,3
+estado,PA,Pera,11,0.97,3
+estado,PA,Tangerina,9,0.73,3
+estado,PA,Tangerina,10,0.81,3
+estado,PA,Tangerina,11,1.1,3
+estado,PA,Uva Itália,9,0.92,3
+estado,PA,Uva Itália,10,0.91,3
+estado,PA,Uva Itália,11,1.04,3
+estado,PB,Abacate,1,1.21,4
+estado,PB,Abacate,2,0.93,4
+estado,PB,Abacate,3,0.79,4
+estado,PB,Abacate,4,0.8,4
+estado,PB,Abacate,5,0.83,4
+estado,PB,Abacate,6,0.87,4
+estado,PB,Abacate,7,0.86,4
+estado,PB,Abacate,8,0.89,3
+estado,PB,Abacate,9,0.99,4
+estado,PB,Abacate,10,1.03,4
+estado,PB,Abacate,11,1.09,4
+estado,PB,Abacate,12,1.39,4
+estado,PB,Abacaxi,1,0.95,4
+estado,PB,Abacaxi,2,1.03,4
+estado,PB,Abacaxi,3,1.04,4
+estado,PB,Abacaxi,4,1.06,4
+estado,PB,Abacaxi,5,1.06,4
+estado,PB,Abacaxi,6,1.0,4
+estado,PB,Abacaxi,7,0.99,4
+estado,PB,Abacaxi,8,0.91,3
+estado,PB,Abacaxi,9,0.9,4
+estado,PB,Abacaxi,10,0.89,4
+estado,PB,Abacaxi,11,0.9,4
+estado,PB,Abacaxi,12,0.96,4
+estado,PB,Banana nanica,1,1.0,4
+estado,PB,Banana nanica,2,0.98,4
+estado,PB,Banana nanica,3,1.0,4
+estado,PB,Banana nanica,4,1.0,4
+estado,PB,Banana nanica,5,1.0,4
+estado,PB,Banana nanica,6,1.0,4
+estado,PB,Banana nanica,7,1.01,4
+estado,PB,Banana nanica,8,1.0,3
+estado,PB,Banana nanica,9,1.0,4
+estado,PB,Banana nanica,10,1.0,4
+estado,PB,Banana nanica,11,1.0,4
+estado,PB,Banana nanica,12,1.0,4
+estado,PB,Banana prata,1,0.96,4
+estado,PB,Banana prata,2,0.98,4
+estado,PB,Banana prata,3,0.99,4
+estado,PB,Banana prata,4,1.03,4
+estado,PB,Banana prata,5,1.05,4
+estado,PB,Banana prata,6,1.04,4
+estado,PB,Banana prata,7,1.11,4
+estado,PB,Banana prata,8,1.01,3
+estado,PB,Banana prata,9,0.98,4
+estado,PB,Banana prata,10,0.96,4
+estado,PB,Banana prata,11,0.94,4
+estado,PB,Banana prata,12,0.89,4
+estado,PB,Coco verde,1,1.0,4
+estado,PB,Coco verde,2,1.0,4
+estado,PB,Coco verde,3,0.99,4
+estado,PB,Coco verde,4,0.94,4
+estado,PB,Coco verde,5,1.0,4
+estado,PB,Coco verde,6,1.0,4
+estado,PB,Coco verde,7,1.0,4
+estado,PB,Coco verde,8,1.01,3
+estado,PB,Coco verde,9,1.0,4
+estado,PB,Coco verde,10,1.0,4
+estado,PB,Coco verde,11,1.0,4
+estado,PB,Coco verde,12,0.99,4
+estado,PB,Goiaba,1,1.07,4
+estado,PB,Goiaba,2,1.03,4
+estado,PB,Goiaba,3,0.98,4
+estado,PB,Goiaba,4,0.92,4
+estado,PB,Goiaba,5,1.0,4
+estado,PB,Goiaba,6,1.03,4
+estado,PB,Goiaba,7,0.96,4
+estado,PB,Goiaba,8,0.98,3
+estado,PB,Goiaba,9,0.96,4
+estado,PB,Goiaba,10,0.99,4
+estado,PB,Goiaba,11,0.99,4
+estado,PB,Goiaba,12,1.01,4
+estado,PB,Laranja,1,1.02,4
+estado,PB,Laranja,2,1.02,4
+estado,PB,Laranja,3,1.07,4
+estado,PB,Laranja,4,1.09,4
+estado,PB,Laranja,5,1.05,4
+estado,PB,Laranja,6,0.98,4
+estado,PB,Laranja,7,0.93,4
+estado,PB,Laranja,8,0.91,3
+estado,PB,Laranja,9,0.91,4
+estado,PB,Laranja,10,0.94,4
+estado,PB,Laranja,11,0.98,4
+estado,PB,Laranja,12,0.99,4
+estado,PB,Limão,1,0.92,4
+estado,PB,Limão,2,0.87,4
+estado,PB,Limão,3,0.88,4
+estado,PB,Limão,4,0.82,4
+estado,PB,Limão,5,0.81,4
+estado,PB,Limão,6,0.75,4
+estado,PB,Limão,7,0.73,4
+estado,PB,Limão,8,0.85,3
+estado,PB,Limão,9,1.41,4
+estado,PB,Limão,10,1.39,4
+estado,PB,Limão,11,1.35,4
+estado,PB,Limão,12,1.06,4
+estado,PB,Mamão,1,0.99,4
+estado,PB,Mamão,2,0.96,4
+estado,PB,Mamão,3,1.02,4
+estado,PB,Mamão,4,1.05,4
+estado,PB,Mamão,5,1.01,4
+estado,PB,Mamão,6,0.99,4
+estado,PB,Mamão,7,0.98,4
+estado,PB,Mamão,8,1.0,3
+estado,PB,Mamão,9,1.04,4
+estado,PB,Mamão,10,1.01,4
+estado,PB,Mamão,11,0.99,4
+estado,PB,Mamão,12,0.98,4
+estado,PB,Mamão papaia,1,0.94,4
+estado,PB,Mamão papaia,2,0.93,4
+estado,PB,Mamão papaia,3,0.97,4
+estado,PB,Mamão papaia,4,1.0,4
+estado,PB,Mamão papaia,5,0.99,4
+estado,PB,Mamão papaia,6,1.02,4
+estado,PB,Mamão papaia,7,1.02,4
+estado,PB,Mamão papaia,8,1.03,3
+estado,PB,Mamão papaia,9,1.0,4
+estado,PB,Mamão papaia,10,1.0,4
+estado,PB,Mamão papaia,11,1.0,4
+estado,PB,Mamão papaia,12,0.99,4
+estado,PB,Manga,1,0.91,4
+estado,PB,Manga,2,0.85,4
+estado,PB,Manga,3,0.93,4
+estado,PB,Manga,4,0.93,4
+estado,PB,Manga,5,0.97,4
+estado,PB,Manga,6,1.19,4
+estado,PB,Manga,7,1.26,4
+estado,PB,Manga,8,0.95,3
+estado,PB,Manga,9,0.98,4
+estado,PB,Manga,10,0.94,4
+estado,PB,Manga,11,0.89,4
+estado,PB,Manga,12,0.87,4
+estado,PB,Maracujá,1,1.17,4
+estado,PB,Maracujá,2,1.1,4
+estado,PB,Maracujá,3,0.99,4
+estado,PB,Maracujá,4,0.89,4
+estado,PB,Maracujá,5,0.89,4
+estado,PB,Maracujá,6,0.89,4
+estado,PB,Maracujá,7,0.8,4
+estado,PB,Maracujá,8,0.8,3
+estado,PB,Maracujá,9,1.04,4
+estado,PB,Maracujá,10,1.04,4
+estado,PB,Maracujá,11,1.0,4
+estado,PB,Maracujá,12,1.16,4
+estado,PB,Maçã,1,1.03,4
+estado,PB,Maçã,2,1.1,4
+estado,PB,Maçã,3,1.02,4
+estado,PB,Maçã,4,0.98,4
+estado,PB,Maçã,5,0.98,4
+estado,PB,Maçã,6,0.99,4
+estado,PB,Maçã,7,0.99,4
+estado,PB,Maçã,8,0.97,3
+estado,PB,Maçã,9,0.96,4
+estado,PB,Maçã,10,0.98,4
+estado,PB,Maçã,11,1.02,4
+estado,PB,Maçã,12,1.02,4
+estado,PB,Melancia,1,1.0,4
+estado,PB,Melancia,2,0.96,4
+estado,PB,Melancia,3,1.0,4
+estado,PB,Melancia,4,1.02,4
+estado,PB,Melancia,5,1.03,4
+estado,PB,Melancia,6,1.02,4
+estado,PB,Melancia,7,1.01,4
+estado,PB,Melancia,8,0.97,3
+estado,PB,Melancia,9,1.0,4
+estado,PB,Melancia,10,0.97,4
+estado,PB,Melancia,11,0.9,4
+estado,PB,Melancia,12,0.99,4
+estado,PB,Melão,1,0.94,4
+estado,PB,Melão,2,0.94,4
+estado,PB,Melão,3,0.94,4
+estado,PB,Melão,4,0.99,4
+estado,PB,Melão,5,0.99,4
+estado,PB,Melão,6,1.06,4
+estado,PB,Melão,7,1.1,4
+estado,PB,Melão,8,1.09,3
+estado,PB,Melão,9,1.04,4
+estado,PB,Melão,10,0.98,4
+estado,PB,Melão,11,0.98,4
+estado,PB,Melão,12,0.98,4
+estado,PB,Morango,1,0.96,4
+estado,PB,Morango,2,0.94,4
+estado,PB,Morango,3,0.99,4
+estado,PB,Morango,4,1.07,4
+estado,PB,Morango,5,1.07,4
+estado,PB,Morango,6,1.11,4
+estado,PB,Morango,7,1.07,4
+estado,PB,Morango,8,1.04,3
+estado,PB,Morango,9,0.93,4
+estado,PB,Morango,10,0.91,4
+estado,PB,Morango,11,0.95,4
+estado,PB,Morango,12,0.97,4
+estado,PB,Pera,1,1.01,4
+estado,PB,Pera,2,1.03,4
+estado,PB,Pera,3,1.03,4
+estado,PB,Pera,4,1.03,4
+estado,PB,Pera,5,1.02,4
+estado,PB,Pera,6,0.99,4
+estado,PB,Pera,7,0.99,4
+estado,PB,Pera,8,0.97,3
+estado,PB,Pera,9,0.98,4
+estado,PB,Pera,10,0.96,4
+estado,PB,Pera,11,0.96,4
+estado,PB,Pera,12,0.97,4
+estado,PB,Tangerina,1,1.0,4
+estado,PB,Tangerina,2,1.0,4
+estado,PB,Tangerina,3,1.04,4
+estado,PB,Tangerina,4,1.02,4
+estado,PB,Tangerina,5,1.01,4
+estado,PB,Tangerina,6,1.01,4
+estado,PB,Tangerina,7,1.04,4
+estado,PB,Tangerina,8,1.03,3
+estado,PB,Tangerina,9,1.01,4
+estado,PB,Tangerina,10,0.99,4
+estado,PB,Tangerina,11,0.99,4
+estado,PB,Tangerina,12,0.99,4
+estado,PB,Uva Itália,1,1.05,4
+estado,PB,Uva Itália,2,1.04,4
+estado,PB,Uva Itália,3,1.03,4
+estado,PB,Uva Itália,4,1.02,4
+estado,PB,Uva Itália,5,1.04,4
+estado,PB,Uva Itália,6,1.01,4
+estado,PB,Uva Itália,7,1.0,4
+estado,PB,Uva Itália,8,0.94,3
+estado,PB,Uva Itália,9,0.9,4
+estado,PB,Uva Itália,10,1.0,4
+estado,PB,Uva Itália,11,0.99,4
+estado,PB,Uva Itália,12,0.98,4
+estado,PB,Uva Niágara,1,1.0,4
+estado,PB,Uva Niágara,2,1.0,4
+estado,PB,Uva Niágara,3,1.0,4
+estado,PB,Uva Niágara,4,1.0,4
+estado,PB,Uva Niágara,5,1.0,4
+estado,PB,Uva Niágara,6,0.98,4
+estado,PB,Uva Niágara,7,0.98,4
+estado,PB,Uva Niágara,8,1.0,3
+estado,PB,Uva Niágara,9,1.0,4
+estado,PB,Uva Niágara,10,1.0,4
+estado,PB,Uva Niágara,11,1.0,4
+estado,PB,Uva Niágara,12,1.0,4
+estado,PB,Uva rubi,1,1.0,4
+estado,PB,Uva rubi,2,1.0,4
+estado,PB,Uva rubi,3,1.0,4
+estado,PB,Uva rubi,4,1.0,4
+estado,PB,Uva rubi,5,1.03,4
+estado,PB,Uva rubi,6,1.03,4
+estado,PB,Uva rubi,7,0.96,4
+estado,PB,Uva rubi,8,0.96,3
+estado,PB,Uva rubi,9,1.0,4
+estado,PB,Uva rubi,10,1.0,4
+estado,PB,Uva rubi,11,1.02,4
+estado,PB,Uva rubi,12,1.0,4
+estado,PE,Abacate,1,1.02,4
+estado,PE,Abacate,2,0.87,4
+estado,PE,Abacate,3,0.78,4
+estado,PE,Abacate,4,0.74,4
+estado,PE,Abacate,5,0.78,4
+estado,PE,Abacate,6,0.81,4
+estado,PE,Abacate,7,0.92,3
+estado,PE,Abacate,8,0.84,3
+estado,PE,Abacate,9,0.93,4
+estado,PE,Abacate,10,1.07,4
+estado,PE,Abacate,11,1.2,4
+estado,PE,Abacate,12,1.44,4
+estado,PE,Abacaxi,1,1.16,4
+estado,PE,Abacaxi,2,1.18,4
+estado,PE,Abacaxi,3,1.19,4
+estado,PE,Abacaxi,4,1.09,4
+estado,PE,Abacaxi,5,1.07,4
+estado,PE,Abacaxi,6,1.05,4
+estado,PE,Abacaxi,7,0.87,3
+estado,PE,Abacaxi,8,0.84,3
+estado,PE,Abacaxi,9,0.85,4
+estado,PE,Abacaxi,10,0.8,4
+estado,PE,Abacaxi,11,0.9,4
+estado,PE,Abacaxi,12,0.96,4
+estado,PE,Banana prata,1,0.85,4
+estado,PE,Banana prata,2,1.06,4
+estado,PE,Banana prata,3,1.1,4
+estado,PE,Banana prata,4,1.18,4
+estado,PE,Banana prata,5,1.24,4
+estado,PE,Banana prata,6,1.22,4
+estado,PE,Banana prata,7,1.24,3
+estado,PE,Banana prata,8,1.01,3
+estado,PE,Banana prata,9,0.88,4
+estado,PE,Banana prata,10,0.67,4
+estado,PE,Banana prata,11,0.6,4
+estado,PE,Banana prata,12,0.73,4
+estado,PE,Coco verde,1,1.33,4
+estado,PE,Coco verde,2,1.19,4
+estado,PE,Coco verde,3,1.1,4
+estado,PE,Coco verde,4,1.07,4
+estado,PE,Coco verde,5,1.0,4
+estado,PE,Coco verde,6,0.91,4
+estado,PE,Coco verde,7,0.74,3
+estado,PE,Coco verde,8,0.74,3
+estado,PE,Coco verde,9,0.86,4
+estado,PE,Coco verde,10,0.88,4
+estado,PE,Coco verde,11,0.93,4
+estado,PE,Coco verde,12,1.06,4
+estado,PE,Goiaba,1,1.11,4
+estado,PE,Goiaba,2,0.95,4
+estado,PE,Goiaba,3,0.81,4
+estado,PE,Goiaba,4,0.82,4
+estado,PE,Goiaba,5,0.94,4
+estado,PE,Goiaba,6,0.94,4
+estado,PE,Goiaba,7,1.21,3
+estado,PE,Goiaba,8,1.08,3
+estado,PE,Goiaba,9,0.93,4
+estado,PE,Goiaba,10,0.88,4
+estado,PE,Goiaba,11,1.08,4
+estado,PE,Goiaba,12,1.09,4
+estado,PE,Laranja,1,1.04,4
+estado,PE,Laranja,2,1.05,4
+estado,PE,Laranja,3,1.08,4
+estado,PE,Laranja,4,1.08,4
+estado,PE,Laranja,5,0.95,4
+estado,PE,Laranja,6,0.89,4
+estado,PE,Laranja,7,0.82,3
+estado,PE,Laranja,8,0.82,3
+estado,PE,Laranja,9,0.89,4
+estado,PE,Laranja,10,0.95,4
+estado,PE,Laranja,11,1.01,4
+estado,PE,Laranja,12,1.06,4
+estado,PE,Limão,1,0.78,4
+estado,PE,Limão,2,0.67,4
+estado,PE,Limão,3,0.7,4
+estado,PE,Limão,4,0.65,4
+estado,PE,Limão,5,0.64,4
+estado,PE,Limão,6,0.56,4
+estado,PE,Limão,7,0.73,3
+estado,PE,Limão,8,1.22,3
+estado,PE,Limão,9,1.76,4
+estado,PE,Limão,10,1.79,4
+estado,PE,Limão,11,1.25,4
+estado,PE,Limão,12,0.84,4
+estado,PE,Mamão,1,0.83,4
+estado,PE,Mamão,2,0.93,4
+estado,PE,Mamão,3,1.07,4
+estado,PE,Mamão,4,0.99,4
+estado,PE,Mamão,5,0.97,4
+estado,PE,Mamão,6,0.93,4
+estado,PE,Mamão,7,0.98,3
+estado,PE,Mamão,8,1.13,3
+estado,PE,Mamão,9,1.05,4
+estado,PE,Mamão,10,1.03,4
+estado,PE,Mamão,11,0.97,4
+estado,PE,Mamão,12,0.88,4
+estado,PE,Mamão papaia,1,0.99,4
+estado,PE,Mamão papaia,2,0.93,4
+estado,PE,Mamão papaia,3,0.95,4
+estado,PE,Mamão papaia,4,0.96,4
+estado,PE,Mamão papaia,5,0.99,4
+estado,PE,Mamão papaia,6,1.01,4
+estado,PE,Mamão papaia,7,0.97,3
+estado,PE,Mamão papaia,8,1.04,3
+estado,PE,Mamão papaia,9,1.06,4
+estado,PE,Mamão papaia,10,1.06,4
+estado,PE,Mamão papaia,11,1.02,4
+estado,PE,Mamão papaia,12,1.02,4
+estado,PE,Manga,1,1.01,4
+estado,PE,Manga,2,0.84,4
+estado,PE,Manga,3,1.0,4
+estado,PE,Manga,4,0.9,4
+estado,PE,Manga,5,1.17,4
+estado,PE,Manga,6,1.46,4
+estado,PE,Manga,7,1.05,3
+estado,PE,Manga,8,0.94,3
+estado,PE,Manga,9,1.01,4
+estado,PE,Manga,10,0.77,4
+estado,PE,Manga,11,0.83,4
+estado,PE,Manga,12,0.84,4
+estado,PE,Maracujá,1,1.1,4
+estado,PE,Maracujá,2,1.11,4
+estado,PE,Maracujá,3,1.01,4
+estado,PE,Maracujá,4,0.85,4
+estado,PE,Maracujá,5,0.98,4
+estado,PE,Maracujá,6,0.93,4
+estado,PE,Maracujá,7,0.78,3
+estado,PE,Maracujá,8,0.78,3
+estado,PE,Maracujá,9,1.16,4
+estado,PE,Maracujá,10,1.07,4
+estado,PE,Maracujá,11,1.02,4
+estado,PE,Maracujá,12,1.11,4
+estado,PE,Maçã,1,1.06,4
+estado,PE,Maçã,2,1.03,4
+estado,PE,Maçã,3,0.97,4
+estado,PE,Maçã,4,0.95,4
+estado,PE,Maçã,5,0.98,4
+estado,PE,Maçã,6,0.99,4
+estado,PE,Maçã,7,1.03,3
+estado,PE,Maçã,8,1.02,3
+estado,PE,Maçã,9,1.02,4
+estado,PE,Maçã,10,1.01,4
+estado,PE,Maçã,11,1.04,4
+estado,PE,Maçã,12,1.09,4
+estado,PE,Melancia,1,1.03,4
+estado,PE,Melancia,2,0.93,4
+estado,PE,Melancia,3,0.99,4
+estado,PE,Melancia,4,1.06,4
+estado,PE,Melancia,5,0.99,4
+estado,PE,Melancia,6,0.98,4
+estado,PE,Melancia,7,1.01,3
+estado,PE,Melancia,8,1.07,3
+estado,PE,Melancia,9,0.96,4
+estado,PE,Melancia,10,0.92,4
+estado,PE,Melancia,11,0.87,4
+estado,PE,Melancia,12,0.9,4
+estado,PE,Melão,1,0.88,4
+estado,PE,Melão,2,0.86,4
+estado,PE,Melão,3,1.11,4
+estado,PE,Melão,4,1.22,4
+estado,PE,Melão,5,1.16,4
+estado,PE,Melão,6,0.87,4
+estado,PE,Melão,7,0.96,3
+estado,PE,Melão,8,0.94,3
+estado,PE,Melão,9,1.08,4
+estado,PE,Melão,10,0.99,4
+estado,PE,Melão,11,0.86,4
+estado,PE,Melão,12,0.93,4
+estado,PE,Morango,1,0.87,4
+estado,PE,Morango,2,0.87,4
+estado,PE,Morango,3,1.08,4
+estado,PE,Morango,4,1.08,4
+estado,PE,Morango,5,1.3,4
+estado,PE,Morango,6,1.18,4
+estado,PE,Morango,7,1.05,3
+estado,PE,Morango,8,0.9,3
+estado,PE,Morango,9,0.74,4
+estado,PE,Morango,10,0.82,4
+estado,PE,Morango,11,0.84,4
+estado,PE,Morango,12,1.1,4
+estado,PE,Pera,1,1.23,4
+estado,PE,Pera,2,1.23,4
+estado,PE,Pera,3,1.04,4
+estado,PE,Pera,4,0.99,4
+estado,PE,Pera,5,0.96,4
+estado,PE,Pera,6,0.94,4
+estado,PE,Pera,7,0.87,3
+estado,PE,Pera,8,0.89,3
+estado,PE,Pera,9,0.89,4
+estado,PE,Pera,10,0.95,4
+estado,PE,Pera,11,0.99,4
+estado,PE,Pera,12,1.06,4
+estado,PE,Tangerina,1,1.43,3
+estado,PE,Tangerina,2,1.24,4
+estado,PE,Tangerina,3,0.98,4
+estado,PE,Tangerina,4,0.85,4
+estado,PE,Tangerina,5,0.89,4
+estado,PE,Tangerina,6,0.84,4
+estado,PE,Tangerina,7,0.9,3
+estado,PE,Tangerina,8,0.83,3
+estado,PE,Tangerina,9,0.84,4
+estado,PE,Tangerina,10,1.05,4
+estado,PE,Tangerina,11,1.23,4
+estado,PE,Tangerina,12,1.28,3
+estado,PE,Uva Itália,1,1.1,4
+estado,PE,Uva Itália,2,1.1,4
+estado,PE,Uva Itália,3,1.07,4
+estado,PE,Uva Itália,4,1.03,4
+estado,PE,Uva Itália,5,0.98,4
+estado,PE,Uva Itália,6,0.85,4
+estado,PE,Uva Itália,7,0.77,3
+estado,PE,Uva Itália,8,0.82,3
+estado,PE,Uva Itália,9,0.99,4
+estado,PE,Uva Itália,10,1.07,4
+estado,PE,Uva Itália,11,1.06,4
+estado,PE,Uva Itália,12,1.1,4
+estado,PR,Abacate,1,1.33,4
+estado,PR,Abacate,2,0.88,4
+estado,PR,Abacate,3,0.7,4
+estado,PR,Abacate,4,0.61,4
+estado,PR,Abacate,5,0.54,4
+estado,PR,Abacate,6,0.64,4
+estado,PR,Abacate,7,0.73,4
+estado,PR,Abacate,8,0.78,3
+estado,PR,Abacate,9,0.96,4
+estado,PR,Abacate,10,1.18,4
+estado,PR,Abacate,11,1.57,4
+estado,PR,Abacate,12,1.83,4
+estado,PR,Abacaxi,1,1.06,4
+estado,PR,Abacaxi,2,1.08,4
+estado,PR,Abacaxi,3,1.05,4
+estado,PR,Abacaxi,4,1.04,4
+estado,PR,Abacaxi,5,0.99,4
+estado,PR,Abacaxi,6,0.96,4
+estado,PR,Abacaxi,7,0.93,4
+estado,PR,Abacaxi,8,0.89,3
+estado,PR,Abacaxi,9,0.89,4
+estado,PR,Abacaxi,10,0.95,4
+estado,PR,Abacaxi,11,0.98,4
+estado,PR,Abacaxi,12,1.01,4
+estado,PR,Banana nanica,1,0.96,4
+estado,PR,Banana nanica,2,0.88,4
+estado,PR,Banana nanica,3,1.1,4
+estado,PR,Banana nanica,4,0.94,4
+estado,PR,Banana nanica,5,0.87,4
+estado,PR,Banana nanica,6,0.83,4
+estado,PR,Banana nanica,7,0.89,4
+estado,PR,Banana nanica,8,1.06,3
+estado,PR,Banana nanica,9,1.16,4
+estado,PR,Banana nanica,10,1.26,4
+estado,PR,Banana nanica,11,1.14,4
+estado,PR,Banana nanica,12,1.04,4
+estado,PR,Banana prata,1,1.0,4
+estado,PR,Banana prata,2,1.03,4
+estado,PR,Banana prata,3,1.03,4
+estado,PR,Banana prata,4,1.02,4
+estado,PR,Banana prata,5,1.01,4
+estado,PR,Banana prata,6,0.98,4
+estado,PR,Banana prata,7,0.97,4
+estado,PR,Banana prata,8,1.02,3
+estado,PR,Banana prata,9,1.0,4
+estado,PR,Banana prata,10,0.99,4
+estado,PR,Banana prata,11,0.98,4
+estado,PR,Banana prata,12,0.97,4
+estado,PR,Coco verde,1,0.97,4
+estado,PR,Coco verde,2,1.05,4
+estado,PR,Coco verde,3,1.04,4
+estado,PR,Coco verde,4,1.06,4
+estado,PR,Coco verde,5,1.01,4
+estado,PR,Coco verde,6,1.02,4
+estado,PR,Coco verde,7,1.01,4
+estado,PR,Coco verde,8,0.94,3
+estado,PR,Coco verde,9,0.96,4
+estado,PR,Coco verde,10,0.95,4
+estado,PR,Coco verde,11,0.95,4
+estado,PR,Coco verde,12,0.94,4
+estado,PR,Goiaba,1,1.01,4
+estado,PR,Goiaba,2,0.85,4
+estado,PR,Goiaba,3,0.85,4
+estado,PR,Goiaba,4,0.89,4
+estado,PR,Goiaba,5,0.81,4
+estado,PR,Goiaba,6,0.85,4
+estado,PR,Goiaba,7,0.95,4
+estado,PR,Goiaba,8,1.11,3
+estado,PR,Goiaba,9,1.05,4
+estado,PR,Goiaba,10,1.16,4
+estado,PR,Goiaba,11,1.23,4
+estado,PR,Goiaba,12,1.16,4
+estado,PR,Laranja,1,1.04,4
+estado,PR,Laranja,2,1.06,4
+estado,PR,Laranja,3,1.13,4
+estado,PR,Laranja,4,1.06,4
+estado,PR,Laranja,5,1.04,4
+estado,PR,Laranja,6,0.95,4
+estado,PR,Laranja,7,0.93,4
+estado,PR,Laranja,8,0.88,3
+estado,PR,Laranja,9,0.92,4
+estado,PR,Laranja,10,0.95,4
+estado,PR,Laranja,11,0.98,4
+estado,PR,Laranja,12,0.96,4
+estado,PR,Limão,1,0.68,4
+estado,PR,Limão,2,0.62,4
+estado,PR,Limão,3,0.66,4
+estado,PR,Limão,4,0.73,4
+estado,PR,Limão,5,0.71,4
+estado,PR,Limão,6,0.76,4
+estado,PR,Limão,7,0.82,4
+estado,PR,Limão,8,1.24,3
+estado,PR,Limão,9,1.47,4
+estado,PR,Limão,10,1.61,4
+estado,PR,Limão,11,1.34,4
+estado,PR,Limão,12,0.94,4
+estado,PR,Mamão,1,0.99,4
+estado,PR,Mamão,2,1.0,4
+estado,PR,Mamão,3,1.03,4
+estado,PR,Mamão,4,1.05,4
+estado,PR,Mamão,5,0.94,4
+estado,PR,Mamão,6,0.91,4
+estado,PR,Mamão,7,0.96,4
+estado,PR,Mamão,8,0.99,3
+estado,PR,Mamão,9,0.97,4
+estado,PR,Mamão,10,1.09,4
+estado,PR,Mamão,11,1.06,4
+estado,PR,Mamão,12,1.01,4
+estado,PR,Mamão papaia,1,0.98,4
+estado,PR,Mamão papaia,2,0.96,4
+estado,PR,Mamão papaia,3,1.05,4
+estado,PR,Mamão papaia,4,1.04,4
+estado,PR,Mamão papaia,5,1.17,4
+estado,PR,Mamão papaia,6,1.0,4
+estado,PR,Mamão papaia,7,1.17,4
+estado,PR,Mamão papaia,8,0.91,3
+estado,PR,Mamão papaia,9,0.95,4
+estado,PR,Mamão papaia,10,0.85,4
+estado,PR,Mamão papaia,11,0.88,4
+estado,PR,Mamão papaia,12,0.9,4
+estado,PR,Manga,1,0.84,4
+estado,PR,Manga,2,1.02,4
+estado,PR,Manga,3,1.15,4
+estado,PR,Manga,4,1.04,4
+estado,PR,Manga,5,1.18,4
+estado,PR,Manga,6,1.39,4
+estado,PR,Manga,7,1.17,4
+estado,PR,Manga,8,0.99,3
+estado,PR,Manga,9,0.97,4
+estado,PR,Manga,10,0.86,4
+estado,PR,Manga,11,0.66,4
+estado,PR,Manga,12,0.61,4
+estado,PR,Maracujá,1,1.11,4
+estado,PR,Maracujá,2,0.88,4
+estado,PR,Maracujá,3,0.93,4
+estado,PR,Maracujá,4,0.9,4
+estado,PR,Maracujá,5,0.91,4
+estado,PR,Maracujá,6,0.85,4
+estado,PR,Maracujá,7,0.78,4
+estado,PR,Maracujá,8,0.77,3
+estado,PR,Maracujá,9,1.09,4
+estado,PR,Maracujá,10,1.03,4
+estado,PR,Maracujá,11,1.1,4
+estado,PR,Maracujá,12,1.38,4
+estado,PR,Maçã,1,1.15,4
+estado,PR,Maçã,2,1.08,4
+estado,PR,Maçã,3,0.97,4
+estado,PR,Maçã,4,0.96,4
+estado,PR,Maçã,5,0.97,4
+estado,PR,Maçã,6,0.96,4
+estado,PR,Maçã,7,0.98,4
+estado,PR,Maçã,8,0.95,3
+estado,PR,Maçã,9,0.98,4
+estado,PR,Maçã,10,1.01,4
+estado,PR,Maçã,11,1.03,4
+estado,PR,Maçã,12,1.1,4
+estado,PR,Melancia,1,0.93,4
+estado,PR,Melancia,2,0.99,4
+estado,PR,Melancia,3,1.17,4
+estado,PR,Melancia,4,1.12,4
+estado,PR,Melancia,5,1.11,4
+estado,PR,Melancia,6,0.95,4
+estado,PR,Melancia,7,0.95,4
+estado,PR,Melancia,8,0.95,3
+estado,PR,Melancia,9,0.95,4
+estado,PR,Melancia,10,0.94,4
+estado,PR,Melancia,11,0.9,4
+estado,PR,Melancia,12,0.91,4
+estado,PR,Melão,1,0.95,4
+estado,PR,Melão,2,0.96,4
+estado,PR,Melão,3,1.01,4
+estado,PR,Melão,4,1.13,4
+estado,PR,Melão,5,1.18,4
+estado,PR,Melão,6,1.14,4
+estado,PR,Melão,7,0.97,4
+estado,PR,Melão,8,0.94,3
+estado,PR,Melão,9,0.92,4
+estado,PR,Melão,10,0.94,4
+estado,PR,Melão,11,0.91,4
+estado,PR,Melão,12,0.91,4
+estado,PR,Morango,1,0.71,4
+estado,PR,Morango,2,0.75,4
+estado,PR,Morango,3,1.0,4
+estado,PR,Morango,4,1.16,4
+estado,PR,Morango,5,1.31,4
+estado,PR,Morango,6,1.35,4
+estado,PR,Morango,7,1.13,4
+estado,PR,Morango,8,0.84,3
+estado,PR,Morango,9,0.73,4
+estado,PR,Morango,10,0.84,4
+estado,PR,Morango,11,0.91,4
+estado,PR,Morango,12,0.85,4
+estado,PR,Pera,1,1.06,4
+estado,PR,Pera,2,1.14,4
+estado,PR,Pera,3,1.0,4
+estado,PR,Pera,4,0.96,4
+estado,PR,Pera,5,0.94,4
+estado,PR,Pera,6,0.94,4
+estado,PR,Pera,7,0.93,4
+estado,PR,Pera,8,0.92,3
+estado,PR,Pera,9,0.99,4
+estado,PR,Pera,10,0.98,4
+estado,PR,Pera,11,1.03,4
+estado,PR,Pera,12,1.01,4
+estado,PR,Tangerina,1,1.17,4
+estado,PR,Tangerina,2,1.28,4
+estado,PR,Tangerina,3,1.29,4
+estado,PR,Tangerina,4,0.95,4
+estado,PR,Tangerina,5,0.76,4
+estado,PR,Tangerina,6,0.55,4
+estado,PR,Tangerina,7,0.7,4
+estado,PR,Tangerina,8,0.84,3
+estado,PR,Tangerina,9,1.0,4
+estado,PR,Tangerina,10,1.07,4
+estado,PR,Tangerina,11,1.11,4
+estado,PR,Tangerina,12,1.09,4
+estado,PR,Uva Itália,1,1.08,4
+estado,PR,Uva Itália,2,1.04,4
+estado,PR,Uva Itália,3,1.09,4
+estado,PR,Uva Itália,4,1.0,4
+estado,PR,Uva Itália,5,0.97,4
+estado,PR,Uva Itália,6,0.9,4
+estado,PR,Uva Itália,7,0.95,4
+estado,PR,Uva Itália,8,0.91,3
+estado,PR,Uva Itália,9,0.95,4
+estado,PR,Uva Itália,10,1.01,4
+estado,PR,Uva Itália,11,1.07,4
+estado,PR,Uva Itália,12,0.98,4
+estado,PR,Uva Niágara,1,0.72,4
+estado,PR,Uva Niágara,2,0.76,4
+estado,PR,Uva Niágara,3,0.84,4
+estado,PR,Uva Niágara,4,0.99,4
+estado,PR,Uva Niágara,5,0.98,4
+estado,PR,Uva Niágara,6,1.03,4
+estado,PR,Uva Niágara,7,1.01,4
+estado,PR,Uva Niágara,8,0.93,3
+estado,PR,Uva Niágara,9,1.04,4
+estado,PR,Uva Niágara,10,1.19,4
+estado,PR,Uva Niágara,11,1.19,4
+estado,PR,Uva Niágara,12,0.99,4
+estado,PR,Uva rubi,1,1.0,4
+estado,PR,Uva rubi,2,1.09,4
+estado,PR,Uva rubi,3,1.1,4
+estado,PR,Uva rubi,4,1.01,4
+estado,PR,Uva rubi,5,0.99,4
+estado,PR,Uva rubi,6,0.9,4
+estado,PR,Uva rubi,7,0.96,4
+estado,PR,Uva rubi,8,0.9,3
+estado,PR,Uva rubi,9,0.96,4
+estado,PR,Uva rubi,10,1.01,4
+estado,PR,Uva rubi,11,1.03,4
+estado,PR,Uva rubi,12,0.96,4
+estado,RJ,Abacate,1,1.0,4
+estado,RJ,Abacate,2,0.67,4
+estado,RJ,Abacate,3,0.71,4
+estado,RJ,Abacate,4,0.64,4
+estado,RJ,Abacate,5,0.73,4
+estado,RJ,Abacate,6,0.73,4
+estado,RJ,Abacate,7,0.91,4
+estado,RJ,Abacate,8,1.03,3
+estado,RJ,Abacate,9,1.12,4
+estado,RJ,Abacate,10,1.16,4
+estado,RJ,Abacate,11,1.3,4
+estado,RJ,Abacate,12,1.62,4
+estado,RJ,Abacaxi,1,1.07,4
+estado,RJ,Abacaxi,2,1.09,4
+estado,RJ,Abacaxi,3,1.08,4
+estado,RJ,Abacaxi,4,1.07,4
+estado,RJ,Abacaxi,5,1.11,4
+estado,RJ,Abacaxi,6,1.03,4
+estado,RJ,Abacaxi,7,0.93,4
+estado,RJ,Abacaxi,8,0.96,3
+estado,RJ,Abacaxi,9,0.97,4
+estado,RJ,Abacaxi,10,0.91,4
+estado,RJ,Abacaxi,11,0.9,4
+estado,RJ,Abacaxi,12,0.91,4
+estado,RJ,Banana nanica,1,0.92,4
+estado,RJ,Banana nanica,2,0.96,4
+estado,RJ,Banana nanica,3,1.01,4
+estado,RJ,Banana nanica,4,0.94,4
+estado,RJ,Banana nanica,5,0.81,4
+estado,RJ,Banana nanica,6,0.87,4
+estado,RJ,Banana nanica,7,0.88,4
+estado,RJ,Banana nanica,8,1.03,3
+estado,RJ,Banana nanica,9,1.16,4
+estado,RJ,Banana nanica,10,1.18,4
+estado,RJ,Banana nanica,11,1.12,4
+estado,RJ,Banana nanica,12,1.11,4
+estado,RJ,Banana prata,1,1.15,4
+estado,RJ,Banana prata,2,1.09,4
+estado,RJ,Banana prata,3,1.01,4
+estado,RJ,Banana prata,4,1.01,4
+estado,RJ,Banana prata,5,0.89,4
+estado,RJ,Banana prata,6,0.92,4
+estado,RJ,Banana prata,7,0.87,4
+estado,RJ,Banana prata,8,0.98,3
+estado,RJ,Banana prata,9,1.04,4
+estado,RJ,Banana prata,10,0.92,4
+estado,RJ,Banana prata,11,0.95,4
+estado,RJ,Banana prata,12,1.07,4
+estado,RJ,Coco verde,1,1.15,4
+estado,RJ,Coco verde,2,1.17,4
+estado,RJ,Coco verde,3,1.09,4
+estado,RJ,Coco verde,4,1.2,4
+estado,RJ,Coco verde,5,1.13,4
+estado,RJ,Coco verde,6,1.03,4
+estado,RJ,Coco verde,7,0.9,4
+estado,RJ,Coco verde,8,0.81,3
+estado,RJ,Coco verde,9,0.8,4
+estado,RJ,Coco verde,10,0.82,4
+estado,RJ,Coco verde,11,0.83,4
+estado,RJ,Coco verde,12,0.89,4
+estado,RJ,Goiaba,1,1.03,4
+estado,RJ,Goiaba,2,0.95,4
+estado,RJ,Goiaba,3,0.94,4
+estado,RJ,Goiaba,4,0.96,4
+estado,RJ,Goiaba,5,1.04,4
+estado,RJ,Goiaba,6,1.0,4
+estado,RJ,Goiaba,7,0.95,4
+estado,RJ,Goiaba,8,0.95,3
+estado,RJ,Goiaba,9,0.95,4
+estado,RJ,Goiaba,10,0.9,4
+estado,RJ,Goiaba,11,1.02,4
+estado,RJ,Goiaba,12,1.04,4
+estado,RJ,Laranja,1,0.97,4
+estado,RJ,Laranja,2,1.04,4
+estado,RJ,Laranja,3,1.05,4
+estado,RJ,Laranja,4,1.09,4
+estado,RJ,Laranja,5,1.0,4
+estado,RJ,Laranja,6,0.91,4
+estado,RJ,Laranja,7,0.91,4
+estado,RJ,Laranja,8,0.87,3
+estado,RJ,Laranja,9,0.94,4
+estado,RJ,Laranja,10,1.05,4
+estado,RJ,Laranja,11,1.05,4
+estado,RJ,Laranja,12,0.98,4
+estado,RJ,Limão,1,0.75,4
+estado,RJ,Limão,2,0.68,4
+estado,RJ,Limão,3,0.71,4
+estado,RJ,Limão,4,0.72,4
+estado,RJ,Limão,5,0.71,4
+estado,RJ,Limão,6,0.7,4
+estado,RJ,Limão,7,0.83,4
+estado,RJ,Limão,8,1.31,3
+estado,RJ,Limão,9,1.43,4
+estado,RJ,Limão,10,1.67,4
+estado,RJ,Limão,11,1.41,4
+estado,RJ,Limão,12,0.91,4
+estado,RJ,Mamão,1,0.91,4
+estado,RJ,Mamão,2,0.99,4
+estado,RJ,Mamão,3,1.13,4
+estado,RJ,Mamão,4,1.09,4
+estado,RJ,Mamão,5,0.84,4
+estado,RJ,Mamão,6,0.81,4
+estado,RJ,Mamão,7,1.01,4
+estado,RJ,Mamão,8,1.08,3
+estado,RJ,Mamão,9,0.97,4
+estado,RJ,Mamão,10,1.03,4
+estado,RJ,Mamão,11,1.06,4
+estado,RJ,Mamão,12,1.01,4
+estado,RJ,Mamão papaia,1,1.0,4
+estado,RJ,Mamão papaia,2,1.11,4
+estado,RJ,Mamão papaia,3,1.17,4
+estado,RJ,Mamão papaia,4,1.21,4
+estado,RJ,Mamão papaia,5,1.11,4
+estado,RJ,Mamão papaia,6,1.13,4
+estado,RJ,Mamão papaia,7,0.91,4
+estado,RJ,Mamão papaia,8,0.77,3
+estado,RJ,Mamão papaia,9,0.92,4
+estado,RJ,Mamão papaia,10,0.87,4
+estado,RJ,Mamão papaia,11,0.95,4
+estado,RJ,Mamão papaia,12,0.96,4
+estado,RJ,Manga,1,0.74,4
+estado,RJ,Manga,2,1.02,4
+estado,RJ,Manga,3,1.17,4
+estado,RJ,Manga,4,1.03,4
+estado,RJ,Manga,5,1.19,4
+estado,RJ,Manga,6,1.34,4
+estado,RJ,Manga,7,1.19,4
+estado,RJ,Manga,8,0.84,3
+estado,RJ,Manga,9,1.0,4
+estado,RJ,Manga,10,0.94,4
+estado,RJ,Manga,11,0.87,4
+estado,RJ,Manga,12,0.82,4
+estado,RJ,Maracujá,1,1.08,4
+estado,RJ,Maracujá,2,1.04,4
+estado,RJ,Maracujá,3,0.93,4
+estado,RJ,Maracujá,4,0.88,4
+estado,RJ,Maracujá,5,0.92,4
+estado,RJ,Maracujá,6,0.75,4
+estado,RJ,Maracujá,7,0.78,4
+estado,RJ,Maracujá,8,0.77,3
+estado,RJ,Maracujá,9,1.0,4
+estado,RJ,Maracujá,10,0.89,4
+estado,RJ,Maracujá,11,1.02,4
+estado,RJ,Maracujá,12,1.4,4
+estado,RJ,Maçã,1,1.1,4
+estado,RJ,Maçã,2,1.04,4
+estado,RJ,Maçã,3,0.98,4
+estado,RJ,Maçã,4,0.99,4
+estado,RJ,Maçã,5,0.95,4
+estado,RJ,Maçã,6,0.96,4
+estado,RJ,Maçã,7,0.95,4
+estado,RJ,Maçã,8,0.99,3
+estado,RJ,Maçã,9,1.03,4
+estado,RJ,Maçã,10,1.02,4
+estado,RJ,Maçã,11,1.01,4
+estado,RJ,Maçã,12,1.03,4
+estado,RJ,Melancia,1,0.96,4
+estado,RJ,Melancia,2,1.09,4
+estado,RJ,Melancia,3,1.09,4
+estado,RJ,Melancia,4,1.03,4
+estado,RJ,Melancia,5,1.0,4
+estado,RJ,Melancia,6,0.96,4
+estado,RJ,Melancia,7,0.98,4
+estado,RJ,Melancia,8,0.93,3
+estado,RJ,Melancia,9,0.99,4
+estado,RJ,Melancia,10,0.92,4
+estado,RJ,Melancia,11,0.98,4
+estado,RJ,Melancia,12,0.92,4
+estado,RJ,Melão,1,0.92,4
+estado,RJ,Melão,2,0.98,4
+estado,RJ,Melão,3,1.02,4
+estado,RJ,Melão,4,1.14,4
+estado,RJ,Melão,5,1.16,4
+estado,RJ,Melão,6,1.04,4
+estado,RJ,Melão,7,0.93,4
+estado,RJ,Melão,8,0.94,3
+estado,RJ,Melão,9,1.06,4
+estado,RJ,Melão,10,1.07,4
+estado,RJ,Melão,11,0.9,4
+estado,RJ,Melão,12,0.87,4
+estado,RJ,Morango,1,0.79,4
+estado,RJ,Morango,2,0.83,4
+estado,RJ,Morango,3,0.92,4
+estado,RJ,Morango,4,1.28,4
+estado,RJ,Morango,5,1.38,4
+estado,RJ,Morango,6,1.26,4
+estado,RJ,Morango,7,1.08,4
+estado,RJ,Morango,8,1.0,3
+estado,RJ,Morango,9,0.77,4
+estado,RJ,Morango,10,0.95,4
+estado,RJ,Morango,11,0.92,4
+estado,RJ,Morango,12,0.88,4
+estado,RJ,Pera,1,0.91,4
+estado,RJ,Pera,2,0.9,4
+estado,RJ,Pera,3,0.92,4
+estado,RJ,Pera,4,0.91,4
+estado,RJ,Pera,5,0.99,4
+estado,RJ,Pera,6,0.98,4
+estado,RJ,Pera,7,1.08,4
+estado,RJ,Pera,8,1.12,3
+estado,RJ,Pera,9,1.13,4
+estado,RJ,Pera,10,1.03,4
+estado,RJ,Pera,11,1.0,4
+estado,RJ,Pera,12,0.93,4
+estado,RJ,Tangerina,1,1.12,4
+estado,RJ,Tangerina,2,0.93,4
+estado,RJ,Tangerina,3,1.0,4
+estado,RJ,Tangerina,4,1.11,4
+estado,RJ,Tangerina,5,0.86,4
+estado,RJ,Tangerina,6,0.83,4
+estado,RJ,Tangerina,7,0.93,4
+estado,RJ,Tangerina,8,1.03,3
+estado,RJ,Tangerina,9,1.01,4
+estado,RJ,Tangerina,10,1.01,4
+estado,RJ,Tangerina,11,0.98,4
+estado,RJ,Tangerina,12,0.96,4
+estado,RJ,Uva Itália,1,1.08,4
+estado,RJ,Uva Itália,2,1.08,4
+estado,RJ,Uva Itália,3,1.05,4
+estado,RJ,Uva Itália,4,1.05,4
+estado,RJ,Uva Itália,5,1.04,4
+estado,RJ,Uva Itália,6,0.97,4
+estado,RJ,Uva Itália,7,0.94,4
+estado,RJ,Uva Itália,8,0.87,3
+estado,RJ,Uva Itália,9,0.98,4
+estado,RJ,Uva Itália,10,1.0,4
+estado,RJ,Uva Itália,11,1.0,4
+estado,RJ,Uva Itália,12,1.03,4
+estado,RJ,Uva Niágara,1,0.99,4
+estado,RJ,Uva Niágara,2,0.99,4
+estado,RJ,Uva Niágara,3,0.99,4
+estado,RJ,Uva Niágara,4,1.0,4
+estado,RJ,Uva Niágara,5,0.92,4
+estado,RJ,Uva Niágara,6,0.97,4
+estado,RJ,Uva Niágara,7,0.94,4
+estado,RJ,Uva Niágara,8,0.81,3
+estado,RJ,Uva Niágara,9,0.98,4
+estado,RJ,Uva Niágara,10,0.99,4
+estado,RJ,Uva Niágara,11,1.1,4
+estado,RJ,Uva Niágara,12,1.16,4
+estado,RJ,Uva rubi,1,1.0,4
+estado,RJ,Uva rubi,2,0.94,4
+estado,RJ,Uva rubi,3,0.97,4
+estado,RJ,Uva rubi,4,1.07,4
+estado,RJ,Uva rubi,5,1.07,4
+estado,RJ,Uva rubi,6,0.98,4
+estado,RJ,Uva rubi,7,1.03,4
+estado,RJ,Uva rubi,8,0.9,3
+estado,RJ,Uva rubi,9,1.03,4
+estado,RJ,Uva rubi,10,1.03,4
+estado,RJ,Uva rubi,11,1.03,4
+estado,RJ,Uva rubi,12,1.08,4
+estado,RN,Abacate,1,1.23,4
+estado,RN,Abacate,2,0.89,4
+estado,RN,Abacate,3,0.83,4
+estado,RN,Abacate,4,0.78,4
+estado,RN,Abacate,5,0.84,4
+estado,RN,Abacate,6,0.86,4
+estado,RN,Abacate,7,0.92,4
+estado,RN,Abacate,8,0.94,3
+estado,RN,Abacate,9,0.98,4
+estado,RN,Abacate,10,1.08,4
+estado,RN,Abacate,11,1.21,4
+estado,RN,Abacate,12,1.36,4
+estado,RN,Abacaxi,1,0.9,4
+estado,RN,Abacaxi,2,0.89,4
+estado,RN,Abacaxi,3,0.98,4
+estado,RN,Abacaxi,4,1.05,4
+estado,RN,Abacaxi,5,1.06,4
+estado,RN,Abacaxi,6,1.04,4
+estado,RN,Abacaxi,7,1.02,4
+estado,RN,Abacaxi,8,1.0,3
+estado,RN,Abacaxi,9,1.0,4
+estado,RN,Abacaxi,10,1.02,4
+estado,RN,Abacaxi,11,0.92,4
+estado,RN,Abacaxi,12,0.91,4
+estado,RN,Banana nanica,1,0.95,4
+estado,RN,Banana nanica,2,0.97,4
+estado,RN,Banana nanica,3,0.98,4
+estado,RN,Banana nanica,4,1.0,4
+estado,RN,Banana nanica,5,1.05,4
+estado,RN,Banana nanica,6,1.11,4
+estado,RN,Banana nanica,7,1.01,4
+estado,RN,Banana nanica,8,0.92,3
+estado,RN,Banana nanica,9,0.98,4
+estado,RN,Banana nanica,10,0.93,4
+estado,RN,Banana nanica,11,0.94,4
+estado,RN,Banana nanica,12,0.95,4
+estado,RN,Banana prata,1,1.01,4
+estado,RN,Banana prata,2,0.94,4
+estado,RN,Banana prata,3,1.0,4
+estado,RN,Banana prata,4,1.02,4
+estado,RN,Banana prata,5,1.06,4
+estado,RN,Banana prata,6,1.13,4
+estado,RN,Banana prata,7,1.04,4
+estado,RN,Banana prata,8,1.09,3
+estado,RN,Banana prata,9,0.98,4
+estado,RN,Banana prata,10,0.93,4
+estado,RN,Banana prata,11,0.89,4
+estado,RN,Banana prata,12,0.87,4
+estado,RN,Coco verde,1,0.93,4
+estado,RN,Coco verde,2,1.1,4
+estado,RN,Coco verde,3,1.1,4
+estado,RN,Coco verde,4,1.07,4
+estado,RN,Coco verde,5,1.05,4
+estado,RN,Coco verde,6,1.02,4
+estado,RN,Coco verde,7,1.0,4
+estado,RN,Coco verde,8,0.98,3
+estado,RN,Coco verde,9,1.01,4
+estado,RN,Coco verde,10,1.02,4
+estado,RN,Coco verde,11,0.88,4
+estado,RN,Coco verde,12,0.96,4
+estado,RN,Goiaba,1,1.11,4
+estado,RN,Goiaba,2,1.05,4
+estado,RN,Goiaba,3,0.95,4
+estado,RN,Goiaba,4,0.94,4
+estado,RN,Goiaba,5,1.0,4
+estado,RN,Goiaba,6,1.02,4
+estado,RN,Goiaba,7,0.98,4
+estado,RN,Goiaba,8,0.96,3
+estado,RN,Goiaba,9,0.89,4
+estado,RN,Goiaba,10,0.95,4
+estado,RN,Goiaba,11,1.02,4
+estado,RN,Goiaba,12,1.05,4
+estado,RN,Laranja,1,0.97,4
+estado,RN,Laranja,2,1.06,4
+estado,RN,Laranja,3,1.07,4
+estado,RN,Laranja,4,1.09,4
+estado,RN,Laranja,5,1.05,4
+estado,RN,Laranja,6,0.98,4
+estado,RN,Laranja,7,0.95,4
+estado,RN,Laranja,8,0.95,3
+estado,RN,Laranja,9,0.91,4
+estado,RN,Laranja,10,0.97,4
+estado,RN,Laranja,11,1.03,4
+estado,RN,Laranja,12,1.01,4
+estado,RN,Limão,1,0.82,4
+estado,RN,Limão,2,0.72,4
+estado,RN,Limão,3,0.75,4
+estado,RN,Limão,4,0.73,4
+estado,RN,Limão,5,0.67,4
+estado,RN,Limão,6,0.63,4
+estado,RN,Limão,7,0.72,4
+estado,RN,Limão,8,1.16,3
+estado,RN,Limão,9,1.62,4
+estado,RN,Limão,10,1.79,4
+estado,RN,Limão,11,1.32,4
+estado,RN,Limão,12,0.91,4
+estado,RN,Mamão,1,0.84,4
+estado,RN,Mamão,2,0.92,4
+estado,RN,Mamão,3,1.0,4
+estado,RN,Mamão,4,1.0,4
+estado,RN,Mamão,5,1.06,4
+estado,RN,Mamão,6,0.97,4
+estado,RN,Mamão,7,1.02,4
+estado,RN,Mamão,8,1.07,3
+estado,RN,Mamão,9,1.1,4
+estado,RN,Mamão,10,1.07,4
+estado,RN,Mamão,11,0.97,4
+estado,RN,Mamão,12,0.91,4
+estado,RN,Mamão papaia,1,0.99,4
+estado,RN,Mamão papaia,2,0.96,4
+estado,RN,Mamão papaia,3,0.92,4
+estado,RN,Mamão papaia,4,1.0,4
+estado,RN,Mamão papaia,5,1.02,4
+estado,RN,Mamão papaia,6,1.04,4
+estado,RN,Mamão papaia,7,0.99,4
+estado,RN,Mamão papaia,8,0.96,3
+estado,RN,Mamão papaia,9,1.06,4
+estado,RN,Mamão papaia,10,0.99,4
+estado,RN,Mamão papaia,11,1.01,4
+estado,RN,Mamão papaia,12,1.01,4
+estado,RN,Manga,1,0.71,4
+estado,RN,Manga,2,0.85,4
+estado,RN,Manga,3,0.93,4
+estado,RN,Manga,4,0.96,4
+estado,RN,Manga,5,1.01,4
+estado,RN,Manga,6,1.09,4
+estado,RN,Manga,7,1.17,4
+estado,RN,Manga,8,1.24,3
+estado,RN,Manga,9,1.09,4
+estado,RN,Manga,10,1.01,4
+estado,RN,Manga,11,0.84,4
+estado,RN,Manga,12,0.75,4
+estado,RN,Maracujá,1,1.09,4
+estado,RN,Maracujá,2,1.02,4
+estado,RN,Maracujá,3,1.02,4
+estado,RN,Maracujá,4,0.9,4
+estado,RN,Maracujá,5,0.95,4
+estado,RN,Maracujá,6,0.91,4
+estado,RN,Maracujá,7,0.87,4
+estado,RN,Maracujá,8,0.75,3
+estado,RN,Maracujá,9,1.08,4
+estado,RN,Maracujá,10,0.96,4
+estado,RN,Maracujá,11,0.9,4
+estado,RN,Maracujá,12,1.26,4
+estado,RN,Maçã,1,1.13,4
+estado,RN,Maçã,2,1.04,4
+estado,RN,Maçã,3,0.94,4
+estado,RN,Maçã,4,0.91,4
+estado,RN,Maçã,5,0.92,4
+estado,RN,Maçã,6,0.92,4
+estado,RN,Maçã,7,0.95,4
+estado,RN,Maçã,8,0.95,3
+estado,RN,Maçã,9,1.01,4
+estado,RN,Maçã,10,1.1,4
+estado,RN,Maçã,11,1.07,4
+estado,RN,Maçã,12,1.15,4
+estado,RN,Melancia,1,0.99,4
+estado,RN,Melancia,2,0.99,4
+estado,RN,Melancia,3,0.97,4
+estado,RN,Melancia,4,1.01,4
+estado,RN,Melancia,5,1.05,4
+estado,RN,Melancia,6,1.06,4
+estado,RN,Melancia,7,1.03,4
+estado,RN,Melancia,8,0.98,3
+estado,RN,Melancia,9,0.98,4
+estado,RN,Melancia,10,0.89,4
+estado,RN,Melancia,11,0.93,4
+estado,RN,Melancia,12,0.92,4
+estado,RN,Melão,1,0.9,4
+estado,RN,Melão,2,0.87,4
+estado,RN,Melão,3,1.01,4
+estado,RN,Melão,4,0.95,4
+estado,RN,Melão,5,1.08,4
+estado,RN,Melão,6,1.25,4
+estado,RN,Melão,7,1.07,4
+estado,RN,Melão,8,1.11,3
+estado,RN,Melão,9,0.96,4
+estado,RN,Melão,10,0.97,4
+estado,RN,Melão,11,0.87,4
+estado,RN,Melão,12,0.86,4
+estado,RN,Morango,1,0.99,4
+estado,RN,Morango,2,0.9,4
+estado,RN,Morango,3,1.05,4
+estado,RN,Morango,4,1.06,4
+estado,RN,Morango,5,1.22,4
+estado,RN,Morango,6,1.09,4
+estado,RN,Morango,7,1.04,4
+estado,RN,Morango,8,0.88,3
+estado,RN,Morango,9,0.8,4
+estado,RN,Morango,10,0.88,4
+estado,RN,Morango,11,0.97,4
+estado,RN,Morango,12,1.03,4
+estado,RN,Pera,1,1.24,4
+estado,RN,Pera,2,1.21,4
+estado,RN,Pera,3,1.02,4
+estado,RN,Pera,4,0.94,4
+estado,RN,Pera,5,0.91,4
+estado,RN,Pera,6,0.92,4
+estado,RN,Pera,7,0.92,4
+estado,RN,Pera,8,0.86,3
+estado,RN,Pera,9,0.9,4
+estado,RN,Pera,10,0.93,4
+estado,RN,Pera,11,1.01,4
+estado,RN,Pera,12,1.1,4
+estado,RN,Tangerina,1,1.36,3
+estado,RN,Tangerina,2,1.32,3
+estado,RN,Tangerina,3,1.16,4
+estado,RN,Tangerina,4,1.06,4
+estado,RN,Tangerina,5,1.02,4
+estado,RN,Tangerina,6,0.75,4
+estado,RN,Tangerina,7,0.73,4
+estado,RN,Tangerina,8,0.72,3
+estado,RN,Tangerina,9,0.82,4
+estado,RN,Tangerina,10,0.9,4
+estado,RN,Tangerina,11,1.01,4
+estado,RN,Tangerina,12,1.22,4
+estado,RN,Uva Itália,1,1.1,4
+estado,RN,Uva Itália,2,1.06,4
+estado,RN,Uva Itália,3,0.99,4
+estado,RN,Uva Itália,4,1.04,4
+estado,RN,Uva Itália,5,1.06,4
+estado,RN,Uva Itália,6,0.9,4
+estado,RN,Uva Itália,7,0.86,4
+estado,RN,Uva Itália,8,0.77,3
+estado,RN,Uva Itália,9,0.94,4
+estado,RN,Uva Itália,10,1.14,4
+estado,RN,Uva Itália,11,1.18,4
+estado,RN,Uva Itália,12,1.05,4
+estado,RN,Uva rubi,1,1.06,4
+estado,RN,Uva rubi,2,0.97,4
+estado,RN,Uva rubi,3,0.99,4
+estado,RN,Uva rubi,4,1.08,4
+estado,RN,Uva rubi,5,1.02,4
+estado,RN,Uva rubi,6,0.9,4
+estado,RN,Uva rubi,7,0.96,4
+estado,RN,Uva rubi,8,0.88,3
+estado,RN,Uva rubi,9,0.96,4
+estado,RN,Uva rubi,10,1.13,4
+estado,RN,Uva rubi,11,1.08,4
+estado,RN,Uva rubi,12,1.03,4
+estado,RS,Abacate,1,1.09,4
+estado,RS,Abacate,2,0.83,4
+estado,RS,Abacate,3,0.76,4
+estado,RS,Abacate,4,0.7,4
+estado,RS,Abacate,5,0.7,4
+estado,RS,Abacate,6,0.75,4
+estado,RS,Abacate,7,0.8,4
+estado,RS,Abacate,8,0.91,3
+estado,RS,Abacate,9,1.04,4
+estado,RS,Abacate,10,1.24,4
+estado,RS,Abacate,11,1.42,4
+estado,RS,Abacate,12,1.85,4
+estado,RS,Abacaxi,1,1.03,4
+estado,RS,Abacaxi,2,1.09,4
+estado,RS,Abacaxi,3,1.09,4
+estado,RS,Abacaxi,4,1.09,4
+estado,RS,Abacaxi,5,1.03,4
+estado,RS,Abacaxi,6,0.99,4
+estado,RS,Abacaxi,7,0.95,4
+estado,RS,Abacaxi,8,0.93,3
+estado,RS,Abacaxi,9,0.91,4
+estado,RS,Abacaxi,10,0.91,4
+estado,RS,Abacaxi,11,0.97,4
+estado,RS,Abacaxi,12,0.98,4
+estado,RS,Banana nanica,1,0.92,4
+estado,RS,Banana nanica,2,0.88,4
+estado,RS,Banana nanica,3,0.89,4
+estado,RS,Banana nanica,4,0.95,4
+estado,RS,Banana nanica,5,0.93,4
+estado,RS,Banana nanica,6,0.88,4
+estado,RS,Banana nanica,7,0.94,4
+estado,RS,Banana nanica,8,1.12,3
+estado,RS,Banana nanica,9,1.13,4
+estado,RS,Banana nanica,10,1.21,4
+estado,RS,Banana nanica,11,1.07,4
+estado,RS,Banana nanica,12,1.05,4
+estado,RS,Banana prata,1,0.97,4
+estado,RS,Banana prata,2,1.0,4
+estado,RS,Banana prata,3,1.03,4
+estado,RS,Banana prata,4,1.05,4
+estado,RS,Banana prata,5,0.97,4
+estado,RS,Banana prata,6,0.94,4
+estado,RS,Banana prata,7,0.99,4
+estado,RS,Banana prata,8,1.07,3
+estado,RS,Banana prata,9,1.1,4
+estado,RS,Banana prata,10,1.0,4
+estado,RS,Banana prata,11,0.97,4
+estado,RS,Banana prata,12,0.97,4
+estado,RS,Coco verde,1,0.96,4
+estado,RS,Coco verde,2,1.0,4
+estado,RS,Coco verde,3,1.01,4
+estado,RS,Coco verde,4,1.01,4
+estado,RS,Coco verde,5,1.04,4
+estado,RS,Coco verde,6,1.0,4
+estado,RS,Coco verde,7,1.0,4
+estado,RS,Coco verde,8,1.0,3
+estado,RS,Coco verde,9,0.97,4
+estado,RS,Coco verde,10,0.96,4
+estado,RS,Coco verde,11,0.97,4
+estado,RS,Coco verde,12,0.92,4
+estado,RS,Goiaba,1,1.09,4
+estado,RS,Goiaba,2,0.97,4
+estado,RS,Goiaba,3,0.88,4
+estado,RS,Goiaba,4,0.79,4
+estado,RS,Goiaba,5,0.81,4
+estado,RS,Goiaba,6,0.86,4
+estado,RS,Goiaba,7,0.96,4
+estado,RS,Goiaba,8,1.05,3
+estado,RS,Goiaba,9,1.09,4
+estado,RS,Goiaba,10,1.14,4
+estado,RS,Goiaba,11,1.16,4
+estado,RS,Goiaba,12,1.25,4
+estado,RS,Laranja,1,1.04,4
+estado,RS,Laranja,2,1.08,4
+estado,RS,Laranja,3,1.14,4
+estado,RS,Laranja,4,1.07,4
+estado,RS,Laranja,5,1.04,4
+estado,RS,Laranja,6,0.94,4
+estado,RS,Laranja,7,0.89,4
+estado,RS,Laranja,8,0.9,3
+estado,RS,Laranja,9,0.89,4
+estado,RS,Laranja,10,0.92,4
+estado,RS,Laranja,11,1.06,4
+estado,RS,Laranja,12,1.06,4
+estado,RS,Limão,1,0.84,4
+estado,RS,Limão,2,0.78,4
+estado,RS,Limão,3,0.71,4
+estado,RS,Limão,4,0.69,4
+estado,RS,Limão,5,0.62,4
+estado,RS,Limão,6,0.64,4
+estado,RS,Limão,7,0.77,4
+estado,RS,Limão,8,1.06,3
+estado,RS,Limão,9,1.39,4
+estado,RS,Limão,10,1.71,4
+estado,RS,Limão,11,1.49,4
+estado,RS,Limão,12,1.15,4
+estado,RS,Mamão,1,0.89,4
+estado,RS,Mamão,2,1.0,4
+estado,RS,Mamão,3,1.07,4
+estado,RS,Mamão,4,1.06,4
+estado,RS,Mamão,5,0.88,4
+estado,RS,Mamão,6,0.88,4
+estado,RS,Mamão,7,1.0,4
+estado,RS,Mamão,8,0.97,3
+estado,RS,Mamão,9,0.98,4
+estado,RS,Mamão,10,1.09,4
+estado,RS,Mamão,11,1.05,4
+estado,RS,Mamão,12,1.01,4
+estado,RS,Mamão papaia,1,0.94,4
+estado,RS,Mamão papaia,2,0.99,4
+estado,RS,Mamão papaia,3,1.07,4
+estado,RS,Mamão papaia,4,1.15,4
+estado,RS,Mamão papaia,5,1.25,4
+estado,RS,Mamão papaia,6,0.94,4
+estado,RS,Mamão papaia,7,1.16,4
+estado,RS,Mamão papaia,8,0.92,3
+estado,RS,Mamão papaia,9,0.93,4
+estado,RS,Mamão papaia,10,0.83,4
+estado,RS,Mamão papaia,11,0.88,4
+estado,RS,Mamão papaia,12,0.95,4
+estado,RS,Manga,1,0.86,4
+estado,RS,Manga,2,0.94,4
+estado,RS,Manga,3,1.1,4
+estado,RS,Manga,4,1.03,4
+estado,RS,Manga,5,1.13,4
+estado,RS,Manga,6,1.16,4
+estado,RS,Manga,7,1.16,4
+estado,RS,Manga,8,0.93,3
+estado,RS,Manga,9,0.94,4
+estado,RS,Manga,10,0.93,4
+estado,RS,Manga,11,0.73,4
+estado,RS,Manga,12,0.69,4
+estado,RS,Maracujá,1,1.19,4
+estado,RS,Maracujá,2,0.88,4
+estado,RS,Maracujá,3,0.78,4
+estado,RS,Maracujá,4,0.8,4
+estado,RS,Maracujá,5,0.85,4
+estado,RS,Maracujá,6,0.82,4
+estado,RS,Maracujá,7,0.8,4
+estado,RS,Maracujá,8,0.84,3
+estado,RS,Maracujá,9,1.19,4
+estado,RS,Maracujá,10,1.12,4
+estado,RS,Maracujá,11,1.23,4
+estado,RS,Maracujá,12,1.41,4
+estado,RS,Maçã,1,1.07,4
+estado,RS,Maçã,2,1.12,4
+estado,RS,Maçã,3,1.08,4
+estado,RS,Maçã,4,0.98,4
+estado,RS,Maçã,5,0.96,4
+estado,RS,Maçã,6,0.92,4
+estado,RS,Maçã,7,0.89,4
+estado,RS,Maçã,8,0.97,3
+estado,RS,Maçã,9,1.0,4
+estado,RS,Maçã,10,1.02,4
+estado,RS,Maçã,11,1.0,4
+estado,RS,Maçã,12,1.07,4
+estado,RS,Melancia,1,0.67,4
+estado,RS,Melancia,2,0.75,4
+estado,RS,Melancia,3,1.02,4
+estado,RS,Melancia,4,1.06,4
+estado,RS,Melancia,5,1.25,4
+estado,RS,Melancia,6,1.11,4
+estado,RS,Melancia,7,1.07,4
+estado,RS,Melancia,8,1.08,3
+estado,RS,Melancia,9,0.99,4
+estado,RS,Melancia,10,1.03,4
+estado,RS,Melancia,11,1.03,4
+estado,RS,Melancia,12,0.74,4
+estado,RS,Melão,1,0.91,4
+estado,RS,Melão,2,0.91,4
+estado,RS,Melão,3,1.05,4
+estado,RS,Melão,4,1.19,4
+estado,RS,Melão,5,1.18,4
+estado,RS,Melão,6,1.07,4
+estado,RS,Melão,7,0.97,4
+estado,RS,Melão,8,0.92,3
+estado,RS,Melão,9,0.96,4
+estado,RS,Melão,10,0.97,4
+estado,RS,Melão,11,0.92,4
+estado,RS,Melão,12,0.92,4
+estado,RS,Morango,1,0.67,4
+estado,RS,Morango,2,0.69,4
+estado,RS,Morango,3,0.98,4
+estado,RS,Morango,4,1.02,4
+estado,RS,Morango,5,1.35,4
+estado,RS,Morango,6,1.52,4
+estado,RS,Morango,7,1.41,4
+estado,RS,Morango,8,1.03,3
+estado,RS,Morango,9,0.74,4
+estado,RS,Morango,10,0.83,4
+estado,RS,Morango,11,0.86,4
+estado,RS,Morango,12,0.7,4
+estado,RS,Pera,1,1.05,4
+estado,RS,Pera,2,1.02,4
+estado,RS,Pera,3,0.96,4
+estado,RS,Pera,4,0.95,4
+estado,RS,Pera,5,0.95,4
+estado,RS,Pera,6,0.98,4
+estado,RS,Pera,7,0.92,4
+estado,RS,Pera,8,1.0,3
+estado,RS,Pera,9,0.98,4
+estado,RS,Pera,10,0.96,4
+estado,RS,Pera,11,0.98,4
+estado,RS,Pera,12,1.06,4
+estado,RS,Tangerina,1,1.43,4
+estado,RS,Tangerina,2,1.27,4
+estado,RS,Tangerina,3,1.2,4
+estado,RS,Tangerina,4,1.03,4
+estado,RS,Tangerina,5,0.76,4
+estado,RS,Tangerina,6,0.6,4
+estado,RS,Tangerina,7,0.67,4
+estado,RS,Tangerina,8,0.84,3
+estado,RS,Tangerina,9,0.86,4
+estado,RS,Tangerina,10,1.07,4
+estado,RS,Tangerina,11,1.34,4
+estado,RS,Tangerina,12,1.36,4
+estado,RS,Uva Itália,1,1.07,4
+estado,RS,Uva Itália,2,0.93,4
+estado,RS,Uva Itália,3,0.95,4
+estado,RS,Uva Itália,4,0.95,4
+estado,RS,Uva Itália,5,0.94,4
+estado,RS,Uva Itália,6,1.06,4
+estado,RS,Uva Itália,7,1.01,4
+estado,RS,Uva Itália,8,0.94,3
+estado,RS,Uva Itália,9,0.95,4
+estado,RS,Uva Itália,10,1.01,4
+estado,RS,Uva Itália,11,1.01,4
+estado,RS,Uva Itália,12,1.05,4
+estado,RS,Uva Niágara,1,0.65,4
+estado,RS,Uva Niágara,2,0.59,4
+estado,RS,Uva Niágara,3,0.75,4
+estado,RS,Uva Niágara,4,0.85,4
+estado,RS,Uva Niágara,5,1.01,4
+estado,RS,Uva Niágara,6,1.03,4
+estado,RS,Uva Niágara,7,1.15,4
+estado,RS,Uva Niágara,8,1.02,3
+estado,RS,Uva Niágara,9,1.01,4
+estado,RS,Uva Niágara,10,1.19,4
+estado,RS,Uva Niágara,11,1.3,4
+estado,RS,Uva Niágara,12,1.07,4
+estado,RS,Uva rubi,1,1.07,4
+estado,RS,Uva rubi,2,0.93,4
+estado,RS,Uva rubi,3,0.95,4
+estado,RS,Uva rubi,4,0.95,4
+estado,RS,Uva rubi,5,0.94,4
+estado,RS,Uva rubi,6,1.06,4
+estado,RS,Uva rubi,7,1.01,4
+estado,RS,Uva rubi,8,0.94,3
+estado,RS,Uva rubi,9,0.95,4
+estado,RS,Uva rubi,10,1.01,4
+estado,RS,Uva rubi,11,1.04,4
+estado,RS,Uva rubi,12,1.06,4
+estado,SC,Abacate,1,1.27,4
+estado,SC,Abacate,2,0.85,4
+estado,SC,Abacate,3,0.75,4
+estado,SC,Abacate,4,0.66,3
+estado,SC,Abacate,5,0.62,4
+estado,SC,Abacate,6,0.68,3
+estado,SC,Abacate,7,0.7,3
+estado,SC,Abacate,8,0.91,3
+estado,SC,Abacate,9,1.02,4
+estado,SC,Abacate,10,1.18,4
+estado,SC,Abacate,11,1.28,4
+estado,SC,Abacate,12,1.67,4
+estado,SC,Abacaxi,1,1.03,4
+estado,SC,Abacaxi,2,1.03,4
+estado,SC,Abacaxi,3,1.05,4
+estado,SC,Abacaxi,4,1.08,3
+estado,SC,Abacaxi,5,1.02,4
+estado,SC,Abacaxi,6,0.99,3
+estado,SC,Abacaxi,7,0.99,3
+estado,SC,Abacaxi,8,1.0,3
+estado,SC,Abacaxi,9,0.94,4
+estado,SC,Abacaxi,10,0.94,4
+estado,SC,Abacaxi,11,0.94,4
+estado,SC,Abacaxi,12,1.01,4
+estado,SC,Banana nanica,1,1.0,4
+estado,SC,Banana nanica,2,0.99,4
+estado,SC,Banana nanica,3,0.94,4
+estado,SC,Banana nanica,4,0.86,3
+estado,SC,Banana nanica,5,0.89,4
+estado,SC,Banana nanica,6,0.86,3
+estado,SC,Banana nanica,7,0.99,3
+estado,SC,Banana nanica,8,0.98,3
+estado,SC,Banana nanica,9,1.05,4
+estado,SC,Banana nanica,10,1.16,4
+estado,SC,Banana nanica,11,1.17,4
+estado,SC,Banana nanica,12,1.11,4
+estado,SC,Banana prata,1,1.04,4
+estado,SC,Banana prata,2,1.03,4
+estado,SC,Banana prata,3,1.0,4
+estado,SC,Banana prata,4,0.99,3
+estado,SC,Banana prata,5,1.0,4
+estado,SC,Banana prata,6,1.0,3
+estado,SC,Banana prata,7,1.0,3
+estado,SC,Banana prata,8,1.02,3
+estado,SC,Banana prata,9,1.01,4
+estado,SC,Banana prata,10,0.99,4
+estado,SC,Banana prata,11,0.93,4
+estado,SC,Banana prata,12,0.98,4
+estado,SC,Coco verde,1,1.1,4
+estado,SC,Coco verde,2,1.06,4
+estado,SC,Coco verde,3,1.09,4
+estado,SC,Coco verde,4,1.16,3
+estado,SC,Coco verde,5,1.04,4
+estado,SC,Coco verde,6,1.0,3
+estado,SC,Coco verde,7,0.98,3
+estado,SC,Coco verde,8,0.88,3
+estado,SC,Coco verde,9,0.89,4
+estado,SC,Coco verde,10,0.9,4
+estado,SC,Coco verde,11,0.92,4
+estado,SC,Coco verde,12,0.92,4
+estado,SC,Goiaba,1,1.11,4
+estado,SC,Goiaba,2,0.88,4
+estado,SC,Goiaba,3,0.87,4
+estado,SC,Goiaba,4,0.82,3
+estado,SC,Goiaba,5,0.83,4
+estado,SC,Goiaba,6,0.77,3
+estado,SC,Goiaba,7,0.98,3
+estado,SC,Goiaba,8,1.03,3
+estado,SC,Goiaba,9,1.07,4
+estado,SC,Goiaba,10,1.14,4
+estado,SC,Goiaba,11,1.18,4
+estado,SC,Goiaba,12,1.16,4
+estado,SC,Laranja,1,1.05,4
+estado,SC,Laranja,2,1.11,4
+estado,SC,Laranja,3,1.13,4
+estado,SC,Laranja,4,1.06,3
+estado,SC,Laranja,5,1.03,4
+estado,SC,Laranja,6,0.91,3
+estado,SC,Laranja,7,0.89,3
+estado,SC,Laranja,8,0.87,3
+estado,SC,Laranja,9,0.92,4
+estado,SC,Laranja,10,0.95,4
+estado,SC,Laranja,11,0.98,4
+estado,SC,Laranja,12,0.98,4
+estado,SC,Limão,1,0.73,4
+estado,SC,Limão,2,0.75,4
+estado,SC,Limão,3,0.76,4
+estado,SC,Limão,4,0.75,3
+estado,SC,Limão,5,0.68,4
+estado,SC,Limão,6,0.75,3
+estado,SC,Limão,7,0.78,3
+estado,SC,Limão,8,1.23,3
+estado,SC,Limão,9,1.38,4
+estado,SC,Limão,10,1.65,4
+estado,SC,Limão,11,1.55,4
+estado,SC,Limão,12,1.02,4
+estado,SC,Mamão,1,0.9,4
+estado,SC,Mamão,2,1.0,4
+estado,SC,Mamão,3,1.11,4
+estado,SC,Mamão,4,1.01,3
+estado,SC,Mamão,5,1.01,4
+estado,SC,Mamão,6,0.98,3
+estado,SC,Mamão,7,0.95,3
+estado,SC,Mamão,8,1.02,3
+estado,SC,Mamão,9,0.95,4
+estado,SC,Mamão,10,1.08,4
+estado,SC,Mamão,11,1.15,4
+estado,SC,Mamão,12,1.01,4
+estado,SC,Mamão papaia,1,0.88,4
+estado,SC,Mamão papaia,2,0.92,4
+estado,SC,Mamão papaia,3,1.06,4
+estado,SC,Mamão papaia,4,1.08,3
+estado,SC,Mamão papaia,5,1.22,4
+estado,SC,Mamão papaia,6,1.13,3
+estado,SC,Mamão papaia,7,1.2,3
+estado,SC,Mamão papaia,8,0.92,3
+estado,SC,Mamão papaia,9,0.88,4
+estado,SC,Mamão papaia,10,0.9,4
+estado,SC,Mamão papaia,11,0.81,4
+estado,SC,Mamão papaia,12,0.85,4
+estado,SC,Manga,1,0.73,4
+estado,SC,Manga,2,0.79,4
+estado,SC,Manga,3,0.98,4
+estado,SC,Manga,4,1.2,3
+estado,SC,Manga,5,1.1,4
+estado,SC,Manga,6,1.15,3
+estado,SC,Manga,7,1.16,3
+estado,SC,Manga,8,1.0,3
+estado,SC,Manga,9,1.02,4
+estado,SC,Manga,10,1.05,4
+estado,SC,Manga,11,0.99,4
+estado,SC,Manga,12,0.82,4
+estado,SC,Maracujá,1,1.02,4
+estado,SC,Maracujá,2,0.82,4
+estado,SC,Maracujá,3,0.84,4
+estado,SC,Maracujá,4,0.78,3
+estado,SC,Maracujá,5,0.81,4
+estado,SC,Maracujá,6,0.77,3
+estado,SC,Maracujá,7,0.71,3
+estado,SC,Maracujá,8,0.78,3
+estado,SC,Maracujá,9,1.06,4
+estado,SC,Maracujá,10,1.11,4
+estado,SC,Maracujá,11,1.28,4
+estado,SC,Maracujá,12,1.58,4
+estado,SC,Maçã,1,1.12,4
+estado,SC,Maçã,2,1.08,4
+estado,SC,Maçã,3,0.87,4
+estado,SC,Maçã,4,0.92,3
+estado,SC,Maçã,5,0.92,4
+estado,SC,Maçã,6,0.95,3
+estado,SC,Maçã,7,0.97,3
+estado,SC,Maçã,8,0.99,3
+estado,SC,Maçã,9,1.0,4
+estado,SC,Maçã,10,1.01,4
+estado,SC,Maçã,11,1.11,4
+estado,SC,Maçã,12,1.14,4
+estado,SC,Melancia,1,0.88,4
+estado,SC,Melancia,2,0.93,4
+estado,SC,Melancia,3,1.05,4
+estado,SC,Melancia,4,1.13,3
+estado,SC,Melancia,5,1.12,4
+estado,SC,Melancia,6,0.99,3
+estado,SC,Melancia,7,1.0,3
+estado,SC,Melancia,8,1.05,3
+estado,SC,Melancia,9,0.96,4
+estado,SC,Melancia,10,0.96,4
+estado,SC,Melancia,11,0.92,4
+estado,SC,Melancia,12,0.91,4
+estado,SC,Melão,1,0.85,4
+estado,SC,Melão,2,0.91,4
+estado,SC,Melão,3,1.13,4
+estado,SC,Melão,4,1.15,3
+estado,SC,Melão,5,1.07,4
+estado,SC,Melão,6,1.16,3
+estado,SC,Melão,7,1.16,3
+estado,SC,Melão,8,0.91,3
+estado,SC,Melão,9,1.04,4
+estado,SC,Melão,10,0.91,4
+estado,SC,Melão,11,0.89,4
+estado,SC,Melão,12,0.85,4
+estado,SC,Morango,1,0.65,4
+estado,SC,Morango,2,0.65,4
+estado,SC,Morango,3,1.02,4
+estado,SC,Morango,4,1.29,3
+estado,SC,Morango,5,1.39,4
+estado,SC,Morango,6,1.65,3
+estado,SC,Morango,7,1.31,3
+estado,SC,Morango,8,0.9,3
+estado,SC,Morango,9,0.73,4
+estado,SC,Morango,10,0.88,4
+estado,SC,Morango,11,0.94,4
+estado,SC,Morango,12,0.76,4
+estado,SC,Pera,1,1.08,4
+estado,SC,Pera,2,1.06,4
+estado,SC,Pera,3,1.05,4
+estado,SC,Pera,4,1.05,3
+estado,SC,Pera,5,0.88,4
+estado,SC,Pera,6,0.72,3
+estado,SC,Pera,7,0.73,3
+estado,SC,Pera,8,0.92,3
+estado,SC,Pera,9,0.94,4
+estado,SC,Pera,10,0.98,4
+estado,SC,Pera,11,1.14,4
+estado,SC,Pera,12,1.11,4
+estado,SC,Tangerina,1,1.13,4
+estado,SC,Tangerina,2,1.12,4
+estado,SC,Tangerina,3,1.09,4
+estado,SC,Tangerina,4,1.17,3
+estado,SC,Tangerina,5,0.9,4
+estado,SC,Tangerina,6,0.69,3
+estado,SC,Tangerina,7,0.71,3
+estado,SC,Tangerina,8,0.83,3
+estado,SC,Tangerina,9,0.95,4
+estado,SC,Tangerina,10,1.03,4
+estado,SC,Tangerina,11,1.12,4
+estado,SC,Tangerina,12,1.14,4
+estado,SC,Uva Itália,1,1.19,4
+estado,SC,Uva Itália,2,1.03,4
+estado,SC,Uva Itália,3,0.99,4
+estado,SC,Uva Itália,4,1.09,3
+estado,SC,Uva Itália,5,1.06,4
+estado,SC,Uva Itália,6,0.81,3
+estado,SC,Uva Itália,7,0.86,3
+estado,SC,Uva Itália,8,0.93,3
+estado,SC,Uva Itália,9,0.95,4
+estado,SC,Uva Itália,10,0.99,4
+estado,SC,Uva Itália,11,1.03,4
+estado,SC,Uva Itália,12,1.04,4
+estado,SC,Uva Niágara,1,0.6,4
+estado,SC,Uva Niágara,2,0.63,4
+estado,SC,Uva Niágara,3,0.73,4
+estado,SC,Uva Niágara,4,1.25,3
+estado,SC,Uva Niágara,5,1.0,4
+estado,SC,Uva Niágara,6,1.08,3
+estado,SC,Uva Niágara,7,1.07,3
+estado,SC,Uva Niágara,8,0.99,3
+estado,SC,Uva Niágara,9,1.04,4
+estado,SC,Uva Niágara,10,1.09,4
+estado,SC,Uva Niágara,11,1.25,4
+estado,SC,Uva Niágara,12,1.22,4
+estado,SC,Uva rubi,1,1.08,4
+estado,SC,Uva rubi,2,1.05,4
+estado,SC,Uva rubi,3,1.06,4
+estado,SC,Uva rubi,4,1.07,3
+estado,SC,Uva rubi,5,0.98,4
+estado,SC,Uva rubi,6,0.92,3
+estado,SC,Uva rubi,7,0.92,3
+estado,SC,Uva rubi,8,1.0,3
+estado,SC,Uva rubi,9,0.99,4
+estado,SC,Uva rubi,10,1.01,4
+estado,SC,Uva rubi,11,1.01,4
+estado,SC,Uva rubi,12,1.05,4
+estado,SP,Abacate,1,0.92,4
+estado,SP,Abacate,2,0.69,4
+estado,SP,Abacate,3,0.64,4
+estado,SP,Abacate,4,0.6,4
+estado,SP,Abacate,5,0.65,4
+estado,SP,Abacate,6,0.72,4
+estado,SP,Abacate,7,0.85,4
+estado,SP,Abacate,8,0.94,3
+estado,SP,Abacate,9,1.11,4
+estado,SP,Abacate,10,1.27,4
+estado,SP,Abacate,11,1.56,4
+estado,SP,Abacate,12,1.49,4
+estado,SP,Abacaxi,1,1.02,4
+estado,SP,Abacaxi,2,1.07,4
+estado,SP,Abacaxi,3,1.07,4
+estado,SP,Abacaxi,4,1.06,4
+estado,SP,Abacaxi,5,1.01,4
+estado,SP,Abacaxi,6,0.99,4
+estado,SP,Abacaxi,7,0.99,4
+estado,SP,Abacaxi,8,0.94,3
+estado,SP,Abacaxi,9,0.95,4
+estado,SP,Abacaxi,10,0.95,4
+estado,SP,Abacaxi,11,0.94,4
+estado,SP,Abacaxi,12,0.96,4
+estado,SP,Banana nanica,1,0.96,4
+estado,SP,Banana nanica,2,0.92,4
+estado,SP,Banana nanica,3,0.92,4
+estado,SP,Banana nanica,4,0.94,4
+estado,SP,Banana nanica,5,0.88,4
+estado,SP,Banana nanica,6,0.85,4
+estado,SP,Banana nanica,7,0.88,4
+estado,SP,Banana nanica,8,1.05,3
+estado,SP,Banana nanica,9,1.12,4
+estado,SP,Banana nanica,10,1.18,4
+estado,SP,Banana nanica,11,1.15,4
+estado,SP,Banana nanica,12,1.11,4
+estado,SP,Banana prata,1,1.04,4
+estado,SP,Banana prata,2,1.01,4
+estado,SP,Banana prata,3,1.01,4
+estado,SP,Banana prata,4,1.0,4
+estado,SP,Banana prata,5,0.99,4
+estado,SP,Banana prata,6,0.93,4
+estado,SP,Banana prata,7,0.95,4
+estado,SP,Banana prata,8,1.0,3
+estado,SP,Banana prata,9,1.01,4
+estado,SP,Banana prata,10,1.03,4
+estado,SP,Banana prata,11,1.0,4
+estado,SP,Banana prata,12,1.02,4
+estado,SP,Coco verde,1,1.01,4
+estado,SP,Coco verde,2,1.01,4
+estado,SP,Coco verde,3,1.01,4
+estado,SP,Coco verde,4,1.07,4
+estado,SP,Coco verde,5,1.02,4
+estado,SP,Coco verde,6,1.01,4
+estado,SP,Coco verde,7,0.97,4
+estado,SP,Coco verde,8,0.94,3
+estado,SP,Coco verde,9,0.93,4
+estado,SP,Coco verde,10,0.93,4
+estado,SP,Coco verde,11,0.92,4
+estado,SP,Coco verde,12,0.96,4
+estado,SP,Goiaba,1,1.01,4
+estado,SP,Goiaba,2,0.9,4
+estado,SP,Goiaba,3,0.92,4
+estado,SP,Goiaba,4,0.87,4
+estado,SP,Goiaba,5,0.88,4
+estado,SP,Goiaba,6,0.93,4
+estado,SP,Goiaba,7,1.0,4
+estado,SP,Goiaba,8,1.02,3
+estado,SP,Goiaba,9,1.06,4
+estado,SP,Goiaba,10,1.1,4
+estado,SP,Goiaba,11,1.1,4
+estado,SP,Goiaba,12,1.1,4
+estado,SP,Laranja,1,1.04,4
+estado,SP,Laranja,2,1.05,4
+estado,SP,Laranja,3,1.08,4
+estado,SP,Laranja,4,1.05,4
+estado,SP,Laranja,5,0.99,4
+estado,SP,Laranja,6,0.91,4
+estado,SP,Laranja,7,0.87,4
+estado,SP,Laranja,8,0.88,3
+estado,SP,Laranja,9,0.95,4
+estado,SP,Laranja,10,0.98,4
+estado,SP,Laranja,11,1.0,4
+estado,SP,Laranja,12,1.01,4
+estado,SP,Limão,1,0.75,4
+estado,SP,Limão,2,0.65,4
+estado,SP,Limão,3,0.67,4
+estado,SP,Limão,4,0.68,4
+estado,SP,Limão,5,0.67,4
+estado,SP,Limão,6,0.74,4
+estado,SP,Limão,7,0.77,4
+estado,SP,Limão,8,1.2,3
+estado,SP,Limão,9,1.53,4
+estado,SP,Limão,10,1.65,4
+estado,SP,Limão,11,1.53,4
+estado,SP,Limão,12,0.98,4
+estado,SP,Mamão,1,0.94,4
+estado,SP,Mamão,2,1.05,4
+estado,SP,Mamão,3,1.04,4
+estado,SP,Mamão,4,1.02,4
+estado,SP,Mamão,5,0.97,4
+estado,SP,Mamão,6,0.88,4
+estado,SP,Mamão,7,0.92,4
+estado,SP,Mamão,8,0.94,3
+estado,SP,Mamão,9,0.96,4
+estado,SP,Mamão,10,1.03,4
+estado,SP,Mamão,11,1.03,4
+estado,SP,Mamão,12,1.02,4
+estado,SP,Mamão papaia,1,0.91,4
+estado,SP,Mamão papaia,2,1.05,4
+estado,SP,Mamão papaia,3,1.09,4
+estado,SP,Mamão papaia,4,1.15,4
+estado,SP,Mamão papaia,5,1.12,4
+estado,SP,Mamão papaia,6,1.06,4
+estado,SP,Mamão papaia,7,1.07,4
+estado,SP,Mamão papaia,8,0.89,3
+estado,SP,Mamão papaia,9,0.9,4
+estado,SP,Mamão papaia,10,0.82,4
+estado,SP,Mamão papaia,11,0.85,4
+estado,SP,Mamão papaia,12,0.86,4
+estado,SP,Manga,1,0.83,4
+estado,SP,Manga,2,0.93,4
+estado,SP,Manga,3,1.1,4
+estado,SP,Manga,4,1.08,4
+estado,SP,Manga,5,1.13,4
+estado,SP,Manga,6,1.22,4
+estado,SP,Manga,7,1.07,4
+estado,SP,Manga,8,1.0,3
+estado,SP,Manga,9,1.01,4
+estado,SP,Manga,10,0.92,4
+estado,SP,Manga,11,0.78,4
+estado,SP,Manga,12,0.65,4
+estado,SP,Maracujá,1,1.07,4
+estado,SP,Maracujá,2,0.99,4
+estado,SP,Maracujá,3,0.92,4
+estado,SP,Maracujá,4,0.89,4
+estado,SP,Maracujá,5,0.97,4
+estado,SP,Maracujá,6,0.83,4
+estado,SP,Maracujá,7,0.71,4
+estado,SP,Maracujá,8,0.77,3
+estado,SP,Maracujá,9,1.0,4
+estado,SP,Maracujá,10,1.01,4
+estado,SP,Maracujá,11,1.09,4
+estado,SP,Maracujá,12,1.34,4
+estado,SP,Maçã,1,1.07,4
+estado,SP,Maçã,2,1.05,4
+estado,SP,Maçã,3,0.95,4
+estado,SP,Maçã,4,0.95,4
+estado,SP,Maçã,5,0.94,4
+estado,SP,Maçã,6,0.97,4
+estado,SP,Maçã,7,0.97,4
+estado,SP,Maçã,8,0.99,3
+estado,SP,Maçã,9,1.0,4
+estado,SP,Maçã,10,1.02,4
+estado,SP,Maçã,11,1.05,4
+estado,SP,Maçã,12,1.06,4
+estado,SP,Melancia,1,1.01,4
+estado,SP,Melancia,2,1.02,4
+estado,SP,Melancia,3,1.09,4
+estado,SP,Melancia,4,1.06,4
+estado,SP,Melancia,5,1.04,4
+estado,SP,Melancia,6,0.93,4
+estado,SP,Melancia,7,0.88,4
+estado,SP,Melancia,8,0.94,3
+estado,SP,Melancia,9,0.93,4
+estado,SP,Melancia,10,0.96,4
+estado,SP,Melancia,11,0.93,4
+estado,SP,Melancia,12,0.95,4
+estado,SP,Melão,1,0.91,4
+estado,SP,Melão,2,0.92,4
+estado,SP,Melão,3,1.04,4
+estado,SP,Melão,4,1.11,4
+estado,SP,Melão,5,1.1,4
+estado,SP,Melão,6,1.05,4
+estado,SP,Melão,7,0.92,4
+estado,SP,Melão,8,0.97,3
+estado,SP,Melão,9,1.02,4
+estado,SP,Melão,10,0.94,4
+estado,SP,Melão,11,0.94,4
+estado,SP,Melão,12,0.91,4
+estado,SP,Morango,1,0.78,4
+estado,SP,Morango,2,0.86,4
+estado,SP,Morango,3,0.96,4
+estado,SP,Morango,4,1.13,4
+estado,SP,Morango,5,1.27,4
+estado,SP,Morango,6,1.31,4
+estado,SP,Morango,7,1.12,4
+estado,SP,Morango,8,0.88,3
+estado,SP,Morango,9,0.78,4
+estado,SP,Morango,10,0.85,4
+estado,SP,Morango,11,0.86,4
+estado,SP,Morango,12,0.92,4
+estado,SP,Pera,1,1.08,4
+estado,SP,Pera,2,1.01,4
+estado,SP,Pera,3,0.97,4
+estado,SP,Pera,4,0.92,4
+estado,SP,Pera,5,0.92,4
+estado,SP,Pera,6,0.93,4
+estado,SP,Pera,7,0.92,4
+estado,SP,Pera,8,0.93,3
+estado,SP,Pera,9,1.0,4
+estado,SP,Pera,10,1.04,4
+estado,SP,Pera,11,1.06,4
+estado,SP,Pera,12,1.1,4
+estado,SP,Tangerina,1,1.2,4
+estado,SP,Tangerina,2,1.26,4
+estado,SP,Tangerina,3,1.11,4
+estado,SP,Tangerina,4,0.88,4
+estado,SP,Tangerina,5,0.76,4
+estado,SP,Tangerina,6,0.72,4
+estado,SP,Tangerina,7,0.73,4
+estado,SP,Tangerina,8,0.86,3
+estado,SP,Tangerina,9,0.93,4
+estado,SP,Tangerina,10,1.01,4
+estado,SP,Tangerina,11,1.14,4
+estado,SP,Tangerina,12,1.14,4
+estado,SP,Uva Itália,1,1.05,4
+estado,SP,Uva Itália,2,1.01,4
+estado,SP,Uva Itália,3,1.0,4
+estado,SP,Uva Itália,4,1.05,4
+estado,SP,Uva Itália,5,1.01,4
+estado,SP,Uva Itália,6,0.98,4
+estado,SP,Uva Itália,7,0.98,4
+estado,SP,Uva Itália,8,0.92,3
+estado,SP,Uva Itália,9,0.96,4
+estado,SP,Uva Itália,10,0.99,4
+estado,SP,Uva Itália,11,1.0,4
+estado,SP,Uva Itália,12,1.02,4
+estado,SP,Uva Niágara,1,0.96,4
+estado,SP,Uva Niágara,2,0.88,4
+estado,SP,Uva Niágara,3,0.96,4
+estado,SP,Uva Niágara,4,1.02,4
+estado,SP,Uva Niágara,5,0.99,4
+estado,SP,Uva Niágara,6,0.98,4
+estado,SP,Uva Niágara,7,0.98,4
+estado,SP,Uva Niágara,8,0.94,3
+estado,SP,Uva Niágara,9,1.02,4
+estado,SP,Uva Niágara,10,1.11,4
+estado,SP,Uva Niágara,11,1.14,4
+estado,SP,Uva Niágara,12,1.06,4
+estado,SP,Uva rubi,1,1.03,4
+estado,SP,Uva rubi,2,0.99,4
+estado,SP,Uva rubi,3,1.02,4
+estado,SP,Uva rubi,4,1.05,4
+estado,SP,Uva rubi,5,1.01,4
+estado,SP,Uva rubi,6,0.99,4
+estado,SP,Uva rubi,7,0.98,4
+estado,SP,Uva rubi,8,0.94,3
+estado,SP,Uva rubi,9,0.95,4
+estado,SP,Uva rubi,10,0.99,4
+estado,SP,Uva rubi,11,1.0,4
+estado,SP,Uva rubi,12,1.0,4
+estado,TO,Abacate,3,0.78,3
+estado,TO,Abacate,4,0.78,3
+estado,TO,Abacate,5,0.79,3
+estado,TO,Abacate,9,1.15,3
+estado,TO,Abacate,10,1.21,3
+estado,TO,Abacate,11,1.3,3
+estado,TO,Abacate,12,1.32,3
+estado,TO,Banana nanica,3,1.18,3
+estado,TO,Banana nanica,4,0.86,3
+estado,TO,Banana nanica,5,0.79,3
+estado,TO,Banana nanica,9,1.13,3
+estado,TO,Banana nanica,10,1.15,3
+estado,TO,Banana nanica,11,1.08,3
+estado,TO,Banana nanica,12,1.04,3
+estado,TO,Banana prata,3,1.11,3
+estado,TO,Banana prata,4,1.03,3
+estado,TO,Banana prata,5,0.84,3
+estado,TO,Banana prata,9,0.94,3
+estado,TO,Banana prata,10,0.87,3
+estado,TO,Banana prata,11,0.86,3
+estado,TO,Banana prata,12,1.06,3
+estado,TO,Laranja,3,1.03,3
+estado,TO,Laranja,4,0.97,3
+estado,TO,Laranja,5,0.92,3
+estado,TO,Laranja,9,0.97,3
+estado,TO,Laranja,10,0.99,3
+estado,TO,Laranja,11,0.99,3
+estado,TO,Laranja,12,0.96,3
+estado,TO,Limão,3,0.67,3
+estado,TO,Limão,4,0.66,3
+estado,TO,Limão,5,0.72,3
+estado,TO,Limão,9,1.46,3
+estado,TO,Limão,10,1.71,3
+estado,TO,Limão,11,1.59,3
+estado,TO,Limão,12,0.91,3
+estado,TO,Mamão,3,1.02,3
+estado,TO,Mamão,4,1.12,3
+estado,TO,Mamão,5,1.03,3
+estado,TO,Mamão,9,0.88,3
+estado,TO,Mamão,10,0.93,3
+estado,TO,Mamão,11,0.96,3
+estado,TO,Mamão,12,0.94,3
+estado,TO,Manga,3,0.94,3
+estado,TO,Manga,4,1.07,3
+estado,TO,Manga,5,1.06,3
+estado,TO,Manga,9,0.91,3
+estado,TO,Manga,10,1.04,3
+estado,TO,Manga,11,0.81,3
+estado,TO,Manga,12,0.85,3
+estado,TO,Maracujá,3,0.99,3
+estado,TO,Maracujá,4,0.84,3
+estado,TO,Maracujá,5,0.92,3
+estado,TO,Maracujá,9,1.0,3
+estado,TO,Maracujá,10,1.05,3
+estado,TO,Maracujá,11,1.05,3
+estado,TO,Maracujá,12,1.18,3
+estado,TO,Maçã,3,0.88,3
+estado,TO,Maçã,4,0.86,3
+estado,TO,Maçã,5,0.98,3
+estado,TO,Maçã,10,0.97,3
+estado,TO,Maçã,11,1.04,3
+estado,TO,Maçã,12,1.1,3
+estado,TO,Melancia,12,0.85,3
+regiao,Centro-Oeste,Abacate,1,1.05,4
+regiao,Centro-Oeste,Abacate,2,0.85,4
+regiao,Centro-Oeste,Abacate,3,0.78,4
+regiao,Centro-Oeste,Abacate,4,0.77,4
+regiao,Centro-Oeste,Abacate,5,0.73,4
+regiao,Centro-Oeste,Abacate,6,0.79,4
+regiao,Centro-Oeste,Abacate,7,0.88,4
+regiao,Centro-Oeste,Abacate,8,0.93,3
+regiao,Centro-Oeste,Abacate,9,0.99,4
+regiao,Centro-Oeste,Abacate,10,1.13,4
+regiao,Centro-Oeste,Abacate,11,1.22,4
+regiao,Centro-Oeste,Abacate,12,1.31,4
+regiao,Centro-Oeste,Abacaxi,1,1.03,4
+regiao,Centro-Oeste,Abacaxi,2,1.05,4
+regiao,Centro-Oeste,Abacaxi,3,0.99,4
+regiao,Centro-Oeste,Abacaxi,4,0.99,4
+regiao,Centro-Oeste,Abacaxi,5,0.98,4
+regiao,Centro-Oeste,Abacaxi,6,0.95,4
+regiao,Centro-Oeste,Abacaxi,7,0.93,4
+regiao,Centro-Oeste,Abacaxi,8,0.9,3
+regiao,Centro-Oeste,Abacaxi,9,0.96,4
+regiao,Centro-Oeste,Abacaxi,10,1.03,4
+regiao,Centro-Oeste,Abacaxi,11,1.02,4
+regiao,Centro-Oeste,Abacaxi,12,0.98,4
+regiao,Centro-Oeste,Banana nanica,1,0.95,4
+regiao,Centro-Oeste,Banana nanica,2,0.92,4
+regiao,Centro-Oeste,Banana nanica,3,0.96,4
+regiao,Centro-Oeste,Banana nanica,4,0.98,4
+regiao,Centro-Oeste,Banana nanica,5,0.79,4
+regiao,Centro-Oeste,Banana nanica,6,0.84,4
+regiao,Centro-Oeste,Banana nanica,7,0.96,4
+regiao,Centro-Oeste,Banana nanica,8,1.09,3
+regiao,Centro-Oeste,Banana nanica,9,1.16,4
+regiao,Centro-Oeste,Banana nanica,10,1.15,4
+regiao,Centro-Oeste,Banana nanica,11,1.15,4
+regiao,Centro-Oeste,Banana nanica,12,1.12,4
+regiao,Centro-Oeste,Banana prata,1,1.02,4
+regiao,Centro-Oeste,Banana prata,2,1.03,4
+regiao,Centro-Oeste,Banana prata,3,1.1,4
+regiao,Centro-Oeste,Banana prata,4,1.04,4
+regiao,Centro-Oeste,Banana prata,5,0.97,4
+regiao,Centro-Oeste,Banana prata,6,0.95,4
+regiao,Centro-Oeste,Banana prata,7,0.96,4
+regiao,Centro-Oeste,Banana prata,8,0.97,3
+regiao,Centro-Oeste,Banana prata,9,1.03,4
+regiao,Centro-Oeste,Banana prata,10,1.01,4
+regiao,Centro-Oeste,Banana prata,11,0.98,4
+regiao,Centro-Oeste,Banana prata,12,0.97,4
+regiao,Centro-Oeste,Coco verde,1,1.0,4
+regiao,Centro-Oeste,Coco verde,2,1.01,4
+regiao,Centro-Oeste,Coco verde,3,1.0,4
+regiao,Centro-Oeste,Coco verde,4,1.01,4
+regiao,Centro-Oeste,Coco verde,5,1.0,4
+regiao,Centro-Oeste,Coco verde,6,0.97,4
+regiao,Centro-Oeste,Coco verde,7,1.0,4
+regiao,Centro-Oeste,Coco verde,8,0.97,3
+regiao,Centro-Oeste,Coco verde,9,1.0,4
+regiao,Centro-Oeste,Coco verde,10,0.98,4
+regiao,Centro-Oeste,Coco verde,11,0.99,4
+regiao,Centro-Oeste,Coco verde,12,0.99,4
+regiao,Centro-Oeste,Goiaba,1,0.98,4
+regiao,Centro-Oeste,Goiaba,2,0.97,4
+regiao,Centro-Oeste,Goiaba,3,0.9,4
+regiao,Centro-Oeste,Goiaba,4,0.91,4
+regiao,Centro-Oeste,Goiaba,5,0.94,4
+regiao,Centro-Oeste,Goiaba,6,0.9,4
+regiao,Centro-Oeste,Goiaba,7,1.01,4
+regiao,Centro-Oeste,Goiaba,8,1.05,3
+regiao,Centro-Oeste,Goiaba,9,1.06,4
+regiao,Centro-Oeste,Goiaba,10,1.04,4
+regiao,Centro-Oeste,Goiaba,11,1.07,4
+regiao,Centro-Oeste,Goiaba,12,1.05,4
+regiao,Centro-Oeste,Laranja,1,0.98,4
+regiao,Centro-Oeste,Laranja,2,1.04,4
+regiao,Centro-Oeste,Laranja,3,1.04,4
+regiao,Centro-Oeste,Laranja,4,1.11,4
+regiao,Centro-Oeste,Laranja,5,1.08,4
+regiao,Centro-Oeste,Laranja,6,0.97,4
+regiao,Centro-Oeste,Laranja,7,0.9,4
+regiao,Centro-Oeste,Laranja,8,0.97,3
+regiao,Centro-Oeste,Laranja,9,1.01,4
+regiao,Centro-Oeste,Laranja,10,1.02,4
+regiao,Centro-Oeste,Laranja,11,0.99,4
+regiao,Centro-Oeste,Laranja,12,0.97,4
+regiao,Centro-Oeste,Limão,1,0.78,4
+regiao,Centro-Oeste,Limão,2,0.7,4
+regiao,Centro-Oeste,Limão,3,0.65,4
+regiao,Centro-Oeste,Limão,4,0.69,4
+regiao,Centro-Oeste,Limão,5,0.71,4
+regiao,Centro-Oeste,Limão,6,0.69,4
+regiao,Centro-Oeste,Limão,7,0.81,4
+regiao,Centro-Oeste,Limão,8,1.25,3
+regiao,Centro-Oeste,Limão,9,1.47,4
+regiao,Centro-Oeste,Limão,10,1.63,4
+regiao,Centro-Oeste,Limão,11,1.46,4
+regiao,Centro-Oeste,Limão,12,1.01,4
+regiao,Centro-Oeste,Mamão,1,0.89,4
+regiao,Centro-Oeste,Mamão,2,1.02,4
+regiao,Centro-Oeste,Mamão,3,1.11,4
+regiao,Centro-Oeste,Mamão,4,1.0,4
+regiao,Centro-Oeste,Mamão,5,0.94,4
+regiao,Centro-Oeste,Mamão,6,0.95,4
+regiao,Centro-Oeste,Mamão,7,0.98,4
+regiao,Centro-Oeste,Mamão,8,0.96,3
+regiao,Centro-Oeste,Mamão,9,1.02,4
+regiao,Centro-Oeste,Mamão,10,1.03,4
+regiao,Centro-Oeste,Mamão,11,1.04,4
+regiao,Centro-Oeste,Mamão,12,0.99,4
+regiao,Centro-Oeste,Mamão papaia,1,0.92,4
+regiao,Centro-Oeste,Mamão papaia,2,0.92,4
+regiao,Centro-Oeste,Mamão papaia,3,1.07,4
+regiao,Centro-Oeste,Mamão papaia,4,1.02,4
+regiao,Centro-Oeste,Mamão papaia,5,1.1,4
+regiao,Centro-Oeste,Mamão papaia,6,1.13,4
+regiao,Centro-Oeste,Mamão papaia,7,1.17,4
+regiao,Centro-Oeste,Mamão papaia,8,0.89,3
+regiao,Centro-Oeste,Mamão papaia,9,1.0,4
+regiao,Centro-Oeste,Mamão papaia,10,0.82,4
+regiao,Centro-Oeste,Mamão papaia,11,0.91,4
+regiao,Centro-Oeste,Mamão papaia,12,0.92,4
+regiao,Centro-Oeste,Manga,1,0.83,4
+regiao,Centro-Oeste,Manga,2,0.85,4
+regiao,Centro-Oeste,Manga,3,0.99,4
+regiao,Centro-Oeste,Manga,4,1.01,4
+regiao,Centro-Oeste,Manga,5,1.0,4
+regiao,Centro-Oeste,Manga,6,1.02,4
+regiao,Centro-Oeste,Manga,7,1.0,4
+regiao,Centro-Oeste,Manga,8,1.0,3
+regiao,Centro-Oeste,Manga,9,1.0,4
+regiao,Centro-Oeste,Manga,10,0.94,4
+regiao,Centro-Oeste,Manga,11,0.86,4
+regiao,Centro-Oeste,Manga,12,0.82,4
+regiao,Centro-Oeste,Maracujá,1,1.12,4
+regiao,Centro-Oeste,Maracujá,2,0.91,4
+regiao,Centro-Oeste,Maracujá,3,0.88,4
+regiao,Centro-Oeste,Maracujá,4,0.91,4
+regiao,Centro-Oeste,Maracujá,5,0.95,4
+regiao,Centro-Oeste,Maracujá,6,0.87,4
+regiao,Centro-Oeste,Maracujá,7,0.8,4
+regiao,Centro-Oeste,Maracujá,8,0.81,3
+regiao,Centro-Oeste,Maracujá,9,1.06,4
+regiao,Centro-Oeste,Maracujá,10,1.1,4
+regiao,Centro-Oeste,Maracujá,11,1.07,4
+regiao,Centro-Oeste,Maracujá,12,1.21,4
+regiao,Centro-Oeste,Maçã,1,1.09,4
+regiao,Centro-Oeste,Maçã,2,1.07,4
+regiao,Centro-Oeste,Maçã,3,0.97,4
+regiao,Centro-Oeste,Maçã,4,0.94,4
+regiao,Centro-Oeste,Maçã,5,0.95,4
+regiao,Centro-Oeste,Maçã,6,0.96,4
+regiao,Centro-Oeste,Maçã,7,0.95,4
+regiao,Centro-Oeste,Maçã,8,0.99,3
+regiao,Centro-Oeste,Maçã,9,1.01,4
+regiao,Centro-Oeste,Maçã,10,1.01,4
+regiao,Centro-Oeste,Maçã,11,1.02,4
+regiao,Centro-Oeste,Maçã,12,1.04,4
+regiao,Centro-Oeste,Melancia,1,0.98,4
+regiao,Centro-Oeste,Melancia,2,1.09,4
+regiao,Centro-Oeste,Melancia,3,1.1,4
+regiao,Centro-Oeste,Melancia,4,1.11,4
+regiao,Centro-Oeste,Melancia,5,1.07,4
+regiao,Centro-Oeste,Melancia,6,0.88,4
+regiao,Centro-Oeste,Melancia,7,0.81,4
+regiao,Centro-Oeste,Melancia,8,0.9,3
+regiao,Centro-Oeste,Melancia,9,0.97,4
+regiao,Centro-Oeste,Melancia,10,0.92,4
+regiao,Centro-Oeste,Melancia,11,0.97,4
+regiao,Centro-Oeste,Melancia,12,0.94,4
+regiao,Centro-Oeste,Melão,1,0.92,4
+regiao,Centro-Oeste,Melão,2,0.96,4
+regiao,Centro-Oeste,Melão,3,1.04,4
+regiao,Centro-Oeste,Melão,4,1.1,4
+regiao,Centro-Oeste,Melão,5,1.07,4
+regiao,Centro-Oeste,Melão,6,0.96,4
+regiao,Centro-Oeste,Melão,7,0.95,4
+regiao,Centro-Oeste,Melão,8,1.01,3
+regiao,Centro-Oeste,Melão,9,1.06,4
+regiao,Centro-Oeste,Melão,10,1.02,4
+regiao,Centro-Oeste,Melão,11,0.91,4
+regiao,Centro-Oeste,Melão,12,0.92,4
+regiao,Centro-Oeste,Morango,1,0.86,4
+regiao,Centro-Oeste,Morango,2,0.9,4
+regiao,Centro-Oeste,Morango,3,0.97,4
+regiao,Centro-Oeste,Morango,4,1.1,4
+regiao,Centro-Oeste,Morango,5,1.16,4
+regiao,Centro-Oeste,Morango,6,1.19,4
+regiao,Centro-Oeste,Morango,7,1.07,4
+regiao,Centro-Oeste,Morango,8,1.0,3
+regiao,Centro-Oeste,Morango,9,0.83,4
+regiao,Centro-Oeste,Morango,10,0.88,4
+regiao,Centro-Oeste,Morango,11,1.01,4
+regiao,Centro-Oeste,Morango,12,0.93,4
+regiao,Centro-Oeste,Pera,1,1.0,4
+regiao,Centro-Oeste,Pera,2,1.02,4
+regiao,Centro-Oeste,Pera,3,1.0,4
+regiao,Centro-Oeste,Pera,4,0.97,4
+regiao,Centro-Oeste,Pera,5,0.91,4
+regiao,Centro-Oeste,Pera,6,0.95,4
+regiao,Centro-Oeste,Pera,7,0.97,4
+regiao,Centro-Oeste,Pera,8,0.96,3
+regiao,Centro-Oeste,Pera,9,1.0,4
+regiao,Centro-Oeste,Pera,10,1.02,4
+regiao,Centro-Oeste,Pera,11,1.02,4
+regiao,Centro-Oeste,Pera,12,1.1,4
+regiao,Centro-Oeste,Tangerina,1,1.22,4
+regiao,Centro-Oeste,Tangerina,2,1.25,4
+regiao,Centro-Oeste,Tangerina,3,1.03,4
+regiao,Centro-Oeste,Tangerina,4,0.91,4
+regiao,Centro-Oeste,Tangerina,5,0.75,4
+regiao,Centro-Oeste,Tangerina,6,0.73,4
+regiao,Centro-Oeste,Tangerina,7,0.75,4
+regiao,Centro-Oeste,Tangerina,8,0.88,3
+regiao,Centro-Oeste,Tangerina,9,0.95,4
+regiao,Centro-Oeste,Tangerina,10,1.14,4
+regiao,Centro-Oeste,Tangerina,11,1.16,4
+regiao,Centro-Oeste,Tangerina,12,1.25,4
+regiao,Centro-Oeste,Uva Itália,1,0.96,4
+regiao,Centro-Oeste,Uva Itália,2,0.98,4
+regiao,Centro-Oeste,Uva Itália,3,1.0,4
+regiao,Centro-Oeste,Uva Itália,4,1.0,4
+regiao,Centro-Oeste,Uva Itália,5,1.01,4
+regiao,Centro-Oeste,Uva Itália,6,1.0,4
+regiao,Centro-Oeste,Uva Itália,7,1.03,4
+regiao,Centro-Oeste,Uva Itália,8,1.02,3
+regiao,Centro-Oeste,Uva Itália,9,0.96,4
+regiao,Centro-Oeste,Uva Itália,10,0.92,4
+regiao,Centro-Oeste,Uva Itália,11,1.01,4
+regiao,Centro-Oeste,Uva Itália,12,1.0,4
+regiao,Centro-Oeste,Uva Niágara,1,1.02,4
+regiao,Centro-Oeste,Uva Niágara,2,0.92,4
+regiao,Centro-Oeste,Uva Niágara,3,0.98,4
+regiao,Centro-Oeste,Uva Niágara,4,1.02,4
+regiao,Centro-Oeste,Uva Niágara,5,1.01,4
+regiao,Centro-Oeste,Uva Niágara,6,0.96,4
+regiao,Centro-Oeste,Uva Niágara,7,0.96,4
+regiao,Centro-Oeste,Uva Niágara,8,0.94,3
+regiao,Centro-Oeste,Uva Niágara,9,0.94,4
+regiao,Centro-Oeste,Uva Niágara,10,1.01,4
+regiao,Centro-Oeste,Uva Niágara,11,1.03,4
+regiao,Centro-Oeste,Uva Niágara,12,1.03,4
+regiao,Centro-Oeste,Uva rubi,1,0.99,4
+regiao,Centro-Oeste,Uva rubi,2,0.97,4
+regiao,Centro-Oeste,Uva rubi,3,0.98,4
+regiao,Centro-Oeste,Uva rubi,4,1.0,4
+regiao,Centro-Oeste,Uva rubi,5,1.01,4
+regiao,Centro-Oeste,Uva rubi,6,1.0,4
+regiao,Centro-Oeste,Uva rubi,7,1.0,4
+regiao,Centro-Oeste,Uva rubi,8,1.0,3
+regiao,Centro-Oeste,Uva rubi,9,0.99,4
+regiao,Centro-Oeste,Uva rubi,10,1.0,4
+regiao,Centro-Oeste,Uva rubi,11,0.97,4
+regiao,Centro-Oeste,Uva rubi,12,1.0,4
+regiao,Nordeste,Abacate,1,1.15,4
+regiao,Nordeste,Abacate,2,0.93,4
+regiao,Nordeste,Abacate,3,0.81,4
+regiao,Nordeste,Abacate,4,0.77,4
+regiao,Nordeste,Abacate,5,0.82,4
+regiao,Nordeste,Abacate,6,0.87,4
+regiao,Nordeste,Abacate,7,0.91,4
+regiao,Nordeste,Abacate,8,0.92,3
+regiao,Nordeste,Abacate,9,0.99,4
+regiao,Nordeste,Abacate,10,1.06,4
+regiao,Nordeste,Abacate,11,1.18,4
+regiao,Nordeste,Abacate,12,1.33,4
+regiao,Nordeste,Abacaxi,1,0.99,4
+regiao,Nordeste,Abacaxi,2,1.06,4
+regiao,Nordeste,Abacaxi,3,1.04,4
+regiao,Nordeste,Abacaxi,4,1.03,4
+regiao,Nordeste,Abacaxi,5,1.03,4
+regiao,Nordeste,Abacaxi,6,1.02,4
+regiao,Nordeste,Abacaxi,7,0.98,4
+regiao,Nordeste,Abacaxi,8,0.95,3
+regiao,Nordeste,Abacaxi,9,0.92,4
+regiao,Nordeste,Abacaxi,10,0.9,4
+regiao,Nordeste,Abacaxi,11,0.92,4
+regiao,Nordeste,Abacaxi,12,0.97,4
+regiao,Nordeste,Banana nanica,1,0.98,4
+regiao,Nordeste,Banana nanica,2,0.98,4
+regiao,Nordeste,Banana nanica,3,1.0,4
+regiao,Nordeste,Banana nanica,4,1.01,4
+regiao,Nordeste,Banana nanica,5,1.0,4
+regiao,Nordeste,Banana nanica,6,1.01,4
+regiao,Nordeste,Banana nanica,7,1.02,4
+regiao,Nordeste,Banana nanica,8,1.0,3
+regiao,Nordeste,Banana nanica,9,1.0,4
+regiao,Nordeste,Banana nanica,10,0.96,4
+regiao,Nordeste,Banana nanica,11,0.95,4
+regiao,Nordeste,Banana nanica,12,0.98,4
+regiao,Nordeste,Banana prata,1,0.94,4
+regiao,Nordeste,Banana prata,2,0.98,4
+regiao,Nordeste,Banana prata,3,1.04,4
+regiao,Nordeste,Banana prata,4,1.09,4
+regiao,Nordeste,Banana prata,5,1.06,4
+regiao,Nordeste,Banana prata,6,1.05,4
+regiao,Nordeste,Banana prata,7,1.05,4
+regiao,Nordeste,Banana prata,8,1.03,3
+regiao,Nordeste,Banana prata,9,0.97,4
+regiao,Nordeste,Banana prata,10,0.9,4
+regiao,Nordeste,Banana prata,11,0.84,4
+regiao,Nordeste,Banana prata,12,0.86,4
+regiao,Nordeste,Coco verde,1,1.0,4
+regiao,Nordeste,Coco verde,2,1.07,4
+regiao,Nordeste,Coco verde,3,1.05,4
+regiao,Nordeste,Coco verde,4,1.04,4
+regiao,Nordeste,Coco verde,5,1.01,4
+regiao,Nordeste,Coco verde,6,0.99,4
+regiao,Nordeste,Coco verde,7,0.95,4
+regiao,Nordeste,Coco verde,8,0.95,3
+regiao,Nordeste,Coco verde,9,0.93,4
+regiao,Nordeste,Coco verde,10,0.99,4
+regiao,Nordeste,Coco verde,11,0.99,4
+regiao,Nordeste,Coco verde,12,0.99,4
+regiao,Nordeste,Goiaba,1,1.1,4
+regiao,Nordeste,Goiaba,2,1.0,4
+regiao,Nordeste,Goiaba,3,0.97,4
+regiao,Nordeste,Goiaba,4,0.96,4
+regiao,Nordeste,Goiaba,5,1.0,4
+regiao,Nordeste,Goiaba,6,1.01,4
+regiao,Nordeste,Goiaba,7,0.99,4
+regiao,Nordeste,Goiaba,8,0.96,3
+regiao,Nordeste,Goiaba,9,0.93,4
+regiao,Nordeste,Goiaba,10,0.95,4
+regiao,Nordeste,Goiaba,11,1.02,4
+regiao,Nordeste,Goiaba,12,1.07,4
+regiao,Nordeste,Laranja,1,1.03,4
+regiao,Nordeste,Laranja,2,1.04,4
+regiao,Nordeste,Laranja,3,1.07,4
+regiao,Nordeste,Laranja,4,1.08,4
+regiao,Nordeste,Laranja,5,1.01,4
+regiao,Nordeste,Laranja,6,0.95,4
+regiao,Nordeste,Laranja,7,0.92,4
+regiao,Nordeste,Laranja,8,0.9,3
+regiao,Nordeste,Laranja,9,0.9,4
+regiao,Nordeste,Laranja,10,0.95,4
+regiao,Nordeste,Laranja,11,1.0,4
+regiao,Nordeste,Laranja,12,1.01,4
+regiao,Nordeste,Limão,1,0.88,4
+regiao,Nordeste,Limão,2,0.74,4
+regiao,Nordeste,Limão,3,0.73,4
+regiao,Nordeste,Limão,4,0.74,4
+regiao,Nordeste,Limão,5,0.69,4
+regiao,Nordeste,Limão,6,0.68,4
+regiao,Nordeste,Limão,7,0.77,4
+regiao,Nordeste,Limão,8,1.12,3
+regiao,Nordeste,Limão,9,1.56,4
+regiao,Nordeste,Limão,10,1.73,4
+regiao,Nordeste,Limão,11,1.33,4
+regiao,Nordeste,Limão,12,0.95,4
+regiao,Nordeste,Mamão,1,0.94,4
+regiao,Nordeste,Mamão,2,0.93,4
+regiao,Nordeste,Mamão,3,1.02,4
+regiao,Nordeste,Mamão,4,1.01,4
+regiao,Nordeste,Mamão,5,0.99,4
+regiao,Nordeste,Mamão,6,0.98,4
+regiao,Nordeste,Mamão,7,1.0,4
+regiao,Nordeste,Mamão,8,1.04,3
+regiao,Nordeste,Mamão,9,1.04,4
+regiao,Nordeste,Mamão,10,1.03,4
+regiao,Nordeste,Mamão,11,0.98,4
+regiao,Nordeste,Mamão,12,0.95,4
+regiao,Nordeste,Mamão papaia,1,0.98,4
+regiao,Nordeste,Mamão papaia,2,0.97,4
+regiao,Nordeste,Mamão papaia,3,0.98,4
+regiao,Nordeste,Mamão papaia,4,1.0,4
+regiao,Nordeste,Mamão papaia,5,1.0,4
+regiao,Nordeste,Mamão papaia,6,1.02,4
+regiao,Nordeste,Mamão papaia,7,0.99,4
+regiao,Nordeste,Mamão papaia,8,0.99,3
+regiao,Nordeste,Mamão papaia,9,1.03,4
+regiao,Nordeste,Mamão papaia,10,1.01,4
+regiao,Nordeste,Mamão papaia,11,1.0,4
+regiao,Nordeste,Mamão papaia,12,1.0,4
+regiao,Nordeste,Manga,1,0.9,4
+regiao,Nordeste,Manga,2,0.85,4
+regiao,Nordeste,Manga,3,0.96,4
+regiao,Nordeste,Manga,4,0.93,4
+regiao,Nordeste,Manga,5,0.97,4
+regiao,Nordeste,Manga,6,1.24,4
+regiao,Nordeste,Manga,7,1.17,4
+regiao,Nordeste,Manga,8,1.12,3
+regiao,Nordeste,Manga,9,1.01,4
+regiao,Nordeste,Manga,10,0.94,4
+regiao,Nordeste,Manga,11,0.78,4
+regiao,Nordeste,Manga,12,0.83,4
+regiao,Nordeste,Maracujá,1,1.09,4
+regiao,Nordeste,Maracujá,2,1.05,4
+regiao,Nordeste,Maracujá,3,0.99,4
+regiao,Nordeste,Maracujá,4,0.9,4
+regiao,Nordeste,Maracujá,5,0.96,4
+regiao,Nordeste,Maracujá,6,0.91,4
+regiao,Nordeste,Maracujá,7,0.8,4
+regiao,Nordeste,Maracujá,8,0.81,3
+regiao,Nordeste,Maracujá,9,1.05,4
+regiao,Nordeste,Maracujá,10,0.99,4
+regiao,Nordeste,Maracujá,11,0.98,4
+regiao,Nordeste,Maracujá,12,1.18,4
+regiao,Nordeste,Maçã,1,1.04,4
+regiao,Nordeste,Maçã,2,1.03,4
+regiao,Nordeste,Maçã,3,0.99,4
+regiao,Nordeste,Maçã,4,0.97,4
+regiao,Nordeste,Maçã,5,0.98,4
+regiao,Nordeste,Maçã,6,0.99,4
+regiao,Nordeste,Maçã,7,0.99,4
+regiao,Nordeste,Maçã,8,0.99,3
+regiao,Nordeste,Maçã,9,0.98,4
+regiao,Nordeste,Maçã,10,1.02,4
+regiao,Nordeste,Maçã,11,1.02,4
+regiao,Nordeste,Maçã,12,1.04,4
+regiao,Nordeste,Melancia,1,1.0,4
+regiao,Nordeste,Melancia,2,0.95,4
+regiao,Nordeste,Melancia,3,1.0,4
+regiao,Nordeste,Melancia,4,1.03,4
+regiao,Nordeste,Melancia,5,1.04,4
+regiao,Nordeste,Melancia,6,1.06,4
+regiao,Nordeste,Melancia,7,1.02,4
+regiao,Nordeste,Melancia,8,0.98,3
+regiao,Nordeste,Melancia,9,0.99,4
+regiao,Nordeste,Melancia,10,0.92,4
+regiao,Nordeste,Melancia,11,0.89,4
+regiao,Nordeste,Melancia,12,0.93,4
+regiao,Nordeste,Melão,1,0.91,4
+regiao,Nordeste,Melão,2,0.91,4
+regiao,Nordeste,Melão,3,0.98,4
+regiao,Nordeste,Melão,4,1.05,4
+regiao,Nordeste,Melão,5,1.09,4
+regiao,Nordeste,Melão,6,1.11,4
+regiao,Nordeste,Melão,7,1.01,4
+regiao,Nordeste,Melão,8,1.0,3
+regiao,Nordeste,Melão,9,1.04,4
+regiao,Nordeste,Melão,10,0.98,4
+regiao,Nordeste,Melão,11,0.87,4
+regiao,Nordeste,Melão,12,0.92,4
+regiao,Nordeste,Morango,1,0.93,4
+regiao,Nordeste,Morango,2,0.9,4
+regiao,Nordeste,Morango,3,1.02,4
+regiao,Nordeste,Morango,4,1.11,4
+regiao,Nordeste,Morango,5,1.22,4
+regiao,Nordeste,Morango,6,1.15,4
+regiao,Nordeste,Morango,7,1.06,4
+regiao,Nordeste,Morango,8,0.88,3
+regiao,Nordeste,Morango,9,0.75,4
+regiao,Nordeste,Morango,10,0.88,4
+regiao,Nordeste,Morango,11,0.93,4
+regiao,Nordeste,Morango,12,1.0,4
+regiao,Nordeste,Pera,1,1.06,4
+regiao,Nordeste,Pera,2,1.05,4
+regiao,Nordeste,Pera,3,1.04,4
+regiao,Nordeste,Pera,4,1.0,4
+regiao,Nordeste,Pera,5,0.98,4
+regiao,Nordeste,Pera,6,0.96,4
+regiao,Nordeste,Pera,7,0.93,4
+regiao,Nordeste,Pera,8,0.91,3
+regiao,Nordeste,Pera,9,0.91,4
+regiao,Nordeste,Pera,10,0.95,4
+regiao,Nordeste,Pera,11,0.99,4
+regiao,Nordeste,Pera,12,1.03,4
+regiao,Nordeste,Tangerina,1,1.22,4
+regiao,Nordeste,Tangerina,2,1.17,4
+regiao,Nordeste,Tangerina,3,1.06,4
+regiao,Nordeste,Tangerina,4,1.02,4
+regiao,Nordeste,Tangerina,5,0.91,4
+regiao,Nordeste,Tangerina,6,0.86,4
+regiao,Nordeste,Tangerina,7,0.84,4
+regiao,Nordeste,Tangerina,8,0.78,3
+regiao,Nordeste,Tangerina,9,0.83,4
+regiao,Nordeste,Tangerina,10,0.95,4
+regiao,Nordeste,Tangerina,11,1.03,4
+regiao,Nordeste,Tangerina,12,1.15,4
+regiao,Nordeste,Uva Itália,1,1.05,4
+regiao,Nordeste,Uva Itália,2,1.06,4
+regiao,Nordeste,Uva Itália,3,1.03,4
+regiao,Nordeste,Uva Itália,4,1.03,4
+regiao,Nordeste,Uva Itália,5,1.0,4
+regiao,Nordeste,Uva Itália,6,0.92,4
+regiao,Nordeste,Uva Itália,7,0.89,4
+regiao,Nordeste,Uva Itália,8,0.84,3
+regiao,Nordeste,Uva Itália,9,0.95,4
+regiao,Nordeste,Uva Itália,10,1.08,4
+regiao,Nordeste,Uva Itália,11,1.09,4
+regiao,Nordeste,Uva Itália,12,1.05,4
+regiao,Nordeste,Uva Niágara,1,1.0,4
+regiao,Nordeste,Uva Niágara,2,1.0,4
+regiao,Nordeste,Uva Niágara,3,1.0,4
+regiao,Nordeste,Uva Niágara,4,1.0,4
+regiao,Nordeste,Uva Niágara,5,1.0,4
+regiao,Nordeste,Uva Niágara,6,0.98,4
+regiao,Nordeste,Uva Niágara,7,0.98,4
+regiao,Nordeste,Uva Niágara,8,0.98,3
+regiao,Nordeste,Uva Niágara,9,1.0,4
+regiao,Nordeste,Uva Niágara,10,1.0,4
+regiao,Nordeste,Uva Niágara,11,1.03,4
+regiao,Nordeste,Uva Niágara,12,1.0,4
+regiao,Nordeste,Uva rubi,1,1.01,4
+regiao,Nordeste,Uva rubi,2,1.0,4
+regiao,Nordeste,Uva rubi,3,1.0,4
+regiao,Nordeste,Uva rubi,4,1.03,4
+regiao,Nordeste,Uva rubi,5,1.01,4
+regiao,Nordeste,Uva rubi,6,1.0,4
+regiao,Nordeste,Uva rubi,7,0.96,4
+regiao,Nordeste,Uva rubi,8,0.91,3
+regiao,Nordeste,Uva rubi,9,1.0,4
+regiao,Nordeste,Uva rubi,10,1.03,4
+regiao,Nordeste,Uva rubi,11,1.03,4
+regiao,Nordeste,Uva rubi,12,1.0,4
+regiao,Norte,Abacate,3,0.8,3
+regiao,Norte,Abacate,4,0.78,3
+regiao,Norte,Abacate,5,0.79,3
+regiao,Norte,Abacate,9,1.02,3
+regiao,Norte,Abacate,10,1.18,3
+regiao,Norte,Abacate,11,1.22,3
+regiao,Norte,Abacate,12,1.31,3
+regiao,Norte,Abacaxi,3,1.04,3
+regiao,Norte,Abacaxi,4,0.98,3
+regiao,Norte,Abacaxi,5,0.97,3
+regiao,Norte,Abacaxi,9,0.93,3
+regiao,Norte,Abacaxi,10,0.97,3
+regiao,Norte,Abacaxi,11,1.0,3
+regiao,Norte,Abacaxi,12,0.85,3
+regiao,Norte,Banana nanica,3,1.15,3
+regiao,Norte,Banana nanica,4,0.89,3
+regiao,Norte,Banana nanica,5,0.86,3
+regiao,Norte,Banana nanica,9,1.13,3
+regiao,Norte,Banana nanica,10,1.1,3
+regiao,Norte,Banana nanica,11,1.07,3
+regiao,Norte,Banana nanica,12,0.99,3
+regiao,Norte,Banana prata,3,1.11,3
+regiao,Norte,Banana prata,4,1.03,3
+regiao,Norte,Banana prata,5,0.93,3
+regiao,Norte,Banana prata,9,0.93,3
+regiao,Norte,Banana prata,10,0.92,3
+regiao,Norte,Banana prata,11,0.86,3
+regiao,Norte,Banana prata,12,0.98,3
+regiao,Norte,Coco verde,9,0.84,3
+regiao,Norte,Coco verde,10,1.07,3
+regiao,Norte,Coco verde,11,1.0,3
+regiao,Norte,Goiaba,9,0.93,3
+regiao,Norte,Goiaba,10,0.98,3
+regiao,Norte,Goiaba,11,1.02,3
+regiao,Norte,Laranja,3,0.98,3
+regiao,Norte,Laranja,4,0.97,3
+regiao,Norte,Laranja,5,0.96,3
+regiao,Norte,Laranja,9,0.96,3
+regiao,Norte,Laranja,10,0.96,3
+regiao,Norte,Laranja,11,0.99,3
+regiao,Norte,Laranja,12,0.99,3
+regiao,Norte,Limão,3,0.64,3
+regiao,Norte,Limão,4,0.58,3
+regiao,Norte,Limão,5,0.54,3
+regiao,Norte,Limão,9,1.48,3
+regiao,Norte,Limão,10,1.57,3
+regiao,Norte,Limão,11,1.57,3
+regiao,Norte,Limão,12,0.94,3
+regiao,Norte,Mamão,3,1.02,3
+regiao,Norte,Mamão,4,1.12,3
+regiao,Norte,Mamão,5,1.03,3
+regiao,Norte,Mamão,9,0.88,3
+regiao,Norte,Mamão,10,0.93,3
+regiao,Norte,Mamão,11,0.96,3
+regiao,Norte,Mamão,12,0.94,3
+regiao,Norte,Mamão papaia,9,1.21,3
+regiao,Norte,Mamão papaia,10,1.17,3
+regiao,Norte,Mamão papaia,11,0.66,3
+regiao,Norte,Manga,3,0.94,3
+regiao,Norte,Manga,4,1.07,3
+regiao,Norte,Manga,5,1.06,3
+regiao,Norte,Manga,9,1.01,3
+regiao,Norte,Manga,10,1.02,3
+regiao,Norte,Manga,11,0.85,3
+regiao,Norte,Manga,12,0.78,3
+regiao,Norte,Maracujá,3,1.0,3
+regiao,Norte,Maracujá,4,0.9,3
+regiao,Norte,Maracujá,5,1.06,3
+regiao,Norte,Maracujá,9,0.95,3
+regiao,Norte,Maracujá,10,0.94,3
+regiao,Norte,Maracujá,11,1.05,3
+regiao,Norte,Maracujá,12,1.18,3
+regiao,Norte,Maçã,3,0.91,3
+regiao,Norte,Maçã,4,0.86,3
+regiao,Norte,Maçã,5,0.97,3
+regiao,Norte,Maçã,9,1.03,3
+regiao,Norte,Maçã,10,0.98,3
+regiao,Norte,Maçã,11,1.02,3
+regiao,Norte,Maçã,12,1.1,3
+regiao,Norte,Melancia,9,0.81,3
+regiao,Norte,Melancia,10,0.95,3
+regiao,Norte,Melancia,11,0.96,3
+regiao,Norte,Melancia,12,0.85,3
+regiao,Norte,Melão,3,0.94,3
+regiao,Norte,Melão,4,0.99,3
+regiao,Norte,Melão,5,1.09,3
+regiao,Norte,Melão,9,0.91,3
+regiao,Norte,Melão,10,1.01,3
+regiao,Norte,Melão,11,1.0,3
+regiao,Norte,Melão,12,0.95,3
+regiao,Norte,Morango,9,0.83,3
+regiao,Norte,Morango,10,0.85,3
+regiao,Norte,Morango,11,0.98,3
+regiao,Norte,Pera,9,0.99,3
+regiao,Norte,Pera,10,1.03,3
+regiao,Norte,Pera,11,0.98,3
+regiao,Norte,Tangerina,3,1.0,3
+regiao,Norte,Tangerina,4,0.98,3
+regiao,Norte,Tangerina,5,0.9,3
+regiao,Norte,Tangerina,9,0.86,3
+regiao,Norte,Tangerina,10,0.88,3
+regiao,Norte,Tangerina,11,1.01,3
+regiao,Norte,Tangerina,12,1.13,3
+regiao,Norte,Uva Itália,9,0.92,3
+regiao,Norte,Uva Itália,10,0.91,3
+regiao,Norte,Uva Itália,11,1.04,3
+regiao,Sudeste,Abacate,1,0.97,4
+regiao,Sudeste,Abacate,2,0.69,4
+regiao,Sudeste,Abacate,3,0.65,4
+regiao,Sudeste,Abacate,4,0.62,4
+regiao,Sudeste,Abacate,5,0.65,4
+regiao,Sudeste,Abacate,6,0.72,4
+regiao,Sudeste,Abacate,7,0.84,4
+regiao,Sudeste,Abacate,8,0.88,3
+regiao,Sudeste,Abacate,9,1.09,4
+regiao,Sudeste,Abacate,10,1.25,4
+regiao,Sudeste,Abacate,11,1.54,4
+regiao,Sudeste,Abacate,12,1.55,4
+regiao,Sudeste,Abacaxi,1,1.03,4
+regiao,Sudeste,Abacaxi,2,1.09,4
+regiao,Sudeste,Abacaxi,3,1.07,4
+regiao,Sudeste,Abacaxi,4,1.06,4
+regiao,Sudeste,Abacaxi,5,1.03,4
+regiao,Sudeste,Abacaxi,6,1.0,4
+regiao,Sudeste,Abacaxi,7,0.98,4
+regiao,Sudeste,Abacaxi,8,0.95,3
+regiao,Sudeste,Abacaxi,9,0.95,4
+regiao,Sudeste,Abacaxi,10,0.93,4
+regiao,Sudeste,Abacaxi,11,0.93,4
+regiao,Sudeste,Abacaxi,12,0.96,4
+regiao,Sudeste,Banana nanica,1,0.96,4
+regiao,Sudeste,Banana nanica,2,0.93,4
+regiao,Sudeste,Banana nanica,3,0.96,4
+regiao,Sudeste,Banana nanica,4,0.94,4
+regiao,Sudeste,Banana nanica,5,0.88,4
+regiao,Sudeste,Banana nanica,6,0.85,4
+regiao,Sudeste,Banana nanica,7,0.91,4
+regiao,Sudeste,Banana nanica,8,1.05,3
+regiao,Sudeste,Banana nanica,9,1.14,4
+regiao,Sudeste,Banana nanica,10,1.18,4
+regiao,Sudeste,Banana nanica,11,1.15,4
+regiao,Sudeste,Banana nanica,12,1.08,4
+regiao,Sudeste,Banana prata,1,1.07,4
+regiao,Sudeste,Banana prata,2,1.02,4
+regiao,Sudeste,Banana prata,3,1.02,4
+regiao,Sudeste,Banana prata,4,1.01,4
+regiao,Sudeste,Banana prata,5,0.97,4
+regiao,Sudeste,Banana prata,6,0.92,4
+regiao,Sudeste,Banana prata,7,0.95,4
+regiao,Sudeste,Banana prata,8,1.0,3
+regiao,Sudeste,Banana prata,9,1.02,4
+regiao,Sudeste,Banana prata,10,0.99,4
+regiao,Sudeste,Banana prata,11,0.98,4
+regiao,Sudeste,Banana prata,12,1.04,4
+regiao,Sudeste,Coco verde,1,1.01,4
+regiao,Sudeste,Coco verde,2,1.04,4
+regiao,Sudeste,Coco verde,3,1.03,4
+regiao,Sudeste,Coco verde,4,1.09,4
+regiao,Sudeste,Coco verde,5,1.06,4
+regiao,Sudeste,Coco verde,6,1.0,4
+regiao,Sudeste,Coco verde,7,0.96,4
+regiao,Sudeste,Coco verde,8,0.94,3
+regiao,Sudeste,Coco verde,9,0.92,4
+regiao,Sudeste,Coco verde,10,0.93,4
+regiao,Sudeste,Coco verde,11,0.91,4
+regiao,Sudeste,Coco verde,12,0.96,4
+regiao,Sudeste,Goiaba,1,1.02,4
+regiao,Sudeste,Goiaba,2,0.92,4
+regiao,Sudeste,Goiaba,3,0.9,4
+regiao,Sudeste,Goiaba,4,0.87,4
+regiao,Sudeste,Goiaba,5,0.88,4
+regiao,Sudeste,Goiaba,6,0.93,4
+regiao,Sudeste,Goiaba,7,0.99,4
+regiao,Sudeste,Goiaba,8,1.01,3
+regiao,Sudeste,Goiaba,9,1.06,4
+regiao,Sudeste,Goiaba,10,1.08,4
+regiao,Sudeste,Goiaba,11,1.09,4
+regiao,Sudeste,Goiaba,12,1.1,4
+regiao,Sudeste,Laranja,1,1.04,4
+regiao,Sudeste,Laranja,2,1.05,4
+regiao,Sudeste,Laranja,3,1.08,4
+regiao,Sudeste,Laranja,4,1.06,4
+regiao,Sudeste,Laranja,5,0.99,4
+regiao,Sudeste,Laranja,6,0.89,4
+regiao,Sudeste,Laranja,7,0.87,4
+regiao,Sudeste,Laranja,8,0.88,3
+regiao,Sudeste,Laranja,9,0.95,4
+regiao,Sudeste,Laranja,10,1.0,4
+regiao,Sudeste,Laranja,11,1.01,4
+regiao,Sudeste,Laranja,12,1.01,4
+regiao,Sudeste,Limão,1,0.75,4
+regiao,Sudeste,Limão,2,0.64,4
+regiao,Sudeste,Limão,3,0.67,4
+regiao,Sudeste,Limão,4,0.69,4
+regiao,Sudeste,Limão,5,0.67,4
+regiao,Sudeste,Limão,6,0.73,4
+regiao,Sudeste,Limão,7,0.79,4
+regiao,Sudeste,Limão,8,1.21,3
+regiao,Sudeste,Limão,9,1.52,4
+regiao,Sudeste,Limão,10,1.64,4
+regiao,Sudeste,Limão,11,1.5,4
+regiao,Sudeste,Limão,12,0.98,4
+regiao,Sudeste,Mamão,1,0.93,4
+regiao,Sudeste,Mamão,2,1.03,4
+regiao,Sudeste,Mamão,3,1.07,4
+regiao,Sudeste,Mamão,4,1.04,4
+regiao,Sudeste,Mamão,5,0.95,4
+regiao,Sudeste,Mamão,6,0.87,4
+regiao,Sudeste,Mamão,7,0.93,4
+regiao,Sudeste,Mamão,8,0.94,3
+regiao,Sudeste,Mamão,9,0.96,4
+regiao,Sudeste,Mamão,10,1.03,4
+regiao,Sudeste,Mamão,11,1.03,4
+regiao,Sudeste,Mamão,12,1.02,4
+regiao,Sudeste,Mamão papaia,1,0.91,4
+regiao,Sudeste,Mamão papaia,2,1.06,4
+regiao,Sudeste,Mamão papaia,3,1.1,4
+regiao,Sudeste,Mamão papaia,4,1.15,4
+regiao,Sudeste,Mamão papaia,5,1.16,4
+regiao,Sudeste,Mamão papaia,6,1.02,4
+regiao,Sudeste,Mamão papaia,7,1.09,4
+regiao,Sudeste,Mamão papaia,8,0.89,3
+regiao,Sudeste,Mamão papaia,9,0.89,4
+regiao,Sudeste,Mamão papaia,10,0.82,4
+regiao,Sudeste,Mamão papaia,11,0.85,4
+regiao,Sudeste,Mamão papaia,12,0.88,4
+regiao,Sudeste,Manga,1,0.81,4
+regiao,Sudeste,Manga,2,0.94,4
+regiao,Sudeste,Manga,3,1.12,4
+regiao,Sudeste,Manga,4,1.07,4
+regiao,Sudeste,Manga,5,1.16,4
+regiao,Sudeste,Manga,6,1.24,4
+regiao,Sudeste,Manga,7,1.07,4
+regiao,Sudeste,Manga,8,0.99,3
+regiao,Sudeste,Manga,9,1.01,4
+regiao,Sudeste,Manga,10,0.94,4
+regiao,Sudeste,Manga,11,0.78,4
+regiao,Sudeste,Manga,12,0.66,4
+regiao,Sudeste,Maracujá,1,1.08,4
+regiao,Sudeste,Maracujá,2,1.01,4
+regiao,Sudeste,Maracujá,3,0.93,4
+regiao,Sudeste,Maracujá,4,0.89,4
+regiao,Sudeste,Maracujá,5,0.97,4
+regiao,Sudeste,Maracujá,6,0.83,4
+regiao,Sudeste,Maracujá,7,0.72,4
+regiao,Sudeste,Maracujá,8,0.77,3
+regiao,Sudeste,Maracujá,9,0.98,4
+regiao,Sudeste,Maracujá,10,0.98,4
+regiao,Sudeste,Maracujá,11,1.08,4
+regiao,Sudeste,Maracujá,12,1.34,4
+regiao,Sudeste,Maçã,1,1.08,4
+regiao,Sudeste,Maçã,2,1.05,4
+regiao,Sudeste,Maçã,3,0.95,4
+regiao,Sudeste,Maçã,4,0.95,4
+regiao,Sudeste,Maçã,5,0.95,4
+regiao,Sudeste,Maçã,6,0.97,4
+regiao,Sudeste,Maçã,7,0.97,4
+regiao,Sudeste,Maçã,8,0.99,3
+regiao,Sudeste,Maçã,9,1.0,4
+regiao,Sudeste,Maçã,10,1.01,4
+regiao,Sudeste,Maçã,11,1.04,4
+regiao,Sudeste,Maçã,12,1.06,4
+regiao,Sudeste,Melancia,1,1.01,4
+regiao,Sudeste,Melancia,2,1.02,4
+regiao,Sudeste,Melancia,3,1.09,4
+regiao,Sudeste,Melancia,4,1.06,4
+regiao,Sudeste,Melancia,5,1.06,4
+regiao,Sudeste,Melancia,6,0.92,4
+regiao,Sudeste,Melancia,7,0.89,4
+regiao,Sudeste,Melancia,8,0.94,3
+regiao,Sudeste,Melancia,9,0.93,4
+regiao,Sudeste,Melancia,10,0.95,4
+regiao,Sudeste,Melancia,11,0.93,4
+regiao,Sudeste,Melancia,12,0.94,4
+regiao,Sudeste,Melão,1,0.91,4
+regiao,Sudeste,Melão,2,0.94,4
+regiao,Sudeste,Melão,3,1.04,4
+regiao,Sudeste,Melão,4,1.13,4
+regiao,Sudeste,Melão,5,1.11,4
+regiao,Sudeste,Melão,6,1.05,4
+regiao,Sudeste,Melão,7,0.92,4
+regiao,Sudeste,Melão,8,0.97,3
+regiao,Sudeste,Melão,9,1.02,4
+regiao,Sudeste,Melão,10,0.95,4
+regiao,Sudeste,Melão,11,0.93,4
+regiao,Sudeste,Melão,12,0.91,4
+regiao,Sudeste,Morango,1,0.78,4
+regiao,Sudeste,Morango,2,0.86,4
+regiao,Sudeste,Morango,3,0.95,4
+regiao,Sudeste,Morango,4,1.13,4
+regiao,Sudeste,Morango,5,1.27,4
+regiao,Sudeste,Morango,6,1.29,4
+regiao,Sudeste,Morango,7,1.11,4
+regiao,Sudeste,Morango,8,0.9,3
+regiao,Sudeste,Morango,9,0.78,4
+regiao,Sudeste,Morango,10,0.87,4
+regiao,Sudeste,Morango,11,0.88,4
+regiao,Sudeste,Morango,12,0.93,4
+regiao,Sudeste,Pera,1,1.05,4
+regiao,Sudeste,Pera,2,1.01,4
+regiao,Sudeste,Pera,3,0.96,4
+regiao,Sudeste,Pera,4,0.93,4
+regiao,Sudeste,Pera,5,0.93,4
+regiao,Sudeste,Pera,6,0.95,4
+regiao,Sudeste,Pera,7,0.93,4
+regiao,Sudeste,Pera,8,0.94,3
+regiao,Sudeste,Pera,9,1.0,4
+regiao,Sudeste,Pera,10,1.04,4
+regiao,Sudeste,Pera,11,1.05,4
+regiao,Sudeste,Pera,12,1.08,4
+regiao,Sudeste,Tangerina,1,1.21,4
+regiao,Sudeste,Tangerina,2,1.27,4
+regiao,Sudeste,Tangerina,3,1.11,4
+regiao,Sudeste,Tangerina,4,0.89,4
+regiao,Sudeste,Tangerina,5,0.75,4
+regiao,Sudeste,Tangerina,6,0.71,4
+regiao,Sudeste,Tangerina,7,0.73,4
+regiao,Sudeste,Tangerina,8,0.86,3
+regiao,Sudeste,Tangerina,9,0.93,4
+regiao,Sudeste,Tangerina,10,1.02,4
+regiao,Sudeste,Tangerina,11,1.15,4
+regiao,Sudeste,Tangerina,12,1.17,4
+regiao,Sudeste,Uva Itália,1,1.07,4
+regiao,Sudeste,Uva Itália,2,1.02,4
+regiao,Sudeste,Uva Itália,3,1.0,4
+regiao,Sudeste,Uva Itália,4,1.06,4
+regiao,Sudeste,Uva Itália,5,1.02,4
+regiao,Sudeste,Uva Itália,6,0.98,4
+regiao,Sudeste,Uva Itália,7,0.95,4
+regiao,Sudeste,Uva Itália,8,0.92,3
+regiao,Sudeste,Uva Itália,9,0.95,4
+regiao,Sudeste,Uva Itália,10,1.0,4
+regiao,Sudeste,Uva Itália,11,1.02,4
+regiao,Sudeste,Uva Itália,12,1.04,4
+regiao,Sudeste,Uva Niágara,1,0.96,4
+regiao,Sudeste,Uva Niágara,2,0.89,4
+regiao,Sudeste,Uva Niágara,3,1.0,4
+regiao,Sudeste,Uva Niágara,4,1.03,4
+regiao,Sudeste,Uva Niágara,5,0.98,4
+regiao,Sudeste,Uva Niágara,6,0.98,4
+regiao,Sudeste,Uva Niágara,7,0.97,4
+regiao,Sudeste,Uva Niágara,8,0.94,3
+regiao,Sudeste,Uva Niágara,9,1.01,4
+regiao,Sudeste,Uva Niágara,10,1.08,4
+regiao,Sudeste,Uva Niágara,11,1.12,4
+regiao,Sudeste,Uva Niágara,12,1.05,4
+regiao,Sudeste,Uva rubi,1,1.03,4
+regiao,Sudeste,Uva rubi,2,0.99,4
+regiao,Sudeste,Uva rubi,3,1.02,4
+regiao,Sudeste,Uva rubi,4,1.05,4
+regiao,Sudeste,Uva rubi,5,1.02,4
+regiao,Sudeste,Uva rubi,6,0.99,4
+regiao,Sudeste,Uva rubi,7,0.98,4
+regiao,Sudeste,Uva rubi,8,0.94,3
+regiao,Sudeste,Uva rubi,9,0.95,4
+regiao,Sudeste,Uva rubi,10,0.99,4
+regiao,Sudeste,Uva rubi,11,1.0,4
+regiao,Sudeste,Uva rubi,12,1.02,4
+regiao,Sul,Abacate,1,1.23,4
+regiao,Sul,Abacate,2,0.85,4
+regiao,Sul,Abacate,3,0.73,4
+regiao,Sul,Abacate,4,0.65,4
+regiao,Sul,Abacate,5,0.61,4
+regiao,Sul,Abacate,6,0.65,4
+regiao,Sul,Abacate,7,0.73,4
+regiao,Sul,Abacate,8,0.8,3
+regiao,Sul,Abacate,9,0.99,4
+regiao,Sul,Abacate,10,1.2,4
+regiao,Sul,Abacate,11,1.42,4
+regiao,Sul,Abacate,12,1.81,4
+regiao,Sul,Abacaxi,1,1.06,4
+regiao,Sul,Abacaxi,2,1.07,4
+regiao,Sul,Abacaxi,3,1.06,4
+regiao,Sul,Abacaxi,4,1.07,4
+regiao,Sul,Abacaxi,5,1.02,4
+regiao,Sul,Abacaxi,6,0.98,4
+regiao,Sul,Abacaxi,7,0.96,4
+regiao,Sul,Abacaxi,8,0.9,3
+regiao,Sul,Abacaxi,9,0.91,4
+regiao,Sul,Abacaxi,10,0.93,4
+regiao,Sul,Abacaxi,11,0.96,4
+regiao,Sul,Abacaxi,12,1.0,4
+regiao,Sul,Banana nanica,1,0.95,4
+regiao,Sul,Banana nanica,2,0.89,4
+regiao,Sul,Banana nanica,3,0.95,4
+regiao,Sul,Banana nanica,4,0.94,4
+regiao,Sul,Banana nanica,5,0.89,4
+regiao,Sul,Banana nanica,6,0.86,4
+regiao,Sul,Banana nanica,7,0.92,4
+regiao,Sul,Banana nanica,8,1.08,3
+regiao,Sul,Banana nanica,9,1.1,4
+regiao,Sul,Banana nanica,10,1.22,4
+regiao,Sul,Banana nanica,11,1.12,4
+regiao,Sul,Banana nanica,12,1.06,4
+regiao,Sul,Banana prata,1,1.0,4
+regiao,Sul,Banana prata,2,1.03,4
+regiao,Sul,Banana prata,3,1.01,4
+regiao,Sul,Banana prata,4,1.02,4
+regiao,Sul,Banana prata,5,1.0,4
+regiao,Sul,Banana prata,6,0.98,4
+regiao,Sul,Banana prata,7,0.97,4
+regiao,Sul,Banana prata,8,1.02,3
+regiao,Sul,Banana prata,9,1.0,4
+regiao,Sul,Banana prata,10,0.99,4
+regiao,Sul,Banana prata,11,0.96,4
+regiao,Sul,Banana prata,12,0.98,4
+regiao,Sul,Coco verde,1,0.99,4
+regiao,Sul,Coco verde,2,1.03,4
+regiao,Sul,Coco verde,3,1.04,4
+regiao,Sul,Coco verde,4,1.05,4
+regiao,Sul,Coco verde,5,1.02,4
+regiao,Sul,Coco verde,6,1.01,4
+regiao,Sul,Coco verde,7,0.99,4
+regiao,Sul,Coco verde,8,0.97,3
+regiao,Sul,Coco verde,9,0.97,4
+regiao,Sul,Coco verde,10,0.95,4
+regiao,Sul,Coco verde,11,0.96,4
+regiao,Sul,Coco verde,12,0.93,4
+regiao,Sul,Goiaba,1,1.07,4
+regiao,Sul,Goiaba,2,0.91,4
+regiao,Sul,Goiaba,3,0.86,4
+regiao,Sul,Goiaba,4,0.86,4
+regiao,Sul,Goiaba,5,0.81,4
+regiao,Sul,Goiaba,6,0.86,4
+regiao,Sul,Goiaba,7,0.96,4
+regiao,Sul,Goiaba,8,1.07,3
+regiao,Sul,Goiaba,9,1.06,4
+regiao,Sul,Goiaba,10,1.14,4
+regiao,Sul,Goiaba,11,1.21,4
+regiao,Sul,Goiaba,12,1.16,4
+regiao,Sul,Laranja,1,1.04,4
+regiao,Sul,Laranja,2,1.07,4
+regiao,Sul,Laranja,3,1.13,4
+regiao,Sul,Laranja,4,1.06,4
+regiao,Sul,Laranja,5,1.04,4
+regiao,Sul,Laranja,6,0.94,4
+regiao,Sul,Laranja,7,0.9,4
+regiao,Sul,Laranja,8,0.88,3
+regiao,Sul,Laranja,9,0.91,4
+regiao,Sul,Laranja,10,0.94,4
+regiao,Sul,Laranja,11,0.98,4
+regiao,Sul,Laranja,12,0.99,4
+regiao,Sul,Limão,1,0.76,4
+regiao,Sul,Limão,2,0.74,4
+regiao,Sul,Limão,3,0.69,4
+regiao,Sul,Limão,4,0.73,4
+regiao,Sul,Limão,5,0.67,4
+regiao,Sul,Limão,6,0.66,4
+regiao,Sul,Limão,7,0.81,4
+regiao,Sul,Limão,8,1.23,3
+regiao,Sul,Limão,9,1.41,4
+regiao,Sul,Limão,10,1.62,4
+regiao,Sul,Limão,11,1.39,4
+regiao,Sul,Limão,12,1.04,4
+regiao,Sul,Mamão,1,0.96,4
+regiao,Sul,Mamão,2,1.0,4
+regiao,Sul,Mamão,3,1.03,4
+regiao,Sul,Mamão,4,1.04,4
+regiao,Sul,Mamão,5,0.94,4
+regiao,Sul,Mamão,6,0.9,4
+regiao,Sul,Mamão,7,0.96,4
+regiao,Sul,Mamão,8,0.98,3
+regiao,Sul,Mamão,9,0.97,4
+regiao,Sul,Mamão,10,1.09,4
+regiao,Sul,Mamão,11,1.07,4
+regiao,Sul,Mamão,12,1.01,4
+regiao,Sul,Mamão papaia,1,0.96,4
+regiao,Sul,Mamão papaia,2,0.96,4
+regiao,Sul,Mamão papaia,3,1.05,4
+regiao,Sul,Mamão papaia,4,1.09,4
+regiao,Sul,Mamão papaia,5,1.2,4
+regiao,Sul,Mamão papaia,6,0.99,4
+regiao,Sul,Mamão papaia,7,1.17,4
+regiao,Sul,Mamão papaia,8,0.92,3
+regiao,Sul,Mamão papaia,9,0.92,4
+regiao,Sul,Mamão papaia,10,0.85,4
+regiao,Sul,Mamão papaia,11,0.88,4
+regiao,Sul,Mamão papaia,12,0.91,4
+regiao,Sul,Manga,1,0.84,4
+regiao,Sul,Manga,2,0.96,4
+regiao,Sul,Manga,3,1.13,4
+regiao,Sul,Manga,4,1.04,4
+regiao,Sul,Manga,5,1.16,4
+regiao,Sul,Manga,6,1.19,4
+regiao,Sul,Manga,7,1.16,4
+regiao,Sul,Manga,8,0.98,3
+regiao,Sul,Manga,9,0.96,4
+regiao,Sul,Manga,10,0.91,4
+regiao,Sul,Manga,11,0.72,4
+regiao,Sul,Manga,12,0.68,4
+regiao,Sul,Maracujá,1,1.11,4
+regiao,Sul,Maracujá,2,0.88,4
+regiao,Sul,Maracujá,3,0.87,4
+regiao,Sul,Maracujá,4,0.85,4
+regiao,Sul,Maracujá,5,0.89,4
+regiao,Sul,Maracujá,6,0.84,4
+regiao,Sul,Maracujá,7,0.78,4
+regiao,Sul,Maracujá,8,0.79,3
+regiao,Sul,Maracujá,9,1.1,4
+regiao,Sul,Maracujá,10,1.05,4
+regiao,Sul,Maracujá,11,1.19,4
+regiao,Sul,Maracujá,12,1.44,4
+regiao,Sul,Maçã,1,1.12,4
+regiao,Sul,Maçã,2,1.11,4
+regiao,Sul,Maçã,3,0.97,4
+regiao,Sul,Maçã,4,0.97,4
+regiao,Sul,Maçã,5,0.95,4
+regiao,Sul,Maçã,6,0.95,4
+regiao,Sul,Maçã,7,0.94,4
+regiao,Sul,Maçã,8,0.96,3
+regiao,Sul,Maçã,9,0.99,4
+regiao,Sul,Maçã,10,1.01,4
+regiao,Sul,Maçã,11,1.03,4
+regiao,Sul,Maçã,12,1.09,4
+regiao,Sul,Melancia,1,0.85,4
+regiao,Sul,Melancia,2,0.89,4
+regiao,Sul,Melancia,3,1.07,4
+regiao,Sul,Melancia,4,1.1,4
+regiao,Sul,Melancia,5,1.14,4
+regiao,Sul,Melancia,6,1.01,4
+regiao,Sul,Melancia,7,0.97,4
+regiao,Sul,Melancia,8,1.02,3
+regiao,Sul,Melancia,9,0.96,4
+regiao,Sul,Melancia,10,0.97,4
+regiao,Sul,Melancia,11,0.94,4
+regiao,Sul,Melancia,12,0.9,4
+regiao,Sul,Melão,1,0.92,4
+regiao,Sul,Melão,2,0.93,4
+regiao,Sul,Melão,3,1.07,4
+regiao,Sul,Melão,4,1.14,4
+regiao,Sul,Melão,5,1.18,4
+regiao,Sul,Melão,6,1.13,4
+regiao,Sul,Melão,7,0.97,4
+regiao,Sul,Melão,8,0.93,3
+regiao,Sul,Melão,9,0.92,4
+regiao,Sul,Melão,10,0.94,4
+regiao,Sul,Melão,11,0.92,4
+regiao,Sul,Melão,12,0.91,4
+regiao,Sul,Morango,1,0.7,4
+regiao,Sul,Morango,2,0.71,4
+regiao,Sul,Morango,3,1.0,4
+regiao,Sul,Morango,4,1.1,4
+regiao,Sul,Morango,5,1.34,4
+regiao,Sul,Morango,6,1.45,4
+regiao,Sul,Morango,7,1.19,4
+regiao,Sul,Morango,8,0.9,3
+regiao,Sul,Morango,9,0.73,4
+regiao,Sul,Morango,10,0.83,4
+regiao,Sul,Morango,11,0.9,4
+regiao,Sul,Morango,12,0.76,4
+regiao,Sul,Pera,1,1.06,4
+regiao,Sul,Pera,2,1.06,4
+regiao,Sul,Pera,3,1.0,4
+regiao,Sul,Pera,4,0.96,4
+regiao,Sul,Pera,5,0.94,4
+regiao,Sul,Pera,6,0.93,4
+regiao,Sul,Pera,7,0.92,4
+regiao,Sul,Pera,8,0.96,3
+regiao,Sul,Pera,9,0.98,4
+regiao,Sul,Pera,10,0.98,4
+regiao,Sul,Pera,11,1.04,4
+regiao,Sul,Pera,12,1.05,4
+regiao,Sul,Tangerina,1,1.23,4
+regiao,Sul,Tangerina,2,1.2,4
+regiao,Sul,Tangerina,3,1.2,4
+regiao,Sul,Tangerina,4,0.99,4
+regiao,Sul,Tangerina,5,0.76,4
+regiao,Sul,Tangerina,6,0.6,4
+regiao,Sul,Tangerina,7,0.69,4
+regiao,Sul,Tangerina,8,0.84,3
+regiao,Sul,Tangerina,9,1.0,4
+regiao,Sul,Tangerina,10,1.07,4
+regiao,Sul,Tangerina,11,1.16,4
+regiao,Sul,Tangerina,12,1.18,4
+regiao,Sul,Uva Itália,1,1.08,4
+regiao,Sul,Uva Itália,2,1.0,4
+regiao,Sul,Uva Itália,3,1.02,4
+regiao,Sul,Uva Itália,4,1.01,4
+regiao,Sul,Uva Itália,5,0.97,4
+regiao,Sul,Uva Itália,6,0.92,4
+regiao,Sul,Uva Itália,7,0.96,4
+regiao,Sul,Uva Itália,8,0.93,3
+regiao,Sul,Uva Itália,9,0.95,4
+regiao,Sul,Uva Itália,10,1.01,4
+regiao,Sul,Uva Itália,11,1.04,4
+regiao,Sul,Uva Itália,12,1.04,4
+regiao,Sul,Uva Niágara,1,0.69,4
+regiao,Sul,Uva Niágara,2,0.71,4
+regiao,Sul,Uva Niágara,3,0.83,4
+regiao,Sul,Uva Niágara,4,0.98,4
+regiao,Sul,Uva Niágara,5,1.0,4
+regiao,Sul,Uva Niágara,6,1.04,4
+regiao,Sul,Uva Niágara,7,1.07,4
+regiao,Sul,Uva Niágara,8,0.95,3
+regiao,Sul,Uva Niágara,9,1.04,4
+regiao,Sul,Uva Niágara,10,1.19,4
+regiao,Sul,Uva Niágara,11,1.24,4
+regiao,Sul,Uva Niágara,12,1.05,4
+regiao,Sul,Uva rubi,1,1.07,4
+regiao,Sul,Uva rubi,2,1.02,4
+regiao,Sul,Uva rubi,3,1.03,4
+regiao,Sul,Uva rubi,4,1.01,4
+regiao,Sul,Uva rubi,5,0.98,4
+regiao,Sul,Uva rubi,6,0.94,4
+regiao,Sul,Uva rubi,7,0.96,4
+regiao,Sul,Uva rubi,8,0.92,3
+regiao,Sul,Uva rubi,9,0.96,4
+regiao,Sul,Uva rubi,10,1.01,4
+regiao,Sul,Uva rubi,11,1.04,4
+regiao,Sul,Uva rubi,12,1.04,4

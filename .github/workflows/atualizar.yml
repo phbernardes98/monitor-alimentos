@@ -29,26 +29,31 @@ jobs:
           python conab_varejo.py
           python conab_precos.py --baixar
 
-      - name: Gerar o arquivo do painel
-        run: python exportar_varejo.py
+      - name: Gerar os arquivos do painel
+        run: |
+          python exportar_varejo.py
+          python exportar_epoca.py
 
       - name: Testar o painel antes de publicar
         run: |
           python -c "
           from streamlit.testing.v1 import AppTest
-          painel = AppTest.from_file('app.py', default_timeout=60).run()
-          assert not painel.exception, painel.exception
+          for pagina in ('inicio', 'precos', 'frutas', 'lista', 'mes'):
+              painel = AppTest.from_file('app.py', default_timeout=60)
+              painel.query_params['pagina'] = pagina
+              painel.run()
+              assert not painel.exception, (pagina, painel.exception)
           print('Painel abriu sem erros')
           "
 
       - name: Publicar, se houver preço novo
         run: |
-          if git diff --quiet -- painel/precos_varejo.csv; then
+          if git diff --quiet -- painel/precos_varejo.csv painel/epoca_frutas.csv; then
             echo "Nenhum preço novo."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add painel/precos_varejo.csv
+          git add painel/precos_varejo.csv painel/epoca_frutas.csv
           git commit -m "data: atualiza precos automaticamente"
           git push

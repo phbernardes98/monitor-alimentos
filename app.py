@@ -6,6 +6,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
+from epoca import pagina_epoca
 from visual import aplicar_visual
 
 ESTADOS = {
@@ -129,20 +130,63 @@ def mostrar(itens):
         st.html(ESTILO_LINHAS + "".join(linhas))
 
 
+# Tela inicial: botões grandes, um para cada página
+ESTILO_MENU = """<style>
+.st-key-menu button { justify-content: flex-start; text-align: left; padding: 12px 16px; border-radius: 16px;
+                      border: 2px solid #1a7f37; background: #f1f8f2; }
+.st-key-menu button > div { justify-content: flex-start; }
+.st-key-menu button p { font-size: 1rem; line-height: 1.45; text-align: left; }
+.st-key-menu button strong { font-size: 1.25rem; color: #14612a; }
+</style>"""
+# Dentro de uma página, o topo fica menor para sobrar espaço
+ESTILO_PAGINA = """<style>
+.feira .frutas, .feira p { display: none; }
+.feira h1 { font-size: 1.7rem; }
+</style>"""
+
+
 dados = carregar()
 ultimo_mes = dados.loc[dados["origem"] == "mercado", "mes"].max()
 
 aplicar_visual()
 
-siglas = sorted(ESTADOS, key=ESTADOS.get)
-inicial = st.query_params.get("uf", "MG")
-uf = st.selectbox("**1. Onde você mora?**", siglas, format_func=ESTADOS.get,
-                  index=siglas.index(inicial if inicial in ESTADOS else "MG"))
-st.query_params["uf"] = uf
+# Cada página do site: endereço, ícone, nome e para que serve. Uma página nova entra no menu por aqui
+PAGINAS = {
+    "precos": ("💰", "Preços", "Veja o que ficou caro e o que ficou barato"),
+    "frutas": ("🍓", "Frutas da época", "Veja as frutas de cada estação do ano"),
+    "lista": ("🛒", "Lista de mercado", "Monte a sua lista e mande no WhatsApp"),
+    "mes": ("📊", "Preço mês a mês", "Escolha um alimento e veja se ele subiu"),
+}
 
-PRECOS, LISTA, ALIMENTO = "💰 Preços", "📝 Minha lista", "🔎 Alimento"
-opcao = st.segmented_control("**2. O que você quer ver?**", [PRECOS, LISTA, ALIMENTO],
-                             default=PRECOS, required=True, width="stretch")
+
+def abrir(pagina):
+    st.query_params["pagina"] = pagina
+
+
+uf = st.query_params.get("uf", "MG")
+if uf not in ESTADOS:
+    uf = "MG"
+pagina = st.query_params.get("pagina", "inicio")
+
+if pagina not in PAGINAS:
+    st.html(ESTILO_MENU)
+    siglas = sorted(ESTADOS, key=ESTADOS.get)
+    uf = st.selectbox("**Onde você mora?**", siglas, format_func=ESTADOS.get, index=siglas.index(uf))
+    st.query_params["uf"] = uf
+    st.markdown("**O que você quer ver?**")
+    with st.container(key="menu"):
+        for endereco, (icone, nome, descricao) in PAGINAS.items():
+            st.button(f"{icone} **{nome}**  \n{descricao}", key=f"abrir_{endereco}",
+                      on_click=abrir, args=(endereco,), width="stretch")
+else:
+    st.html(ESTILO_PAGINA)
+    # Abre a página pelo começo, mesmo que a tela inicial estivesse rolada para baixo
+    st.html(f"""<script>/* {pagina} */
+        document.querySelector('[data-testid="stMain"]').scrollTo(0, 0);
+        </script>""", unsafe_allow_javascript=True)
+    st.button("⬅️ Voltar ao início", on_click=abrir, args=("inicio",))
+    st.header(" ".join(PAGINAS[pagina][:2]))
+    st.markdown(f"📍 {ESTADOS[uf]}")
 
 do_estado = dados[dados["uf"] == uf]
 resumo = resumir(do_estado, ultimo_mes)
@@ -158,7 +202,7 @@ def com_icone(nome):
 if pd.Timestamp.today() >= ultimo_mes + pd.DateOffset(months=3):
     st.warning(f"⚠️ **Atenção: preços antigos.** Os últimos que temos são de {nome_mes(ultimo_mes)}.")
 
-if opcao == PRECOS:
+if pagina == "precos":
     agora = MESES[ultimo_mes.month - 1]
     antes = MESES[(ultimo_mes - pd.DateOffset(months=1)).month - 1]
     no_mercado = resumo[(resumo["origem"] == "mercado") & (resumo["mes"] == ultimo_mes)]
@@ -168,16 +212,21 @@ if opcao == PRECOS:
         "caro": no_mercado[no_mercado["situacao"] == "caro"].sort_values("razao", ascending=False),
         "barato": no_mercado[no_mercado["situacao"] == "barato"].sort_values("razao"),
         "normal": no_mercado[~no_mercado["situacao"].isin(["caro", "barato"])].sort_values("alimento"),
-        "mais": pd.concat([da_ceasa, atrasados]),
+        "ceasa": da_ceasa,
+        "antigo": atrasados,
     }
-    nomes_partes = {"caro": "👎 Caro", "barato": "👍 Barato", "normal": "👌 Normal", "mais": "➕ Outros"}
+    partes = {chave: itens for chave, itens in partes.items() if len(itens) or chave in ("caro", "barato")}
+    nomes_partes = {"caro": "👎 Caro", "barato": "👍 Barato", "normal": "👌 Quase igual",
+                    "ceasa": "🚚 Preço da Ceasa", "antigo": "📅 Preço mais antigo"}
     explicacao = {
         "caro": f"Em {agora}, estes alimentos ficaram **mais caros** do que em {antes}.",
         "barato": f"Em {agora}, estes alimentos ficaram **mais baratos** do que em {antes}.",
         "normal": f"Em {agora}, estes alimentos custam **quase o mesmo** que em {antes}.",
-        "mais": "Alimentos que só têm preço da Ceasa ou preço de um mês antes.",
+        "ceasa": "Destes alimentos, só temos o **preço da Ceasa**. É onde as feiras e os mercados compram. "
+                 "**No mercado, você paga mais.**",
+        "antigo": f"O preço de {agora} destes alimentos ainda não saiu. Este é o **último que temos**.",
     }
-    parte = st.segmented_control("**3. Escolha quais preços ver**", list(partes), default="caro", required=True,
+    parte = st.segmented_control("**Escolha quais preços ver**", list(partes), default="caro", required=True,
                                  format_func=lambda p: f"{nomes_partes[p]} ({len(partes[p])})", width="stretch")
     itens = partes[parte]
 
@@ -188,18 +237,13 @@ if opcao == PRECOS:
 
     if not len(itens):
         st.info("Nenhum alimento aqui neste mês.")
-    elif parte != "mais":
-        mostrar(itens)
     else:
-        if len(da_ceasa):
-            st.warning(f"🚚 **Preço da Ceasa**, de {nome_mes(da_ceasa['mes'].max())}. É onde as feiras e os mercados "
-                       "compram. **No mercado, você paga mais.**")
-            mostrar(da_ceasa)
-        if len(atrasados):
-            st.warning(f"📅 **Preço de {nome_mes(atrasados['mes'].max())}.** Ainda não temos o de {agora}.")
-            mostrar(atrasados)
+        mostrar(itens)
 
-elif opcao == LISTA:
+elif pagina == "frutas":
+    pagina_epoca(uf, resumo, reais, etiqueta, ouvir, ESTILO_LINHAS)
+
+elif pagina == "lista":
     lista = st.session_state.setdefault("lista", {})  # começa vazia: {alimento: quantidade}
     # Todos os alimentos do painel, mesmo os que não têm preço neste estado
     catalogo = dados.drop_duplicates("alimento").set_index("alimento")["icone"].to_dict()
@@ -253,8 +297,8 @@ elif opcao == LISTA:
         st.link_button("💬 Mandar a lista no WhatsApp", f"https://wa.me/?text={quote(mensagem)}", width="stretch")
         st.button("🗑️ Limpar a lista toda", on_click=lista.clear, width="stretch")
 
-else:
-    nome = st.selectbox("**Qual alimento?**", nomes, format_func=com_icone,
+elif pagina == "mes":
+    nome = st.selectbox("**Escolha o alimento**", nomes, format_func=com_icone,
                         index=nomes.index("Tomate") if "Tomate" in nomes else 0)
     origem = resumo.set_index("alimento").loc[nome, "origem"]
     da_origem = dados[(dados["alimento"] == nome) & (dados["origem"] == origem)]
